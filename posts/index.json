@@ -1,10 +1,4 @@
 {
-  "all": [
-    "post-e2e11a11aa"
-  ],
-  "byAuthor": {
-    "doc-e2e11a11": [
-      "post-e2e11a11aa"
-    ]
-  }
+  "all": [],
+  "byAuthor": {}
 }

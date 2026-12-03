@@ -10,11 +10,11 @@ name: DB ingest
 #   analytics_event  -> tools/ingest-analytics.js     (clamped daily counters)
 #   post_create      -> tools/ingest-post.js          (new clinical post)
 #   post_delete      -> tools/ingest-post.js          (author-only delete)
-#   circleJoin       -> tools/ingest-circle.js        (join a circle)
-#   circleLeave      -> tools/ingest-circle.js        (leave a circle)
-#   circleCreate     -> tools/ingest-circle.js        (propose a community circle)
-#   threadPost       -> tools/ingest-circle.js        (circle discussion thread)
-#   circleMessage    -> tools/ingest-circle.js        (reply inside a thread)
+#   circle_join       -> tools/ingest-circle.js        (join a circle)
+#   circle_leave      -> tools/ingest-circle.js        (leave a circle)
+#   circle_create     -> tools/ingest-circle.js        (propose a community circle)
+#   thread_post       -> tools/ingest-circle.js        (circle discussion thread)
+#   circle_message    -> tools/ingest-circle.js        (reply inside a thread)
 #
 # Envelopes never carry raw emails or plaintext passwords; every tool runs
 # the anti-tempmail / format / uniqueness gates and validate.js must pass
@@ -27,7 +27,7 @@ on:
   workflow_dispatch:
     inputs:
       event_type:
-        description: 'registration | profile_update | analytics_event | post_create | post_delete | circleJoin | circleLeave | circleCreate | threadPost | circleMessage'
+        description: 'registration | profile_update | analytics_event | post_create | post_delete | circle_join | circle_leave | circle_create | thread_post | circle_message'
         required: true
         default: registration
       payload_json:
@@ -68,7 +68,7 @@ jobs:
         run: |
           EVENT_TYPE="${DISPATCH_ACTION:-$INPUT_EVENT_TYPE}"
           case "$EVENT_TYPE" in
-            registration|profile_update|analytics_event|post_create|post_delete|circleJoin|circleLeave|circleCreate|threadPost|circleMessage) ;;
+            registration|profile_update|analytics_event|post_create|post_delete|circle_join|circle_leave|circle_create|thread_post|circle_message) ;;
             *) echo "unknown event type: $EVENT_TYPE"; exit 1 ;;
           esac
           # Hand the payload through a FILE, not $GITHUB_ENV — toJSON is
@@ -89,11 +89,11 @@ jobs:
             analytics_event) node tools/ingest-analytics.js /tmp/ingest-payload.json ;;
             post_create)     node tools/ingest-post.js /tmp/ingest-payload.json ;;
             post_delete)     node tools/ingest-post.js /tmp/ingest-payload.json ;;
-            circleJoin)      node tools/ingest-circle.js /tmp/ingest-payload.json ;;
-            circleLeave)     node tools/ingest-circle.js /tmp/ingest-payload.json ;;
-            circleCreate)    node tools/ingest-circle.js /tmp/ingest-payload.json ;;
-            threadPost)      node tools/ingest-circle.js /tmp/ingest-payload.json ;;
-            circleMessage)   node tools/ingest-circle.js /tmp/ingest-payload.json ;;
+            circle_join)      node tools/ingest-circle.js /tmp/ingest-payload.json ;;
+            circle_leave)     node tools/ingest-circle.js /tmp/ingest-payload.json ;;
+            circle_create)    node tools/ingest-circle.js /tmp/ingest-payload.json ;;
+            thread_post)      node tools/ingest-circle.js /tmp/ingest-payload.json ;;
+            circle_message)   node tools/ingest-circle.js /tmp/ingest-payload.json ;;
           esac
 
       - name: Validate database integrity

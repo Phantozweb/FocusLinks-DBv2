@@ -23,7 +23,7 @@ name: DB ingest
 on:
   repository_dispatch:
     types: [registration, profile_update, analytics_event, post_create, post_delete,
-            circleJoin, circleLeave, circleCreate, threadPost, circleMessage]
+            circle_join, circle_leave, circle_create, thread_post, circle_message]
   workflow_dispatch:
     inputs:
       event_type:

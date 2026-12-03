@@ -1,0 +1,17 @@
+{
+  "schema": "focuslinks.user/1",
+  "id": "doc-e2e11a11",
+  "emailSha": "a3137bfa5fabc2fd47484b16c98157e9958ff4feedf03f43d9880b78e050fe0f",
+  "membershipId": null,
+  "displayName": "Dr. All Events E2E",
+  "roleId": "optometrist",
+  "avatar": null,
+  "credential": {
+    "algo": "bcrypt",
+    "cost": 12,
+    "hash": "$2b$12$KQv.sf1gM6VAImL/F6YuMqOKSSbM4i9EyZoI87JqpHklyq3kCAqBb",
+    "rotatedAt": "2026-12-03T00:00:00.000Z"
+  },
+  "seed": false,
+  "createdAt": "2026-12-03T18:20:46.923Z"
+}

@@ -189,6 +189,27 @@ const record = {
 fs.writeFileSync(path.join(USERS, file), JSON.stringify(record, null, 2) + '\n');
 index[emailSha] = { id, file };
 fs.writeFileSync(path.join(USERS, 'index.json'), JSON.stringify(index, null, 2) + '\n');
+/* ------------------ per-user profile + analytics initialization ------------------ */
+
+const sha8 = crypto.createHash('sha256').update(id).digest('hex').slice(0, 8);
+const profileFile = `profiles/prof_${sha8}.json`;
+fs.mkdirSync(path.join(ROOT, 'profiles'), { recursive: true });
+fs.writeFileSync(path.join(ROOT, profileFile), JSON.stringify({
+  schema: 'focuslinks.profile/1', id, emailSha, membershipId, displayName, roleId, avatar,
+  bannerImage: null, credentials: '', headline: '', about: '', currentRole: '', clinicName: '',
+  location: '', cityState: '', licenseNumber: '', licenseState: '', npiNumber: '',
+  openTo: { referrals: false, consulting: false, clinicalTrials: false, locumTenens: false },
+  clinicalSpecialties: [], experiences: [], education: [], certifications: [],
+  diagnosticTechnologies: [], publications: [], createdAt: now, updatedAt: now,
+}, null, 2) + '\n');
+
+const analyticsFile = `analytics/usr_${sha8}.json`;
+fs.mkdirSync(path.join(ROOT, 'analytics'), { recursive: true });
+fs.writeFileSync(path.join(ROOT, analyticsFile), JSON.stringify({
+  schema: 'focuslinks.analytics/1', id, updatedAt: now, days: {},
+  totals: { profileViews: 0, postViews: 0, searchAppearances: 0, engagements: 0 },
+}, null, 2) + '\n');
+
 
 /* --------------------------- refresh the manifest ------------------------- */
 
@@ -205,6 +226,8 @@ const refresh = (rel, records) => {
 };
 refresh(path.posix.join('users', file), 1);
 refresh('users/index.json', Object.keys(index).length);
+refresh(profileFile, 1);
+refresh(analyticsFile, 0);
 manifest.generatedAt = now;
 manifest.version = `v1.0.0-${now.replace(/[-:T]/g, '').slice(0, 12)}`;
 fs.writeFileSync(manifestPath, JSON.stringify(manifest, null, 2) + '\n');

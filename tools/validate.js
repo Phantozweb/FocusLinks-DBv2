@@ -17,6 +17,9 @@ const warnings = [];
 const walkJSON = (dir, rel = '') => {
   let out = [];
   for (const f of fs.readdirSync(dir, { withFileTypes: true })) {
+    // CI installs tool deps (bcryptjs) into node_modules — those files are
+    // not database content and must never enter the manifest check.
+    if (f.isDirectory() && (f.name === 'node_modules' || f.name.startsWith('.git'))) continue;
     const full = path.join(dir, f.name);
     const r = path.posix.join(rel, f.name);
     if (f.isDirectory()) out = out.concat(walkJSON(full, r));

@@ -1,6 +1,6 @@
 {
   "schema": "focuslinks.circles/1",
-  "updated": "2026-12-03T18:57:17.570Z",
+  "updated": "2026-12-03T19:00:41.324Z",
   "count": 6,
   "circles": [
     {
@@ -19,7 +19,7 @@
         "Toric Haptics"
       ],
       "recentTopic": null,
-      "activeDiscussions": 0,
+      "activeDiscussions": 1,
       "type": "reddit-community",
       "channelHandle": "@ScleralVaultCircle",
       "activeOnline": 0,

@@ -64,14 +64,22 @@ Images stored as `media/…` resolve against the bundled mirror (`<BASE_URL>db/m
 - Lookup: `sha256(lower(email))` → `users/index.json` → user record → `bcrypt.compare`.
 - **bcrypt cost 12**; hashes tolerate public storage better than plaintext, but see Risks below.
 - **Raw emails are never stored** — only their SHA-256. Public exposure of the index does not leak addresses.
-- **Static-host reality:** a GitHub Pages app cannot write to a repo, so signups are generated client-side into a *pending registration* (kept in the browser + exportable JSON). A maintainer merges them:
+- **Static-host reality:** a GitHub Pages app cannot write to a repo by itself, so signups are generated client-side into a *pending registration* (kept in the browser + exportable JSON). Two paths land it here:
+  - **Automated — write bridge (default):** the app POSTs the envelope to the GitHub `repository_dispatch` API with a PAT held in an env var, and the `Ingest registration` Action validates + commits it (see next section).
+  - **Manual fallback:** export the registration file and merge it locally:
+    `node tools/merge-registration.js registration.json` — validates, writes `users/`, rebuilds the index; commit & push.
 
-  ```bash
-  node tools/merge-registration.js registration.json   # validates, writes users/, rebuilds index
-  ```
+## Write bridge (GitHub Actions + PAT)
 
-  Then commit & push — the user can sign in from any device on the next visit.
-  Upgrade path when this stops being a demo: a tiny serverless write-proxy (or GitHub Actions `repository_dispatch`) keeps the same files; nothing else changes.
+The public-DB "loophole", used deliberately: a **PAT in an env var** lets the browser trigger the
+[`ingest-registration`](.github/workflows/ingest-registration.yml) workflow via `repository_dispatch`,
+and the **Action does the writing** with its own `GITHUB_TOKEN`.
+
+- **Envelope (privacy-preserving by design):** `{ v:1, source:"focuslinks-web", registration:{ emailDomain, emailSha, displayName, roleId?, membershipId?, avatar?, credential{bcrypt cost-12 hash}, … } }`
+  — the **raw email and the plaintext password never leave the device** (a payload containing an `email` or `password` field is rejected outright).
+- **Hard gates in `tools/ingest-registration.js`:** anti-tempmail blocklist (`taxonomy/disposable-email-domains.json` — exact + subdomain + pattern matching), sha256 email-keying format, bcrypt cost-12 hash format, profile-id / membership-id uniqueness against the directory and existing users, schema-validated record. The workflow then re-runs `tools/validate.js` before committing — only clean registrations reach `users/`.
+- **Rate/abuse notes:** every dispatch consumes one Action run and every commit is public git history (revertable). A leaked write token can at worst pollute this one public DB with garbage that fails validation. Scope the PAT to this repo (Contents: Read & Write) and rotate it freely — the app reads it from `VITE_DB_WRITE_TOKEN`, so rotation needs no code change.
+- **Anti-tempmail:** disposable providers are blocked twice — client-side pre-check in the signup page (instant inline feedback) and the CI hard gate above. The canonical list lives in `taxonomy/disposable-email-domains.json`; the app bundles a synced copy (`src/lib/auth/disposable-domains.json`). Extend the taxonomy file and re-sync to update both.
 
 ### Seed credentials (demo)
 
@@ -91,6 +99,7 @@ bcrypt is one-way, but a public repo lets anyone mount an *offline dictionary at
 | `node tools/build-index.js` | Rebuild `users/index.json` from disk |
 | `node tools/generate-credentials.js in.json` | Create a user record (raw email/password in memory only) |
 | `node tools/merge-registration.js reg.json` | Merge an app-exported registration |
+| `node tools/ingest-registration.js` | Same gates as the merge tool but for the CI write bridge (`PAYLOAD_JSON` env or file arg); hash-only, no raw email/password |
 
 ## Syncing to the app
 

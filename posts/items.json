@@ -2,5 +2,20 @@
   "schema": "focuslinks.posts/1",
   "updated": "2026-12-03T17:49:48.000Z",
   "count": 0,
-  "posts": []
+  "posts": [
+    {
+      "id": "post-e2e11a11aa",
+      "authorId": "doc-e2e11a11",
+      "kind": "pearl",
+      "pearlHeadline": "E2E pearl",
+      "title": null,
+      "content": "E2E pearl body.",
+      "images": [],
+      "tags": [],
+      "clinicalData": null,
+      "createdAt": "2026-12-03T18:26:20.406Z",
+      "likes": 0,
+      "isLiked": false
+    }
+  ]
 }

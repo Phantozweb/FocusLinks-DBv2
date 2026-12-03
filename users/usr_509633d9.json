@@ -1,0 +1,17 @@
+{
+  "schema": "focuslinks.user/1",
+  "id": "doc-27af2af5",
+  "emailSha": "86df0ac3d07d9e8ea58ddddd4ba7a820576fee9a35a9f71efa308eb3aa66e1cb",
+  "membershipId": "FL-0581-OD",
+  "displayName": "Dr. Onboard E2E",
+  "roleId": "optometrist",
+  "avatar": null,
+  "credential": {
+    "algo": "bcrypt",
+    "cost": 12,
+    "hash": "$2b$12$TBLpAcudrFr/8ODhJ1ikk.xrmgUxLJ5qJPn8MCDzlRHahJZYwhGt.",
+    "rotatedAt": "2026-12-03T15:22:59.145Z"
+  },
+  "seed": false,
+  "createdAt": "2026-12-03T15:23:14.969Z"
+}

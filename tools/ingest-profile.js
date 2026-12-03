@@ -84,12 +84,20 @@ const SCALARS = {
 };
 const LIST_FIELDS = ['clinicalSpecialties', 'experiences', 'education', 'certifications', 'diagnosticTechnologies', 'publications'];
 
+const MULTILINE = new Set(['about', 'headline']);
 for (const [field, [min, max]] of Object.entries(SCALARS)) {
   if (!(field in patch)) continue;
   const v = patch[field];
   if (v === null) { record[field] = field === 'displayName' ? record.displayName : ''; continue; }
-  if (!strBounded(v, max) || v.trim().length < min) fail(`${field} must be a string of ${min}–${max} chars`);
-  record[field] = v.trim().replace(/\s+/g, ' ').replace(/\n{3,}/g, '\n\n');
+  if (MULTILINE.has(field)) {
+    // multiline fields keep newlines; other control chars are stripped
+    const clean = v.replace(/\r\n/g, '\n').replace(/[\u0000-\u001f\u007f]/g, (c) => (c === '\n' ? '\n' : ' ')).trim();
+    if (clean.length < min || clean.length > max) fail(`${field} must be ${min}–${max} chars`);
+    record[field] = clean.replace(/\n{3,}/g, '\n\n');
+  } else {
+    if (!strBounded(v, max) || v.trim().length < min) fail(`${field} must be a string of ${min}–${max} chars`);
+    record[field] = v.trim().replace(/\s+/g, ' ');
+  }
 }
 
 if ('roleId' in patch && patch.roleId !== null && !knownRoleIds().has(patch.roleId)) {

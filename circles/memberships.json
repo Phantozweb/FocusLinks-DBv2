@@ -1,5 +1,12 @@
 {
   "schema": "focuslinks.circle-memberships/1",
-  "updatedAt": "2026-12-03T00:00:00.000Z",
-  "byUser": {}
+  "updatedAt": "2026-12-03T18:57:17.570Z",
+  "byUser": {
+    "doc-86e51bb2": [
+      {
+        "circleId": "grp-1",
+        "joinedAt": "2026-12-03T18:57:17.570Z"
+      }
+    ]
+  }
 }

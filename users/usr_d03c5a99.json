@@ -1,0 +1,17 @@
+{
+  "schema": "focuslinks.user/1",
+  "id": "doc-maya-lin",
+  "emailSha": "c944fa01d3ba7784104ab4cb58824d6f6fe8c8cd4abbc7b024837cbe435d8ca7",
+  "membershipId": "FL-6281-OD",
+  "displayName": "Dr. Maya Lin",
+  "roleId": "resident",
+  "avatar": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=400&auto=format&fit=crop&q=80",
+  "credential": {
+    "algo": "bcrypt",
+    "cost": 12,
+    "hash": "$2b$12$qJG0mjMoLfC0hsQYMrCdg.8JEZnMxpGuG1slKxpDHk9FiAlz.H6Xi",
+    "rotatedAt": "2026-12-03T06:19:30.253Z"
+  },
+  "seed": true,
+  "createdAt": "2026-12-03T06:19:30.253Z"
+}

@@ -1,0 +1,690 @@
+{
+  "schema": "focuslinks.topics/1",
+  "updated": "2026-12-03T06:19:30.253Z",
+  "count": 22,
+  "topics": [
+    {
+      "id": "topic-retina",
+      "name": "Retina & Macula",
+      "slug": "retina",
+      "description": "OCT biomarker interpretation, diabetic retinopathy, wet/dry AMD, pachychoroid, CSR, and vitreoretinal consults.",
+      "iconName": "Eye",
+      "bannerColor": "from-amber-500/20 to-orange-500/10 text-amber-500 border-amber-500/30",
+      "gradient": "from-amber-500 via-orange-500 to-amber-600",
+      "imageUrl": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=600&q=80",
+      "followersCount": 4820,
+      "questionsCount": 342,
+      "isFollowed": true,
+      "isPopular": true,
+      "isTrending": true,
+      "isStudentFriendly": true,
+      "trendingTags": [
+        "#OCT-A",
+        "#Pachychoroid",
+        "#CSR",
+        "#AntiVEGF",
+        "#DiabeticMacular"
+      ],
+      "recentActivity": "14 new consults today • High peer engagement",
+      "categoryId": "cat-medical",
+      "weeklyAsks": 14,
+      "acceptanceRate": 91,
+      "hubRules": [
+        "De-identify every OCT screenshot before posting.",
+        "State patient age, sex and IOP in the opening line.",
+        "No product promotions — clinical discussion only."
+      ]
+    },
+    {
+      "id": "topic-glaucoma",
+      "name": "Glaucoma & Neuro",
+      "slug": "glaucoma",
+      "description": "Target IOP strategy, RNFL progression algorithms, 10-2 vs 24-2 perimetry, SLT protocols, and neuro-optic disc dilemmas.",
+      "iconName": "Activity",
+      "bannerColor": "from-emerald-500/20 to-teal-500/10 text-emerald-500 border-emerald-500/30",
+      "gradient": "from-emerald-500 via-teal-500 to-emerald-600",
+      "imageUrl": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=600&q=80",
+      "followersCount": 5120,
+      "questionsCount": 418,
+      "isFollowed": true,
+      "isPopular": true,
+      "isStudentFriendly": true,
+      "trendingTags": [
+        "#TargetIOP",
+        "#SLT",
+        "#RNFLThinning",
+        "#10-2Fields",
+        "#Hysteresis"
+      ],
+      "recentActivity": "21 consensus opinions reached this week",
+      "categoryId": "cat-medical",
+      "weeklyAsks": 11,
+      "acceptanceRate": 94,
+      "hubRules": [
+        "Include visual field printouts or GPA trends when available.",
+        "Quote target IOP and central corneal thickness in every ask.",
+        "Flag acute pressure spikes or acute Pupillary issues as STAT."
+      ]
+    },
+    {
+      "id": "topic-cornea",
+      "name": "Cornea & Sclerals",
+      "slug": "cornea",
+      "description": "Irregular astigmatism, keratoconus cross-linking thresholds, AS-OCT scleral landing alignment, and ectasia management.",
+      "iconName": "Shield",
+      "bannerColor": "from-blue-500/20 to-indigo-500/10 text-blue-500 border-blue-500/30",
+      "gradient": "from-blue-500 via-indigo-500 to-sky-500",
+      "imageUrl": "https://images.unsplash.com/photo-1582719471384-894fbb16e074?auto=format&fit=crop&w=600&q=80",
+      "followersCount": 6340,
+      "questionsCount": 520,
+      "isFollowed": true,
+      "isPopular": true,
+      "isRecommended": true,
+      "isTrending": true,
+      "isStudentFriendly": true,
+      "trendingTags": [
+        "#ScleralToric",
+        "#Keratoconus",
+        "#Ectasia",
+        "#CXLTiming",
+        "#AS-OCT"
+      ],
+      "recentActivity": "Most active specialty hub • 98% consensus rate",
+      "categoryId": "cat-anterior",
+      "weeklyAsks": 13,
+      "acceptanceRate": 96,
+      "hubRules": [
+        "Post sagittal depth & limbal vault readings for scleral fits.",
+        "List current lens material, Dk/t and wear schedule.",
+        "Students welcome — attendings endorse the top clinical pearls."
+      ]
+    },
+    {
+      "id": "topic-myopia",
+      "name": "Pediatrics & Myopia",
+      "slug": "myopia",
+      "description": "Axial elongation arrest, 0.05% vs 0.025% atropine efficacy, Ortho-K adjustments, and binocular vision anomalies.",
+      "iconName": "Baby",
+      "bannerColor": "from-purple-500/20 to-pink-500/10 text-purple-500 border-purple-500/30",
+      "gradient": "from-purple-500 via-pink-500 to-indigo-500",
+      "imageUrl": "https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=600&q=80",
+      "followersCount": 3910,
+      "questionsCount": 284,
+      "isFollowed": true,
+      "isRecommended": true,
+      "isStudentFriendly": true,
+      "trendingTags": [
+        "#LAMPStudy",
+        "#LowDoseAtropine",
+        "#Ortho-K",
+        "#AxialLength",
+        "#MyopiaControl"
+      ],
+      "recentActivity": "9 inquiries active • Strong pediatric interest",
+      "categoryId": "cat-peds",
+      "weeklyAsks": 9,
+      "acceptanceRate": 89,
+      "hubRules": [
+        "Always post the axial length trend, not just the refraction.",
+        "Cite the study (LAMP, AOK, CITT) behind any protocol claim.",
+        "Remove parent- and school-identifying details from photos."
+      ]
+    },
+    {
+      "id": "topic-dry-eye",
+      "name": "Dry Eye & Aesthetics",
+      "slug": "dry-eye",
+      "description": "Interventional IPL, RF, meibography analysis, autologous serum drops, neurotrophic keratitis, and Demodex blepharitis.",
+      "iconName": "Droplets",
+      "bannerColor": "from-sky-500/20 to-cyan-500/10 text-sky-500 border-sky-500/30",
+      "gradient": "from-sky-500 via-cyan-500 to-blue-500",
+      "imageUrl": "https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&w=600&q=80",
+      "followersCount": 4210,
+      "questionsCount": 312,
+      "isFollowed": false,
+      "isPopular": true,
+      "isTrending": true,
+      "isStudentFriendly": true,
+      "trendingTags": [
+        "#Lotilaner",
+        "#Xdemvy",
+        "#IPLProtocol",
+        "#Meibography",
+        "#Neurotrophic"
+      ],
+      "recentActivity": "Hot protocol updates for Demodex & IPL",
+      "categoryId": "cat-anterior",
+      "weeklyAsks": 10,
+      "acceptanceRate": 87,
+      "hubRules": [
+        "Attach meibography grade and TBUT in seconds.",
+        "List prior therapies tried before asking for escalation.",
+        "Share IPL settings with device model and Fitzpatrick type."
+      ]
+    },
+    {
+      "id": "topic-cataract",
+      "name": "Cataract & Surgical",
+      "slug": "cataract",
+      "description": "Premium presbyopia IOL calculations, dysphotopsia resolution, post-op TASS vs endophthalmitis, and corneal edema.",
+      "iconName": "Layers",
+      "bannerColor": "from-rose-500/20 to-red-500/10 text-rose-500 border-rose-500/30",
+      "gradient": "from-rose-500 via-red-500 to-pink-600",
+      "imageUrl": "https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=600&q=80",
+      "followersCount": 3450,
+      "questionsCount": 198,
+      "isFollowed": false,
+      "trendingTags": [
+        "#ToricIOL",
+        "#EDOF",
+        "#Dysphotopsia",
+        "#TASSvsEndo",
+        "#CornealEdema"
+      ],
+      "recentActivity": "Surgical co-management discussion active",
+      "categoryId": "cat-surgical",
+      "weeklyAsks": 7,
+      "acceptanceRate": 92,
+      "hubRules": [
+        "Post the biometry / IOL power strategy with the ask.",
+        "Distinguish day-1 from week-1 post-op questions.",
+        "Suspected TASS or endophthalmitis threads are STAT by default."
+      ]
+    },
+    {
+      "id": "topic-pharma",
+      "name": "Therapeutics & Systemic",
+      "slug": "pharma",
+      "description": "Off-label prescribing, GLP-1 receptor agonist ocular sequelae, Plaquenil screening protocols, and steroid response management.",
+      "iconName": "Pill",
+      "bannerColor": "from-violet-500/20 to-indigo-500/10 text-violet-500 border-violet-500/30",
+      "gradient": "from-violet-500 via-purple-600 to-indigo-600",
+      "imageUrl": "https://images.unsplash.com/photo-1471864190281-a93a3070b6de?auto=format&fit=crop&w=600&q=80",
+      "followersCount": 2980,
+      "questionsCount": 176,
+      "isFollowed": false,
+      "isRecommended": true,
+      "isTrending": true,
+      "isStudentFriendly": true,
+      "trendingTags": [
+        "#GLP1Retinopathy",
+        "#Plaquenil",
+        "#SteroidResponse",
+        "#Netarsudil",
+        "#OffLabel"
+      ],
+      "recentActivity": "New clinical trials and dosing alerts",
+      "categoryId": "cat-medical",
+      "weeklyAsks": 8,
+      "acceptanceRate": 90,
+      "hubRules": [
+        "Cite the trial (SUSTAIN-6, VICI, etc.) behind every claim.",
+        "List the full systemic medication table before interaction asks.",
+        "Any dosing change needs attending-level confirmation."
+      ]
+    },
+    {
+      "id": "topic-uveitis",
+      "name": "Uveitis & Inflammation",
+      "slug": "uveitis",
+      "description": "Anterior uveitis workups, HLA-B27 & JIA associations, sarcoid labs, steroid taper pacing, and masquerade syndromes.",
+      "iconName": "Flame",
+      "bannerColor": "from-rose-500/20 to-red-500/10 text-rose-500 border-rose-500/30",
+      "gradient": "from-rose-500 via-red-500 to-orange-500",
+      "imageUrl": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=600&q=80",
+      "followersCount": 2180,
+      "questionsCount": 148,
+      "isFollowed": false,
+      "isTrending": true,
+      "isStudentFriendly": true,
+      "trendingTags": [
+        "#HLAB27",
+        "#Sarcoidosis",
+        "#JIAUveitis",
+        "#SteroidTaper",
+        "#Masquerade"
+      ],
+      "recentActivity": "9 active inflammatory workups this week",
+      "categoryId": "cat-medical",
+      "weeklyAsks": 9,
+      "acceptanceRate": 82,
+      "hubRules": [
+        "Post anterior chamber cell & flare grade with the ask.",
+        "List systemic history: IBD, sarcoid, serologies, HLA status.",
+        "For tapers, state current drop strength and daily frequency."
+      ]
+    },
+    {
+      "id": "topic-clfit",
+      "name": "Contact Lens Fitting",
+      "slug": "contact-lens-fitting",
+      "description": "Soft toric stability, multifocal optics, Ortho-K night lenses, Dk/t calculations, and daily-disposable troubleshooting.",
+      "iconName": "Target",
+      "bannerColor": "from-cyan-500/20 to-sky-500/10 text-cyan-500 border-cyan-500/30",
+      "gradient": "from-cyan-500 via-sky-500 to-blue-500",
+      "imageUrl": "https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&w=600&q=80",
+      "followersCount": 2860,
+      "questionsCount": 201,
+      "isFollowed": false,
+      "isTrending": true,
+      "isStudentFriendly": true,
+      "trendingTags": [
+        "#Multifocal",
+        "#ToricStability",
+        "#OrthoK",
+        "#DKt",
+        "#DailyDisposables"
+      ],
+      "recentActivity": "11 fitting challenges posted this week",
+      "categoryId": "cat-anterior",
+      "weeklyAsks": 11,
+      "acceptanceRate": 88,
+      "hubRules": [
+        "Include base curve, diameter and over-refraction.",
+        "Note photopic & scotopic pupil sizes for multifocal asks.",
+        "Post lens rotation marks (laser) photos for toric issues."
+      ]
+    },
+    {
+      "id": "topic-kconus",
+      "name": "Keratoconus & Cross-Linking",
+      "slug": "keratoconus",
+      "description": "Pentacam Kmax & PPS staging, epi-on vs epi-off CXL protocols, Intacs segments, and progression criteria consensus.",
+      "iconName": "Cone",
+      "bannerColor": "from-indigo-500/20 to-violet-500/10 text-indigo-500 border-indigo-500/30",
+      "gradient": "from-indigo-500 via-violet-500 to-purple-500",
+      "imageUrl": "https://images.unsplash.com/photo-1582719471384-894fbb16e074?auto=format&fit=crop&w=600&q=80",
+      "followersCount": 3320,
+      "questionsCount": 247,
+      "isFollowed": true,
+      "isPopular": true,
+      "isRecommended": true,
+      "isStudentFriendly": true,
+      "trendingTags": [
+        "#Kmax",
+        "#CXL",
+        "#Pentacam",
+        "#Intacs",
+        "#Hydrops"
+      ],
+      "recentActivity": "Progression-threshold consensus draft pinned",
+      "categoryId": "cat-anterior",
+      "weeklyAsks": 8,
+      "acceptanceRate": 91,
+      "hubRules": [
+        "Attach Pentacam 4-map (Kmax, PPS, thinnest pachymetry).",
+        "Document progression rate before discussing CXL timing.",
+        "Ask about eye-rubbing cessation counseling on every case."
+      ]
+    },
+    {
+      "id": "topic-bvvt",
+      "name": "Binocular Vision & VT",
+      "slug": "binocular-vision",
+      "description": "Convergence insufficiency therapy, fusional vergence reserves, accommodation anomalies, and vision therapy home programs.",
+      "iconName": "Focus",
+      "bannerColor": "from-violet-500/20 to-purple-500/10 text-violet-500 border-violet-500/30",
+      "gradient": "from-violet-500 via-purple-500 to-fuchsia-500",
+      "imageUrl": "https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=600&q=80",
+      "followersCount": 1840,
+      "questionsCount": 132,
+      "isFollowed": false,
+      "isRecommended": true,
+      "isStudentFriendly": true,
+      "trendingTags": [
+        "#ConvergenceInsufficiency",
+        "#NPC",
+        "#VergenceVT",
+        "#Accommodation",
+        "#CITT"
+      ],
+      "recentActivity": "CI home-protocol templates updated",
+      "categoryId": "cat-peds",
+      "weeklyAsks": 6,
+      "acceptanceRate": 86,
+      "hubRules": [
+        "Post NPC, PFV blur/break/recover and near phoria numbers.",
+        "Reference CITT outcomes when comparing VT protocols.",
+        "Include school impact notes for pediatric therapy plans."
+      ]
+    },
+    {
+      "id": "topic-strab",
+      "name": "Strabismus & Amblyopia",
+      "slug": "strabismus-amblyopia",
+      "description": "Patching vs atropine dosing, stereoacuity milestones, incomitancy workups, and co-managed surgical referrals.",
+      "iconName": "Crosshair",
+      "bannerColor": "from-fuchsia-500/20 to-pink-500/10 text-fuchsia-500 border-fuchsia-500/30",
+      "gradient": "from-fuchsia-500 via-pink-500 to-rose-500",
+      "imageUrl": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=600&q=80",
+      "followersCount": 1610,
+      "questionsCount": 118,
+      "isFollowed": false,
+      "isRecommended": true,
+      "isStudentFriendly": true,
+      "trendingTags": [
+        "#Amblyopia",
+        "#AtropineVsPatching",
+        "#Stereoacuity",
+        "#Parks3Step",
+        "#PEDIG"
+      ],
+      "recentActivity": "PEDIG adherence hot-topics under review",
+      "categoryId": "cat-peds",
+      "weeklyAsks": 5,
+      "acceptanceRate": 89,
+      "hubRules": [
+        "State current acuities (optotypes!) and fixation pattern.",
+        "Document glasses-wear duration before escalation debates.",
+        "Surgical referrals: include measured deviations at distance/near."
+      ]
+    },
+    {
+      "id": "topic-refractive",
+      "name": "Refractive Surgery Co-Mgmt",
+      "slug": "refractive-co-mgmt",
+      "description": "LASIK/PRK candidacy topography, SMILE referrals, post-op steroid protocols, and ectasia risk screening consensus.",
+      "iconName": "Zap",
+      "bannerColor": "from-teal-500/20 to-emerald-500/10 text-teal-500 border-teal-500/30",
+      "gradient": "from-teal-500 via-emerald-500 to-green-500",
+      "imageUrl": "https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=600&q=80",
+      "followersCount": 2450,
+      "questionsCount": 176,
+      "isFollowed": false,
+      "isPopular": true,
+      "trendingTags": [
+        "#LASIK",
+        "#SMILE",
+        "#PentacamEctasia",
+        "#PostOpDrops",
+        "#TransPRK"
+      ],
+      "recentActivity": "Candidacy screening checklist v2 pinned",
+      "categoryId": "cat-surgical",
+      "weeklyAsks": 7,
+      "acceptanceRate": 93,
+      "hubRules": [
+        "Include CCT, refraction stability and topography maps.",
+        "Compute tissue Removed % and residual stromal bed in asks.",
+        "Post-op day timeline must accompany drop-protocol questions."
+      ]
+    },
+    {
+      "id": "topic-oct",
+      "name": "OCT & Imaging",
+      "slug": "oct-imaging",
+      "description": "B-scan artifact rejection, GCC vs RNFL analytics, OCT-A choriocapillaris slab reads, and widefield imaging protocols.",
+      "iconName": "ScanEye",
+      "bannerColor": "from-sky-500/20 to-blue-500/10 text-sky-500 border-sky-500/30",
+      "gradient": "from-sky-500 via-blue-500 to-indigo-500",
+      "imageUrl": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=600&q=80",
+      "followersCount": 3740,
+      "questionsCount": 289,
+      "isFollowed": true,
+      "isTrending": true,
+      "isStudentFriendly": true,
+      "trendingTags": [
+        "#OCTA",
+        "#GCC",
+        "#ArtifactRejection",
+        "#Choriocapillaris",
+        "#Segmentation"
+      ],
+      "recentActivity": "12 image-review threads open right now",
+      "categoryId": "cat-tech",
+      "weeklyAsks": 12,
+      "acceptanceRate": 84,
+      "hubRules": [
+        "Post scan quality index with every B-scan question.",
+        "Annotate segmentation errors before asking for reads.",
+        "Pair structure (OCT) with function (VF) when available."
+      ]
+    },
+    {
+      "id": "topic-ai",
+      "name": "AI & Digital Health",
+      "slug": "ai-digital-health",
+      "description": "Autonomous DR screening, fundus AI graders, tele-optometry workflows, EHR automation, and device validation claims.",
+      "iconName": "Bot",
+      "bannerColor": "from-amber-500/20 to-orange-500/10 text-amber-500 border-amber-500/30",
+      "gradient": "from-amber-500 via-orange-500 to-red-500",
+      "imageUrl": "https://images.unsplash.com/photo-1471864190281-a93a3070b6de?auto=format&fit=crop&w=600&q=80",
+      "followersCount": 1980,
+      "questionsCount": 94,
+      "isFollowed": false,
+      "isTrending": true,
+      "isStudentFriendly": true,
+      "trendingTags": [
+        "#AutonomousDR",
+        "#TeleOptometry",
+        "#AIValidation",
+        "#FundusGrading",
+        "#EHR"
+      ],
+      "recentActivity": "Fastest-growing hub • 14 new asks this week",
+      "categoryId": "cat-tech",
+      "weeklyAsks": 14,
+      "acceptanceRate": 78,
+      "hubRules": [
+        "Name the device & FDA clearance status in deployment asks.",
+        "Never post identifiable patient data in telehealth threads.",
+        "Vendor marketing posts are removed — share outcomes instead."
+      ]
+    },
+    {
+      "id": "topic-retinaimaging",
+      "name": "Retina Imaging Roundtable",
+      "slug": "retina-imaging",
+      "description": "Ultra-widefield grading, en-face OCT, fundus autofluorescence pattern reads, and weekly peer image-review case rounds.",
+      "iconName": "Microscope",
+      "bannerColor": "from-blue-500/20 to-indigo-500/10 text-blue-500 border-blue-500/30",
+      "gradient": "from-blue-500 via-indigo-500 to-blue-600",
+      "imageUrl": "https://images.unsplash.com/photo-1582750433449-648ed127bb54?auto=format&fit=crop&w=600&q=80",
+      "followersCount": 1520,
+      "questionsCount": 106,
+      "isFollowed": false,
+      "isStudentFriendly": true,
+      "trendingTags": [
+        "#UWF",
+        "#EnFaceOCT",
+        "#FAF",
+        "#CaseRounds",
+        "#Grading"
+      ],
+      "recentActivity": "Friday image rounds • new case drop weekly",
+      "categoryId": "cat-tech",
+      "weeklyAsks": 6,
+      "acceptanceRate": 81,
+      "hubRules": [
+        "One image set per thread — crop away patient identifiers.",
+        "State device (Optos, Eidon, Spectralis) and field of view.",
+        "Weekly round threads: guess the diagnosis before scrolling."
+      ]
+    },
+    {
+      "id": "topic-billing",
+      "name": "Practice Management & Billing",
+      "slug": "practice-billing",
+      "description": "CPT & ICD-10 coding, medical-necessity documentation, 92004 vs -02 dilemmas, and payer appeal win strategies.",
+      "iconName": "Receipt",
+      "bannerColor": "from-blue-500/20 to-indigo-500/10 text-blue-500 border-blue-500/30",
+      "gradient": "from-blue-500 via-indigo-500 to-violet-500",
+      "imageUrl": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=600&q=80",
+      "followersCount": 2680,
+      "questionsCount": 214,
+      "isFollowed": false,
+      "isPopular": true,
+      "trendingTags": [
+        "#CPT",
+        "#ICD10",
+        "#MedicalNecessity",
+        "#PriorAuth",
+        "#Appeals"
+      ],
+      "recentActivity": "Medicare policy digest • weekly updates",
+      "categoryId": "cat-practice",
+      "weeklyAsks": 10,
+      "acceptanceRate": 76,
+      "hubRules": [
+        "Redact ALL patient identifiers from EOB screenshots.",
+        "State payer, plan type and region — rules vary wildly.",
+        "Coding advice is education, not legal counsel."
+      ]
+    },
+    {
+      "id": "topic-students",
+      "name": "Students & New Grads",
+      "slug": "students-new-grads",
+      "description": "Board prep for every discipline (NBEO, USMLE & more), residency and fellowship applications, first-job contract review, and cross-discipline mentorship threads moderated by attending clinicians.",
+      "iconName": "GraduationCap",
+      "bannerColor": "from-emerald-500/20 to-teal-500/10 text-emerald-500 border-emerald-500/30",
+      "gradient": "from-emerald-500 via-teal-500 to-cyan-500",
+      "imageUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&auto=format&fit=crop&q=80",
+      "followersCount": 4120,
+      "questionsCount": 388,
+      "isFollowed": true,
+      "isTrending": true,
+      "isStudentFriendly": true,
+      "trendingTags": [
+        "#NBEO",
+        "#ResidencyMatch",
+        "#FirstJob",
+        "#Contracts",
+        "#Mentorship"
+      ],
+      "recentActivity": "Most welcoming hub • students answer daily",
+      "categoryId": "cat-practice",
+      "weeklyAsks": 16,
+      "acceptanceRate": 72,
+      "hubRules": [
+        "Contract reviews: anonymize practice names & regions.",
+        "NBEO threads use spoiler tags for recent exam content.",
+        "Attending mentors endorse answers — cite sources where possible."
+      ]
+    },
+    {
+      "id": "topic-optics",
+      "name": "Optics & Dispensing",
+      "slug": "optics-dispensing",
+      "description": "Prism slab-off calculations, PAL design selection, high-Rx lens materials, and digital freeform troubleshooting.",
+      "iconName": "Glasses",
+      "bannerColor": "from-teal-500/20 to-cyan-500/10 text-teal-500 border-teal-500/30",
+      "gradient": "from-teal-500 via-cyan-500 to-sky-500",
+      "imageUrl": "https://images.unsplash.com/photo-1574258495973-f010dfbb5371?auto=format&fit=crop&w=600&q=80",
+      "followersCount": 1720,
+      "questionsCount": 143,
+      "isFollowed": false,
+      "isRecommended": true,
+      "isStudentFriendly": true,
+      "trendingTags": [
+        "#SlabOff",
+        "#PALDesign",
+        "#Prism",
+        "#HighRx",
+        "#Freeform"
+      ],
+      "recentActivity": "Prism worksheet templates refreshed",
+      "categoryId": "cat-practice",
+      "weeklyAsks": 5,
+      "acceptanceRate": 87,
+      "hubRules": [
+        "Post full Rx, frame measurements and vertex distance.",
+        "Prism asks: state the optical issue at distance vs near.",
+        "Material advice must include Abbe value and impact rating."
+      ]
+    },
+    {
+      "id": "topic-retina-surgery",
+      "name": "Retina & Vitreous Surgery",
+      "slug": "retina-vitreous-surgery",
+      "description": "Membrane peeling & macular hole face-down protocols, retinal detachment tamponade selection, endophthalmitis gatekeeping, and MD–OD post-op co-management.",
+      "iconName": "Microscope",
+      "bannerColor": "from-rose-500/20 to-red-500/10 text-rose-500 border-rose-500/30",
+      "gradient": "from-red-500 via-rose-500 to-orange-500",
+      "imageUrl": "https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=600&q=80",
+      "followersCount": 2140,
+      "questionsCount": 156,
+      "isFollowed": false,
+      "isTrending": true,
+      "isStudentFriendly": true,
+      "trendingTags": [
+        "#MacularHole",
+        "#Tamponade",
+        "#RDRepair",
+        "#ScleralBuckle",
+        "#FaceDown"
+      ],
+      "recentActivity": "Fellow-led OR debriefs • weekly surgical case reviews",
+      "categoryId": "cat-surgical",
+      "weeklyAsks": 8,
+      "acceptanceRate": 90,
+      "hubRules": [
+        "State device, tamponade agent and post-op day with every ask.",
+        "Co-management questions: include the surgeon preference card first.",
+        "De-identify all OR videos and fundus photos before posting."
+      ]
+    },
+    {
+      "id": "topic-lowvision",
+      "name": "Low Vision & Rehabilitation",
+      "slug": "low-vision-rehabilitation",
+      "description": "Magnification & eccentric viewing training, certified vision-rehab device fittings, driving and employment assessments, and multidisciplinary low-vision referrals.",
+      "iconName": "Accessibility",
+      "bannerColor": "from-teal-500/20 to-emerald-500/10 text-teal-500 border-teal-500/30",
+      "gradient": "from-emerald-500 via-teal-500 to-cyan-500",
+      "imageUrl": "https://images.unsplash.com/photo-1574258495973-f010dfbb5371?auto=format&fit=crop&w=600&q=80",
+      "followersCount": 1240,
+      "questionsCount": 87,
+      "isFollowed": false,
+      "isRecommended": true,
+      "isStudentFriendly": true,
+      "trendingTags": [
+        "#LowVisionAids",
+        "#EccentricViewing",
+        "#CertifiedVRT",
+        "#DrivingAssessment",
+        "#PediatricLV"
+      ],
+      "recentActivity": "New device-fitting templates shared by the community",
+      "categoryId": "cat-practice",
+      "weeklyAsks": 4,
+      "acceptanceRate": 85,
+      "hubRules": [
+        "Document best-corrected acuity and the patient’s task goals, not just the Rx.",
+        "List devices already trialed before asking for escalation advice.",
+        "Remove patient-identifying details from home-visit stories."
+      ]
+    },
+    {
+      "id": "topic-ophthalmic-assisting",
+      "name": "Ophthalmic Assisting & Imaging",
+      "slug": "ophthalmic-assisting-imaging",
+      "description": "Technician- and nurse-led workups, OCT & fundus photography protocols, JCAHPO/OSC skill growth, injection-day workflows, and clinic efficiency.",
+      "iconName": "Syringe",
+      "bannerColor": "from-sky-500/20 to-cyan-500/10 text-sky-500 border-sky-500/30",
+      "gradient": "from-cyan-500 via-sky-500 to-indigo-500",
+      "imageUrl": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=600&q=80",
+      "followersCount": 1680,
+      "questionsCount": 121,
+      "isFollowed": false,
+      "isTrending": true,
+      "isStudentFriendly": true,
+      "trendingTags": [
+        "#JCAHPO",
+        "#ImagingProtocols",
+        "#WorkupEfficiency",
+        "#InjectionDay",
+        "#TechTraining"
+      ],
+      "recentActivity": "Imaging protocol cheat-sheets refreshed for the new quarter",
+      "categoryId": "cat-tech",
+      "weeklyAsks": 7,
+      "acceptanceRate": 83,
+      "hubRules": [
+        "Post raw image output with device settings, not screenshots of screenshots.",
+        "Scope-of-practice questions: name your state or country first.",
+        "De-identify every patient-facing document before sharing."
+      ]
+    }
+  ]
+}

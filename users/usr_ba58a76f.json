@@ -1,0 +1,17 @@
+{
+  "schema": "focuslinks.user/1",
+  "id": "doc-nadia-rahmani",
+  "emailSha": "58d375460b4800c8adad68755af1d7e3884f979b73471b11bb817f7b72b9bf4d",
+  "membershipId": "FL-7207-OD",
+  "displayName": "Nadia Rahmani",
+  "roleId": "student",
+  "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&auto=format&fit=crop&q=80",
+  "credential": {
+    "algo": "bcrypt",
+    "cost": 12,
+    "hash": "$2b$12$2j44B6XyX75spD00s1BT1ewcySZeI33l3aJc5GJJA.oFmn0VQm3F.",
+    "rotatedAt": "2026-12-03T06:19:30.253Z"
+  },
+  "seed": true,
+  "createdAt": "2026-12-03T06:19:30.253Z"
+}

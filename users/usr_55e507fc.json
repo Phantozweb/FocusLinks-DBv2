@@ -1,0 +1,17 @@
+{
+  "schema": "focuslinks.user/1",
+  "id": "doc-andre-boucher",
+  "emailSha": "efe4cc31133ed0043222ba7e1271a11bb5585a6af3370e438a325dd8dfba02a9",
+  "membershipId": "FL-3148-OD",
+  "displayName": "Dr. Andre Boucher",
+  "roleId": "resident",
+  "avatar": "https://images.unsplash.com/photo-1599566150163-29194dcaad36?w=400&auto=format&fit=crop&q=80",
+  "credential": {
+    "algo": "bcrypt",
+    "cost": 12,
+    "hash": "$2b$12$rEkUGqYCxgSR3oHHisvx1uPu1UpXnLoP9TAMCrM.h8MFk70EL.Wee",
+    "rotatedAt": "2026-12-03T06:19:30.253Z"
+  },
+  "seed": true,
+  "createdAt": "2026-12-03T06:19:30.253Z"
+}

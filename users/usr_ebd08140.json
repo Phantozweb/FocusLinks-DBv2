@@ -1,0 +1,17 @@
+{
+  "schema": "focuslinks.user/1",
+  "id": "doc-sofia-marchetti",
+  "emailSha": "cf6ece170579ee62b90c10d05b1989b3b00475105d09c98a4d4f939acbe4dd41",
+  "membershipId": "FL-1336-OD",
+  "displayName": "Sofia Marchetti",
+  "roleId": "orthoptist",
+  "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400&auto=format&fit=crop&q=80",
+  "credential": {
+    "algo": "bcrypt",
+    "cost": 12,
+    "hash": "$2b$12$ARUtqwI1uhf9N62FpnnJH.zP957Saf.FPhqTO5/yVMQJjWMxYr17K",
+    "rotatedAt": "2026-12-03T06:19:30.253Z"
+  },
+  "seed": true,
+  "createdAt": "2026-12-03T06:19:30.253Z"
+}

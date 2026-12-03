@@ -1,0 +1,78 @@
+{
+  "schema": "focuslinks.directory-filters/1",
+  "filters": [
+    {
+      "id": "all",
+      "label": "All Professionals",
+      "roles": [
+        "ophthalmologist",
+        "optometrist",
+        "optician",
+        "orthoptist",
+        "ophthalmic-nurse",
+        "ophthalmic-technician",
+        "vision-scientist",
+        "educator",
+        "resident",
+        "student",
+        "industry",
+        "public-health"
+      ]
+    },
+    {
+      "id": "ophthalmology",
+      "label": "Ophthalmology",
+      "roles": [
+        "ophthalmologist",
+        "resident"
+      ]
+    },
+    {
+      "id": "optometry",
+      "label": "Optometry",
+      "roles": [
+        "optometrist"
+      ]
+    },
+    {
+      "id": "optical",
+      "label": "Opticians & Optical",
+      "roles": [
+        "optician"
+      ]
+    },
+    {
+      "id": "allied",
+      "label": "Orthoptics, Nursing & Imaging",
+      "roles": [
+        "orthoptist",
+        "ophthalmic-nurse",
+        "ophthalmic-technician"
+      ]
+    },
+    {
+      "id": "research",
+      "label": "Research & Academia",
+      "roles": [
+        "vision-scientist",
+        "educator"
+      ]
+    },
+    {
+      "id": "trainee",
+      "label": "Students & Residents",
+      "roles": [
+        "resident",
+        "student"
+      ]
+    },
+    {
+      "id": "impact",
+      "label": "Industry & Public Health",
+      "roles": [
+        "industry",
+        "public-health"
+      ]
+    }
+  ]
+}

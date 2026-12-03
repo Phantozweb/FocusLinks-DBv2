@@ -1,0 +1,48 @@
+{
+  "schema": "focuslinks.circle-threads/1",
+  "updated": "2026-12-03T06:19:30.253Z",
+  "count": 3,
+  "threads": [
+    {
+      "id": "ct-1",
+      "circleId": "grp-1",
+      "createdAt": "2 hours ago",
+      "title": "Managing quadrant-specific blanching on 18.5mm sclerals with 320µm toricity",
+      "content": "Colleagues, fitting a 42yo post-penetrating keratoplasty patient. Central vault is ideal at 240µm at 4 hours post-insertion. However, noticing marked conjunctival vessel compression along the 120° to 150° axis. Would you flatten just the second landing zone or incorporate an asymmetric oval limbal vault?",
+      "flair": "Clinical Dilemma",
+      "flairColor": "rose",
+      "upvotes": 48,
+      "userVote": "up",
+      "commentsCount": 19,
+      "image": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&auto=format&fit=crop&q=80",
+      "isPinned": true,
+      "authorId": "doc-amara-thorne"
+    },
+    {
+      "id": "ct-2",
+      "circleId": "grp-1",
+      "createdAt": "5 hours ago",
+      "title": "Anterior Segment OCT Vault Nomogram: Settling Rate over 8 Hours",
+      "content": "Here is our clinic’s compiled settling data across 140 consecutive diagnostic fittings. On average, we observe 90–120µm of settling between insertion and hour 6. If you are fitting below 200µm at minute 30, you will likely cause touch before end of day.",
+      "flair": "Protocol & Data",
+      "flairColor": "emerald",
+      "upvotes": 92,
+      "userVote": "up",
+      "commentsCount": 34,
+      "authorId": "doc-sirenjeev"
+    },
+    {
+      "id": "ct-3",
+      "circleId": "grp-4",
+      "createdAt": "3 hours ago",
+      "title": "Bilateral Unexplained Disc Edema in an Asymptomatic 11-Year-Old Boy",
+      "content": "Routine exam. Visual acuity 20/20 OU. Color plates 14/14 Ishihara. Pupils equal, round, and reactive without RAPD. Dilated fundus examination revealed elevated, blurry optic disc margins bilaterally without peripapillary hemorrhages. Spectralis OCT shows burried optic nerve head drusen (ONHD) with hyporeflective core and hyperreflective margins. Saved patient from unnecessary LP!",
+      "flair": "Differential Solved",
+      "flairColor": "blue",
+      "upvotes": 114,
+      "commentsCount": 42,
+      "image": "https://images.unsplash.com/photo-1516549655169-df83a0774514?w=800&auto=format&fit=crop&q=80",
+      "authorId": "doc-marcus-chen"
+    }
+  ]
+}

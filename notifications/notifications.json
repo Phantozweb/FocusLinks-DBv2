@@ -1,0 +1,47 @@
+{
+  "schema": "focuslinks.notifications/1",
+  "updated": "2026-12-03T06:19:30.253Z",
+  "count": 4,
+  "notifications": [
+    {
+      "id": "notif-1",
+      "type": "endorsement",
+      "actorName": "Dr. Marcus Chen",
+      "actorAvatar": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=200&auto=format&fit=crop&q=80",
+      "actorCredentials": "OD, FAAO",
+      "text": "endorsed your clinical specialty in Scleral Lens Design & Ectasia Fitting",
+      "timeAgo": "15m ago",
+      "unread": true
+    },
+    {
+      "id": "notif-2",
+      "type": "comment",
+      "actorName": "Dr. Amara Thorne",
+      "actorAvatar": "https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=200&auto=format&fit=crop&q=80",
+      "actorCredentials": "OD, MS, FAAO",
+      "text": "replied to your thread: \"Also worth ruling out subtle conjunctival prolapse over the limbus...\"",
+      "timeAgo": "45m ago",
+      "unread": true
+    },
+    {
+      "id": "notif-3",
+      "type": "connection",
+      "actorName": "Dr. Sarah Jenkins",
+      "actorAvatar": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=200&auto=format&fit=crop&q=80",
+      "actorCredentials": "OD (Cornea Specialist)",
+      "text": "accepted your Optometric Colleague Connection request",
+      "timeAgo": "2h ago",
+      "unread": false
+    },
+    {
+      "id": "notif-4",
+      "type": "repost",
+      "actorName": "Vision Vanguard Eye Center",
+      "actorAvatar": "https://images.unsplash.com/photo-1583912267670-6575ad472688?w=200&auto=format&fit=crop&q=80",
+      "actorCredentials": "Clinic Partner",
+      "text": "reposted your Clinical Pearl on Scleral Lens Mid-Day Fogging",
+      "timeAgo": "5h ago",
+      "unread": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "focuslinks.user/1",
+  "id": "doc-tariq-al-mansoor",
+  "emailSha": "bf012886398cf7dd3fc425495e429b84e72052a8dfa76bdade96e9389f8a5ab9",
+  "membershipId": "FL-3908-OD",
+  "displayName": "Dr. Tariq Al-Mansoor",
+  "roleId": "ophthalmologist",
+  "avatar": "https://images.unsplash.com/photo-1537368910025-700350fe46c7?w=400&auto=format&fit=crop&q=80",
+  "credential": {
+    "algo": "bcrypt",
+    "cost": 12,
+    "hash": "$2b$12$6CweA1mEaUQMt./VjJbmXeVSdAnSS7chzfXM9IJULJSdZPCEGNOQm",
+    "rotatedAt": "2026-12-03T06:19:30.253Z"
+  },
+  "seed": true,
+  "createdAt": "2026-12-03T06:19:30.253Z"
+}

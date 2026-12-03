@@ -1,0 +1,108 @@
+{
+  "schema": "focuslinks.stories/1",
+  "updated": "2026-12-03T06:19:30.253Z",
+  "count": 6,
+  "stories": [
+    {
+      "id": "story-1",
+      "title": "Slit Lamp: Salzmann Nodule",
+      "thumbnail": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=600&auto=format&fit=crop&q=80",
+      "category": "Cornea",
+      "modality": "Slit Lamp Bio",
+      "urgency": "case-of-day",
+      "caseDescription": "62yo female presenting with foreign body sensation and irregular astigmatism. Slit lamp reveals elevated blue-white subepithelial nodular deposits anterior to Bowman’s layer.",
+      "diagnosis": "Salzmann’s Nodular Degeneration",
+      "findings": [
+        "Bluish-gray elevated subepithelial masses at 2 and 7 o’clock",
+        "Corneal topography demonstrates 2.75D of asymmetric irregular astigmatism",
+        "Positive fluorescein pooling around nodule bases"
+      ],
+      "treatment": "Superficial keratectomy followed by amniotic membrane graft and custom therapeutic bandage lens.",
+      "authorId": "doc-sirenjeev"
+    },
+    {
+      "id": "story-2",
+      "title": "Biometry: +0.38mm Axial Elongation",
+      "thumbnail": "https://images.unsplash.com/photo-1516549655169-df83a0774514?w=600&auto=format&fit=crop&q=80",
+      "category": "Myopia",
+      "modality": "Optical Biometry",
+      "urgency": "routine",
+      "caseDescription": "9yo male with -4.25D progression (-1.25D in 10 months). Axial length measured at 25.12mm via optical biometry.",
+      "diagnosis": "Rapid Axial Myopia Progression",
+      "findings": [
+        "Axial length elongation rate: 0.42mm/year (significantly above age normative curve)",
+        "Accommodative lag: +1.75D on MEM retinoscopy"
+      ],
+      "treatment": "Dual-therapy: Ortho-K nocturnal corneal reshaping + bedtime 0.05% compounded preservative-free atropine ophthalmic solution.",
+      "authorId": "doc-marcus-chen"
+    },
+    {
+      "id": "story-3",
+      "title": "EDI-OCT: Early RNFL Notch",
+      "thumbnail": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=600&auto=format&fit=crop&q=80",
+      "category": "Glaucoma",
+      "modality": "Spectralis OCT",
+      "urgency": "urgent",
+      "caseDescription": "54yo male with IOP 22 OD, 24 OS. Humphrey 24-2C demonstrates superior paracentral scotoma correlating with inferotemporal RNFL thinning on OCT.",
+      "diagnosis": "Primary Open Angle Glaucoma (Stage 1)",
+      "findings": [
+        "Inferotemporal optic nerve rim thinning (violating ISNT rule)",
+        "RNFL thickness map reveals 62µm wedge defect",
+        "OCT-A shows reduced peripapillary capillary perfusion density"
+      ],
+      "treatment": "Selective Laser Trabeculoplasty (SLT) 360° followed by Latanoprost 0.005% evening drop; target IOP ≤ 15 mmHg.",
+      "authorId": "doc-amara-thorne"
+    },
+    {
+      "id": "story-4",
+      "title": "AS-OCT: 285µm Post-Graft Vault",
+      "thumbnail": "https://images.unsplash.com/photo-1583912267670-6575ad472688?w=600&auto=format&fit=crop&q=80",
+      "category": "Scleral",
+      "modality": "Optovue AS-OCT",
+      "urgency": "case-of-day",
+      "caseDescription": "48yo male post-penetrating keratoplasty (PKP) 8 years ago with high irregular astigmatism (7.50D cyl). BCVA in glasses 20/80.",
+      "diagnosis": "Post-Keratoplasty Astigmatism with Corneal Graft Host Junction Disparity",
+      "findings": [
+        "Central graft clearance measured at 285µm with AS-OCT",
+        "Limbal clearance maintained at 110µm without touch",
+        "Quadrant-specific landing zone eliminates sector blanching"
+      ],
+      "treatment": "Vaulted 18.0mm custom quadrant-specific scleral lens with front-surface toricity. BCVA restored to 20/20-2.",
+      "authorId": "doc-sirenjeev"
+    },
+    {
+      "id": "story-5",
+      "title": "Topography: Pellucid Ectasia Kissing Birds",
+      "thumbnail": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&auto=format&fit=crop&q=80",
+      "category": "Cornea",
+      "modality": "Pentacam HR",
+      "urgency": "routine",
+      "caseDescription": "34yo patient with classic inferior butterfly / kissing-birds pattern on sagittal curvature map. Significant high-order coma.",
+      "diagnosis": "Pellucid Marginal Degeneration (PMD)",
+      "findings": [
+        "Maximum keratometry (Kmax): 54.2 D localized to inferior 2mm periphery",
+        "Severe thinning 1.5mm above inferior limbus (pachymetry 390µm)",
+        "Normal central corneal thickness (525µm)"
+      ],
+      "treatment": "Corneal collagen cross-linking (CXL) followed by reverse-geometry scleral lens fitting.",
+      "authorId": "doc-marcus-chen"
+    },
+    {
+      "id": "story-6",
+      "title": "Meibography: Grade 3 Gland Tortuosity",
+      "thumbnail": "https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?w=600&auto=format&fit=crop&q=80",
+      "category": "Dry Eye",
+      "modality": "Keratograph 5M",
+      "urgency": "pearl",
+      "caseDescription": "46yo software engineer with evaporative dry eye and TBUT of 3 seconds. Infrared meibography reveals marked lower lid gland dropout.",
+      "diagnosis": "Obstructive Meibomian Gland Dysfunction",
+      "findings": [
+        "42% lower tarsal meibomian gland atrophy",
+        "Significant ductal dilation and terminal clubbing",
+        "Tear meniscus height (TMH): 0.14mm"
+      ],
+      "treatment": "Thermal pulsation therapy (LipiFlow) + 4-session IPL protocol with preservative-free perfluorohexyloctane drops.",
+      "authorId": "doc-amara-thorne"
+    }
+  ]
+}

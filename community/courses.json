@@ -1,0 +1,243 @@
+{
+  "schema": "focuslinks.courses/1",
+  "updated": "2026-12-03T06:19:30.253Z",
+  "count": 8,
+  "courses": [
+    {
+      "id": "ac-scleral",
+      "title": "Scleral Lens Fit Optimization: Profile to Landing Zone",
+      "blurb": "A case-driven masterclass on spherical and torus haptics, sagittal depth maths and landing-zone anatomy — finishing with twelve fully worked fits.",
+      "category": "Cornea & Contact Lens",
+      "level": "Advanced",
+      "icon": {
+        "render": "ScanEye"
+      },
+      "gradient": "from-blue-600 via-indigo-600 to-sky-500",
+      "lessons": 6,
+      "duration": "3h 40m",
+      "ceCredits": 4.5,
+      "instructor": {
+        "name": "Dr. Marcus Chen",
+        "credentials": "OD, FAAO, FSLS",
+        "profession": "optometrist"
+      },
+      "enrolled": 1842,
+      "rating": 4.9,
+      "updated": "Oct 2026",
+      "moduleTitles": [
+        "Sag & haptic geometry: reading the profile",
+        "Landing zones, blanching and torus haptics",
+        "Twelve worked fits, from first trial to dispense"
+      ],
+      "myProgress": 60,
+      "instructorId": "doc-marcus-chen"
+    },
+    {
+      "id": "ac-glauc-img",
+      "title": "Glaucoma Imaging Masterclass: OCT-A Meets Visual Fields",
+      "blurb": "Structure–function correlation in practice: pairing OCT-A angiocharts with HFA3 SITA trends to catch progression two visits earlier.",
+      "category": "Glaucoma & Imaging",
+      "level": "Intermediate",
+      "icon": {
+        "render": "Scan"
+      },
+      "gradient": "from-rose-500 via-red-400 to-orange-400",
+      "lessons": 8,
+      "duration": "5h 05m",
+      "ceCredits": 6,
+      "instructor": {
+        "name": "Dr. Amara Thorne",
+        "credentials": "OD, MS",
+        "profession": "optometrist"
+      },
+      "enrolled": 1264,
+      "rating": 4.8,
+      "updated": "Sep 2026",
+      "moduleTitles": [
+        "RNFL & GCC floors: what is actually normal",
+        "Hemifield asymmetry and angiocharts",
+        "Progression analysis beyond the event plot"
+      ],
+      "myProgress": 25,
+      "instructorId": "doc-amara-thorne"
+    },
+    {
+      "id": "ac-cataract",
+      "title": "Cataract Co-Management Blueprint",
+      "blurb": "The full co-management loop — biometry review, IOL conversations, post-op protocols and red-flag triage — written for optometric surgical partners.",
+      "category": "Surgical Care",
+      "level": "Intermediate",
+      "icon": {
+        "render": "Stethoscope"
+      },
+      "gradient": "from-emerald-500 via-teal-500 to-cyan-500",
+      "lessons": 7,
+      "duration": "4h 15m",
+      "ceCredits": 5,
+      "instructor": {
+        "name": "Dr. Hannah Weiss",
+        "credentials": "MD",
+        "profession": "ophthalmologist"
+      },
+      "enrolled": 2087,
+      "rating": 4.9,
+      "updated": "Oct 2026",
+      "moduleTitles": [
+        "Biometry & IOL planning for the co-manager",
+        "Day-1, week-1, month-1: protocols that scale",
+        "Red flags: cystoid macular edema and beyond"
+      ],
+      "isNew": true,
+      "instructorId": "doc-hannah-weiss"
+    },
+    {
+      "id": "ac-strab",
+      "title": "Pediatric Strabismus: The Orthoptic Assessment Pathway",
+      "blurb": "Sensorimotor examination from cover test to synoptophore, structured as a repeatable clinic pathway with age-specific interpretation tables.",
+      "category": "Pediatrics & Orthoptics",
+      "level": "Intermediate",
+      "icon": {
+        "render": "Baby"
+      },
+      "gradient": "from-violet-500 via-purple-500 to-fuchsia-500",
+      "lessons": 6,
+      "duration": "3h 20m",
+      "ceCredits": 4,
+      "instructor": {
+        "name": "Sofia Marchetti",
+        "credentials": "DOrth, CO",
+        "profession": "orthoptist"
+      },
+      "enrolled": 734,
+      "rating": 4.8,
+      "updated": "Aug 2026",
+      "moduleTitles": [
+        "Cover test & prism under three minutes",
+        "AC/A ratios and the near-distance puzzle",
+        "Synoptophore numbers, decoded"
+      ],
+      "instructorId": "doc-sofia-marchetti"
+    },
+    {
+      "id": "ac-inj",
+      "title": "Intravitreal Clinic: Nursing Protocols & Safety",
+      "blurb": "Setting up and running a high-volume intravitreal service: consent, pre-injection checklists, aseptic technique and adverse-event drills.",
+      "category": "Surgical Care",
+      "level": "Foundation",
+      "icon": {
+        "render": "Syringe"
+      },
+      "gradient": "from-pink-500 via-rose-500 to-red-400",
+      "lessons": 5,
+      "duration": "2h 30m",
+      "ceCredits": 3,
+      "instructor": {
+        "name": "Grace Adeyemi",
+        "credentials": "RN, OND",
+        "profession": "ophthalmic-nurse"
+      },
+      "enrolled": 512,
+      "rating": 4.9,
+      "updated": "Oct 2026",
+      "moduleTitles": [
+        "The injection room: layout, stock, flow",
+        "Aseptic technique & the 60-second checklist",
+        "Endophthalmitis drill: first 60 minutes"
+      ],
+      "isNew": true,
+      "instructorId": "doc-grace-adeyemi"
+    },
+    {
+      "id": "ac-ret-img",
+      "title": "Retinal Imaging Fundamentals: OCT, FAF & Fundus Photography",
+      "blurb": "A technicians-first course on capturing images ophthalmologists can trust: alignment, exposure, artifact recognition and DICOM hygiene.",
+      "category": "Retina",
+      "level": "Foundation",
+      "icon": {
+        "render": "Camera"
+      },
+      "gradient": "from-cyan-500 via-sky-500 to-blue-500",
+      "lessons": 6,
+      "duration": "2h 55m",
+      "ceCredits": 3.5,
+      "instructor": {
+        "name": "Derek Santos",
+        "credentials": "COT, ROUB",
+        "profession": "ophthalmic-technician"
+      },
+      "enrolled": 921,
+      "rating": 4.7,
+      "updated": "Jul 2026",
+      "moduleTitles": [
+        "The perfect line scan and how to get it",
+        "Artifact gallery: 25 scans that fool",
+        "Grading-quality fundus photography"
+      ],
+      "instructorId": "doc-derek-santos"
+    },
+    {
+      "id": "ac-research",
+      "title": "Research Methods for Clinicians: Question to Publication",
+      "blurb": "From a chairside \"why do we do it this way?\" to a peer-reviewed paper — study design, IRB basics, statistics without fear and journal selection.",
+      "category": "Research & Education",
+      "level": "Advanced",
+      "icon": {
+        "render": "Microscope"
+      },
+      "gradient": "from-indigo-500 via-blue-500 to-cyan-400",
+      "lessons": 9,
+      "duration": "6h 10m",
+      "ceCredits": 7,
+      "instructor": {
+        "name": "Dr. Leila Haddad",
+        "credentials": "PhD, FARVO",
+        "profession": "vision-scientist"
+      },
+      "enrolled": 388,
+      "rating": 4.8,
+      "updated": "Sep 2026",
+      "moduleTitles": [
+        "Framing the question: PICO for busy clinicians",
+        "Designs & stats: what reviewers will ask",
+        "The submission game: journals, reviews, resubmits"
+      ],
+      "instructorId": "doc-leila-haddad"
+    },
+    {
+      "id": "ac-precept",
+      "title": "Teaching in the Clinic: Precepting the Next Generation",
+      "blurb": "For every supervisor of students, residents and apprentices: feedback models, the one-minute preceptor and assessment that actually develops people.",
+      "category": "Research & Education",
+      "level": "Intermediate",
+      "icon": {
+        "render": "GraduationCap"
+      },
+      "gradient": "from-emerald-500 via-green-500 to-lime-400",
+      "lessons": 5,
+      "duration": "2h 20m",
+      "ceCredits": 3,
+      "instructor": {
+        "name": "Dr. Alison Hartley",
+        "credentials": "PhD, MEd, FAAO",
+        "profession": "educator"
+      },
+      "enrolled": 466,
+      "rating": 4.9,
+      "updated": "Jun 2026",
+      "moduleTitles": [
+        "The one-minute preceptor, practised",
+        "Feedback that lands: SBI for the clinic",
+        "Entrustable supervision in ten patients"
+      ],
+      "instructorId": "doc-alison-hartley"
+    }
+  ],
+  "categories": [
+    "Cornea & Contact Lens",
+    "Glaucoma & Imaging",
+    "Retina",
+    "Pediatrics & Orthoptics",
+    "Surgical Care",
+    "Research & Education"
+  ]
+}

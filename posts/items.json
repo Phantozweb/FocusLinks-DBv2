@@ -1,0 +1,484 @@
+{
+  "schema": "focuslinks.posts/1",
+  "updated": "2026-12-03T06:19:30.253Z",
+  "count": 12,
+  "posts": [
+    {
+      "id": "post-media-1",
+      "createdAt": "45 mins ago",
+      "content": "New equipment day at Bright Vision Eye Care! 📸 The team spent Sunday morning calibrating our refreshed Lane 3 — new Zeiss SL 120 slit lamp and Topcon Maestro2 OCT are now live. First myopia control clinics of the week start tomorrow with full imaging support.",
+      "tags": [
+        "#SlitLamp",
+        "#OphthalmicDiagnostics",
+        "#ClinicLife",
+        "#MyopiaManagement"
+      ],
+      "aspectRatio": "wide",
+      "cardCategory": "media",
+      "images": [
+        "https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=1200&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1583912267670-6575ad472688?w=800&auto=format&fit=crop&q=80"
+      ],
+      "imageAlts": [
+        "Team of four clinicians in white coats gathered around a newly installed examination lane, reviewing the device setup together",
+        "Close-up of the Zeiss SL 120 slit lamp illumination tower and joystick mounted on the microscope arm",
+        "Topcon Maestro2 optical coherence tomography workstation with its touchscreen powered on beside the patient chair"
+      ],
+      "likes": 96,
+      "isLiked": false,
+      "reposts": 18,
+      "isReposted": false,
+      "bookmarked": false,
+      "repliesThreadCount": 9,
+      "comments": [
+        {
+          "id": "cm-1",
+          "authorId": "doc-elena-vance",
+          "authorName": "Dr. Elena Vance",
+          "authorCredentials": "OD, MS, FAAO",
+          "authorAvatar": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=200&auto=format&fit=crop&q=80",
+          "createdAt": "20 mins ago",
+          "content": "Beautiful setup Marcus! How is the Maestro2 playing with your myopia worklist exports?",
+          "likes": 6,
+          "isLiked": false
+        }
+      ],
+      "authorId": "doc-marcus-chen"
+    },
+    {
+      "id": "post-media-2",
+      "createdAt": "3 hours ago",
+      "content": "Scleral lens fitting suite refresh ✨ New corneal topographer mounted and the fitting library reorganised by sagittal depth. Small upgrades, big chairside time savings — swamped clinic days just got smoother.",
+      "tags": [
+        "#ScleralLens",
+        "#CornealTopography",
+        "#ClinicLife",
+        "#OptometryPearls"
+      ],
+      "aspectRatio": "wide",
+      "cardCategory": "media",
+      "images": [
+        "https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?w=1200&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&auto=format&fit=crop&q=80"
+      ],
+      "imageAlts": [
+        "Corneal topography device with its chin rest and fixation target positioned beside the consulting chair",
+        "Clinician reviewing a topography colour map on a computer monitor in a dimmed examination room"
+      ],
+      "likes": 54,
+      "isLiked": false,
+      "reposts": 11,
+      "isReposted": false,
+      "bookmarked": true,
+      "repliesThreadCount": 4,
+      "comments": [],
+      "authorId": "doc-sirenjeev"
+    },
+    {
+      "id": "post-article-1",
+      "createdAt": "1 hour ago",
+      "content": "A retrospective longitudinal evaluation of pediatric myopia control combining peripheral retinal defocus with pharmacologic muscarinic receptor inhibition.",
+      "tags": [
+        "#ClinicalArticle",
+        "#MyopiaManagement",
+        "#OrthoK",
+        "#OptometryPearls"
+      ],
+      "aspectRatio": "wide",
+      "cardCategory": "article",
+      "images": [
+        "https://images.unsplash.com/photo-1583912267670-6575ad472688?w=800&auto=format&fit=crop&q=80"
+      ],
+      "articleMetadata": {
+        "title": "Efficacy of 0.05% Atropine Combined with Orthokeratology in Rapid Axial Elongation: A 24-Month Clinical Review",
+        "subtitle": "A retrospective longitudinal evaluation of pediatric myopia control combining peripheral retinal defocus with pharmacologic muscarinic receptor inhibition.",
+        "abstract": "Pediatric high-progressor myopia (axial elongation > 0.35 mm/year) often fails to reach optimal stabilization with monotherapy alone. This peer-reviewed article reviews 48 pediatric cases undergoing combination therapy.",
+        "readTimeMinutes": 5,
+        "peerReviewed": true,
+        "sections": [
+          {
+            "heading": "1. Clinical Background & Rationale",
+            "body": "While Ortho-K creates peripheral myopic defocus by steepening the mid-peripheral cornea, low-dose atropine acts biochemically on scleral remodeling via muscarinic and non-muscarinic pathways. Combining these two mechanisms provides synergistic stabilization."
+          },
+          {
+            "heading": "2. Diagnostic Biometry & Baseline Assessment",
+            "body": "Patients were assessed at baseline with Haag-Streit Lenstar biometry (mean axial length: 25.12mm OD, 25.08mm OS). Corneal topography showed centered treatment zones with peripheral plus-power rings of +3.50D to +4.25D."
+          },
+          {
+            "heading": "3. Therapeutic Protocol & 24-Month Results",
+            "body": "Nightly Ortho-K lens wear was paired with 0.05% non-preserved atropine instilled 20 min prior to lens insertion. At 24 months, 86% of patients exhibited less than 0.10 mm of axial progression per year with zero significant pupil mydriasis complaints."
+          },
+          {
+            "heading": "4. Practice Takeaways & Key Lessons",
+            "body": "Dual-action therapy offers superior axial control for fast progressors compared to single-modality treatment. Regular optical biometry is essential every 6 months to guide treatment adjustments."
+          }
+        ],
+        "citations": [
+          "Kinoshita N, et al. Additive effects of orthokeratology and 0.01% atropine on axial length elongation in myopic children. Ophthalmology 2020;127(9):1143-1154.",
+          "Yam JC, et al. Low-Concentration Atropine for Myopia Progression (LAMP) Study. Ophthalmology 2022;129(3):308-321."
+        ]
+      },
+      "likes": 132,
+      "isLiked": false,
+      "reposts": 47,
+      "isReposted": false,
+      "bookmarked": true,
+      "repliesThreadCount": 19,
+      "comments": [
+        {
+          "id": "ca-1",
+          "authorId": "doc-elena-vance",
+          "authorName": "Dr. Elena Vance",
+          "authorCredentials": "OD, MS, FAAO",
+          "authorAvatar": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=200&auto=format&fit=crop&q=80",
+          "createdAt": "35 mins ago",
+          "content": "Fascinating clinical review Marcus! We observed a similar 0.08mm/yr stabilization in our scleral/ortho-k myopia clinic when adding 0.05% atropine.",
+          "likes": 12,
+          "isLiked": true
+        }
+      ],
+      "authorId": "doc-marcus-chen"
+    },
+    {
+      "id": "post-1",
+      "createdAt": "2 hours ago",
+      "content": "Clinical Pearl: Scleral lens mid-day fogging (MDF) is NOT always a problem with lens diameter or peripheral landing seal! 💡\n\nBefore redesigning the landing zone or ordering a flatter haptic, verify these 3 variables:\n1. Meibomian gland lipid/mucin shedding directly into the post-lens fluid reservoir\n2. Corneal graft endothelial pump decompensation (leading to microcystic edema)\n3. Solution incompatibility — try filling the bowl with high-viscosity preservative-free artificial tears (Celluvisc + non-preserved saline).\n\nNotice the pristine 260µm apex vault with zero limbal touch on AS-OCT.",
+      "tags": [
+        "#ScleralLenses",
+        "#AnteriorSegment",
+        "#OptometryPearls",
+        "#Keratoconus"
+      ],
+      "aspectRatio": "tall",
+      "cardCategory": "oct",
+      "images": [
+        "https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&auto=format&fit=crop&q=80"
+      ],
+      "clinicalMetadata": {
+        "patientAgeSex": "44yo F",
+        "chiefComplaint": "Fogging after 4 hours of scleral wear",
+        "instrumentUsed": "Optovue Solix AS-OCT",
+        "diagnosisType": "Case Showcase",
+        "acuity": "20/20 OD (was 20/70 sc)",
+        "intraocularPressure": "15 mmHg OD"
+      },
+      "likes": 84,
+      "isLiked": false,
+      "reposts": 26,
+      "isReposted": false,
+      "bookmarked": true,
+      "repliesThreadCount": 14,
+      "comments": [
+        {
+          "id": "c-1",
+          "authorId": "doc-marcus-chen",
+          "authorName": "Dr. Marcus Chen",
+          "authorCredentials": "OD, FAAO",
+          "authorAvatar": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=200&auto=format&fit=crop&q=80",
+          "createdAt": "1 hour ago",
+          "content": "Spot on, Elena! In my pediatric keratoconus patients, changing from buffered saline to ScleralFil + 2 drops 0.3% HA reduced mid-day rinses to zero.",
+          "likes": 18,
+          "isLiked": true
+        }
+      ],
+      "authorId": "doc-sirenjeev"
+    },
+    {
+      "id": "post-2",
+      "createdAt": "4 hours ago",
+      "content": "Case Consultation & Peer Diagnostic Poll:\nA 10-year-old child presents for a routine vision exam.\n• Manifest Refraction: OD -3.50 -0.50 x 180 (20/20), OS -3.25 -0.75 x 175 (20/20)\n• Last year Rx: OD -2.25, OS -2.00 (-1.25D shift in 12 months)\n• Optical Biometry (Axial Length): OD 24.88mm, OS 24.82mm (elongated by +0.34mm)\n• Parents: Both myopic (-6.00D mother, -4.50D father)\n• Screen time: 4-5 hrs/day, Outdoor time: < 45 min/day.\n\nWhat would be your primary first-line myopia management intervention? Vote below!",
+      "tags": [
+        "#PediatricOptometry",
+        "#MyopiaManagement",
+        "#OrthoK",
+        "#AtropineTherapy"
+      ],
+      "aspectRatio": "square",
+      "cardCategory": "poll",
+      "poll": {
+        "question": "Primary first-line myopia intervention for this 10yo with rapid axial elongation:",
+        "options": [
+          {
+            "id": "opt-1",
+            "text": "Dual Therapy: Orthokeratology + 0.05% Low-Dose Atropine",
+            "votes": 142
+          },
+          {
+            "id": "opt-2",
+            "text": "Dual-Focus / EDOF Soft Contact Lenses (MiSight/NaturalVue)",
+            "votes": 88
+          },
+          {
+            "id": "opt-3",
+            "text": "Orthokeratology alone with 6-month biometry re-check",
+            "votes": 64
+          },
+          {
+            "id": "opt-4",
+            "text": "DIMS / Highly Aspherical Lenslet Spectacle Lenses",
+            "votes": 31
+          }
+        ],
+        "totalVotes": 325,
+        "userVotedOptionId": "opt-1"
+      },
+      "clinicalMetadata": {
+        "patientAgeSex": "10yo M",
+        "chiefComplaint": "Rapid distance blur and classroom blackboard squinting",
+        "instrumentUsed": "Haag-Streit Lenstar LS 900 Optical Biometer",
+        "diagnosisType": "Differential / Peer Review",
+        "acuity": "20/20 OU (corrected)"
+      },
+      "likes": 112,
+      "isLiked": true,
+      "reposts": 41,
+      "isReposted": false,
+      "bookmarked": false,
+      "repliesThreadCount": 32,
+      "comments": [],
+      "authorId": "doc-marcus-chen"
+    },
+    {
+      "id": "post-3",
+      "createdAt": "6 hours ago",
+      "content": "Optic Nerve Head Dilemma: Pseudopapilledema vs. Early Papilledema. 🔬\n\nA 28yo female presents with intermittent pulsatile tinnitus and bilateral optic nerve head elevation. Acuity is 20/20 OU.\n1. High-res B-scan Ultrasound: hyper-reflective buried optic disc drusen (ODD) at low gain.\n2. Fundus Autofluorescence (FAF): nodular hyper-autofluorescence at disc margin.\n3. Enhanced Depth Imaging OCT (EDI-OCT): classic hypo-reflective core with hyper-reflective cap.\n\nAlways check EDI-OCT and autofluorescence before ordering an emergency brain MRI!",
+      "tags": [
+        "#NeuroOptometry",
+        "#GlaucomaDx",
+        "#OCTImaging",
+        "#OphthalmicDiagnostics"
+      ],
+      "aspectRatio": "square",
+      "cardCategory": "oct",
+      "images": [
+        "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=800&auto=format&fit=crop&q=80"
+      ],
+      "clinicalMetadata": {
+        "patientAgeSex": "28yo F",
+        "chiefComplaint": "Bilateral blurred disc margins on screening",
+        "instrumentUsed": "Spectralis EDI-OCT & Fundus Autofluorescence (FAF)",
+        "diagnosisType": "Definitive",
+        "acuity": "20/20 OU",
+        "intraocularPressure": "14 mmHg OU"
+      },
+      "likes": 198,
+      "isLiked": false,
+      "reposts": 58,
+      "isReposted": false,
+      "bookmarked": true,
+      "repliesThreadCount": 22,
+      "comments": [],
+      "authorId": "doc-amara-thorne"
+    },
+    {
+      "id": "post-5",
+      "createdAt": "8 hours ago",
+      "content": "Oculus Pentacam HR Topography Case: Stage 2 Keratoconus with Asymmetric Posterior Elevation.\n\nSagittal curvature map shows classic inferior steepening (Kmax 51.8 D). Notice the posterior elevation anomaly (+28µm above best-fit sphere).\nWhen posterior elevation precedes anterior steepening, that is your window for early Cross-Linking (CXL) co-management to freeze ectasia before corneal scarring or BCVA loss occurs!",
+      "tags": [
+        "#CornealTopography",
+        "#Keratoconus",
+        "#PentacamHR",
+        "#CrossLinking",
+        "#AnteriorSegment"
+      ],
+      "aspectRatio": "wide",
+      "cardCategory": "topography",
+      "images": [
+        "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1200&auto=format&fit=crop&q=80"
+      ],
+      "clinicalMetadata": {
+        "patientAgeSex": "22yo M",
+        "chiefComplaint": "Unexplained monocular ghosting and progressive cylinder",
+        "instrumentUsed": "Oculus Pentacam HR Rotating Scheimpflug Camera",
+        "diagnosisType": "Case Showcase",
+        "acuity": "20/25 OD with glasses",
+        "intraocularPressure": "16 mmHg"
+      },
+      "likes": 167,
+      "isLiked": false,
+      "reposts": 48,
+      "isReposted": false,
+      "bookmarked": true,
+      "repliesThreadCount": 17,
+      "comments": [],
+      "authorId": "doc-sirenjeev"
+    },
+    {
+      "id": "post-6",
+      "createdAt": "11 hours ago",
+      "content": "Cobalt Blue Slit-Lamp Biomicroscopy:\nRecurrent Corneal Erosion (RCE) vs. Atypical Epithelial Basement Membrane Dystrophy (EBMD).\n\nNotice the classic negative staining and fingerprint ridges with loose epithelial sheet adhesion at the inferior pupillary margin.\nManagement Plan:\n• Debridement of redundant non-adherent epithelium\n• Anterior stromal puncture / diamond burr superficial polish\n• ProKera amniotic membrane + therapeutic bandage contact lens for 14 days.",
+      "tags": [
+        "#SlitLampBio",
+        "#Cornea",
+        "#FluoresceinStain",
+        "#OcularSurface",
+        "#AmnioticMembrane"
+      ],
+      "aspectRatio": "tall",
+      "cardCategory": "slit-lamp",
+      "images": [
+        "https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?w=800&auto=format&fit=crop&q=80"
+      ],
+      "clinicalMetadata": {
+        "patientAgeSex": "39yo F",
+        "chiefComplaint": "Severe sharp pain on waking up in the morning",
+        "instrumentUsed": "Haag-Streit BQ 900 Slit Lamp with Wratten #12 Filter",
+        "diagnosisType": "Definitive",
+        "acuity": "20/40 OD (was 20/20)"
+      },
+      "likes": 143,
+      "isLiked": false,
+      "reposts": 32,
+      "isReposted": false,
+      "bookmarked": false,
+      "repliesThreadCount": 11,
+      "comments": [],
+      "authorId": "doc-marcus-chen"
+    },
+    {
+      "id": "post-7",
+      "createdAt": "14 hours ago",
+      "content": "📐 Quick Clinical Rule of Thumb: Axial Length to Corneal Radius (AL/CR) Ratio in Myopia!\n\nNormal emmetropic eye ratio: AL / CR ≈ 3.0\n• An AL/CR ratio > 3.0 is a sensitive diagnostic red flag for axial myopia risk even before manifest refractive shift.\n• Every 1mm of axial elongation yields roughly -2.75 D to -3.00 D of myopic refractive error!\n• When monitoring pediatric eyes, biometry tracking is far more reproducible than cycloplegic auto-refraction alone. Save this for your daily myopia consultations!",
+      "tags": [
+        "#OptometryPearls",
+        "#ClinicalFormula",
+        "#MyopiaControl",
+        "#BiometryRules"
+      ],
+      "aspectRatio": "square",
+      "cardCategory": "pearl",
+      "clinicalMetadata": {
+        "diagnosisType": "Case Showcase",
+        "instrumentUsed": "Haag-Streit Lenstar / IOLMaster 700"
+      },
+      "likes": 289,
+      "isLiked": true,
+      "reposts": 94,
+      "isReposted": true,
+      "bookmarked": true,
+      "repliesThreadCount": 45,
+      "comments": [],
+      "authorId": "doc-sirenjeev"
+    },
+    {
+      "id": "post-8",
+      "createdAt": "18 hours ago",
+      "content": "Ultra-Widefield 200° Fundus Imaging:\nAsymptomatic superior-temporal lattice degeneration with multiple atrophic round retinal holes and localized subclinical fluid collar.\n\nPatient presented for routine annual eye exam, zero flashes or floaters.\nBecause of family history of retinal detachment and lattice in fellow eye, referred for 360° retinal specialist consult for prophylactic green argon laser photocoagulation. Never skip the dilated 200° peripheral fundus check!",
+      "tags": [
+        "#RetinaImaging",
+        "#OptosWidefield",
+        "#LatticeDegeneration",
+        "#OphthalmicDiagnostics"
+      ],
+      "aspectRatio": "panoramic",
+      "cardCategory": "oct",
+      "images": [
+        "https://images.unsplash.com/photo-1516549655169-df83a0774514?w=1200&auto=format&fit=crop&q=80"
+      ],
+      "clinicalMetadata": {
+        "patientAgeSex": "31yo M",
+        "chiefComplaint": "Asymptomatic routine comprehensive exam (-5.50 OU)",
+        "instrumentUsed": "Optos California 200° Ultra-Widefield Laser Scanning Ophthalmoscope",
+        "diagnosisType": "Definitive",
+        "acuity": "20/20 OU"
+      },
+      "likes": 215,
+      "isLiked": false,
+      "reposts": 66,
+      "isReposted": false,
+      "bookmarked": true,
+      "repliesThreadCount": 28,
+      "comments": [],
+      "authorId": "doc-amara-thorne"
+    },
+    {
+      "id": "post-10",
+      "createdAt": "1 day ago",
+      "content": "🚨 Grand Rounds Urgent Triage Poll:\nA 68-year-old male with hypertension and hyperlipidemia presents with a sudden, painless monocular vision loss in OD described as a \"black curtain dropping down\" lasting 8 minutes, followed by complete spontaneous visual recovery (Amaurosis Fugax).\n\nSlit lamp and anterior segment are clear. Retinal exam shows no Hollenhorst plaque visible at this time. Acuity is 20/20 OU.\n\nWhat is your immediate, non-negotiable next clinical step?",
+      "tags": [
+        "#NeuroOptometry",
+        "#VascularOphthalmology",
+        "#AmaurosisFugax",
+        "#ClinicalTriage"
+      ],
+      "aspectRatio": "square",
+      "cardCategory": "poll",
+      "poll": {
+        "question": "Urgent next step for 68yo with sudden transient monocular vision loss (Amaurosis Fugax):",
+        "options": [
+          {
+            "id": "p1",
+            "text": "Direct emergency transfer to Stroke Center for urgent Carotid Doppler + MRI/MRA",
+            "votes": 214
+          },
+          {
+            "id": "p2",
+            "text": "Order outpatient Carotid Ultrasound and Holter monitor within 2 weeks",
+            "votes": 12
+          },
+          {
+            "id": "p3",
+            "text": "Perform visual field 24-2 and schedule OCT of ganglion cell layer in 3 days",
+            "votes": 4
+          },
+          {
+            "id": "p4",
+            "text": "Prescribe baby aspirin 81mg and follow-up in clinic in 1 week",
+            "votes": 7
+          }
+        ],
+        "totalVotes": 237,
+        "userVotedOptionId": "p1"
+      },
+      "clinicalMetadata": {
+        "patientAgeSex": "68yo M",
+        "chiefComplaint": "Transient monocular vision loss lasting 8 minutes",
+        "diagnosisType": "Differential / Peer Review",
+        "acuity": "20/20 OU",
+        "intraocularPressure": "16 mmHg"
+      },
+      "likes": 178,
+      "isLiked": true,
+      "reposts": 53,
+      "isReposted": false,
+      "bookmarked": true,
+      "repliesThreadCount": 39,
+      "comments": [],
+      "authorId": "doc-sirenjeev"
+    },
+    {
+      "id": "post-11",
+      "createdAt": "1 day ago",
+      "content": "High-Resolution Anterior Segment OCT: Narrow Angle Evaluation.\n\nComparing dark vs. light conditions: Notice how the peripheral iris vaults forward and occludes the trabecular meshwork in scotopic conditions (ITC - Iridotrabecular Contact > 180°).\nSchwalbe's line and scleral spur are clearly marked with anatomical precision. Scheduled for bilateral Laser Peripheral Iridotomy (LPI).",
+      "tags": [
+        "#GlaucomaDx",
+        "#ASOCT",
+        "#AngleClosure",
+        "#LaserIridotomy",
+        "#AnteriorSegment"
+      ],
+      "aspectRatio": "tall",
+      "cardCategory": "oct",
+      "images": [
+        "https://images.unsplash.com/photo-1583912267670-6575ad472688?w=800&auto=format&fit=crop&q=80"
+      ],
+      "clinicalMetadata": {
+        "patientAgeSex": "59yo F",
+        "chiefComplaint": "Mild evening brow-ache and rainbow haloes around streetlights",
+        "instrumentUsed": "Heidelberg Anterion AS-OCT & Gonio-Lens Goldmann 3-Mirror",
+        "diagnosisType": "Case Showcase",
+        "acuity": "20/25 OD, 20/20 OS",
+        "intraocularPressure": "23 mmHg OD, 21 mmHg OS"
+      },
+      "likes": 192,
+      "isLiked": false,
+      "reposts": 44,
+      "isReposted": false,
+      "bookmarked": true,
+      "repliesThreadCount": 16,
+      "comments": [],
+      "authorId": "doc-amara-thorne"
+    }
+  ]
+}

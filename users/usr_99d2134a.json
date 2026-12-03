@@ -1,0 +1,17 @@
+{
+  "schema": "focuslinks.user/1",
+  "id": "doc-grace-adeyemi",
+  "emailSha": "ec5e1a1ed41258e7580cc69b8f3acbb88b5f7299535e659795b298a9ca1abb6c",
+  "membershipId": "FL-4546-OD",
+  "displayName": "Grace Adeyemi",
+  "roleId": "ophthalmic-nurse",
+  "avatar": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=400&auto=format&fit=crop&q=80",
+  "credential": {
+    "algo": "bcrypt",
+    "cost": 12,
+    "hash": "$2b$12$qla0Dukfji9qW4hESB2E3..Fur70Zg9VgjVIJ676QrzzGjljbvkVC",
+    "rotatedAt": "2026-12-03T06:19:30.253Z"
+  },
+  "seed": true,
+  "createdAt": "2026-12-03T06:19:30.253Z"
+}

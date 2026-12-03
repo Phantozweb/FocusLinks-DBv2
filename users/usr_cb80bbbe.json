@@ -1,0 +1,17 @@
+{
+  "schema": "focuslinks.user/1",
+  "id": "doc-chloe-bennett",
+  "emailSha": "df54ccea15966985353a3bceb9861fe63a1d2c4df9c23da9f25133cbd2fdc7f2",
+  "membershipId": "FL-8518-OD",
+  "displayName": "Dr. Chloe Bennett",
+  "roleId": "optometrist",
+  "avatar": "https://images.unsplash.com/photo-1551836022-deb4988cc6c0?w=400&auto=format&fit=crop&q=80",
+  "credential": {
+    "algo": "bcrypt",
+    "cost": 12,
+    "hash": "$2b$12$epZ7NDSlAozOxo7KviLEReAWVAwEz03AmORoM/qelwIdZUBBx438W",
+    "rotatedAt": "2026-12-03T06:19:30.253Z"
+  },
+  "seed": true,
+  "createdAt": "2026-12-03T06:19:30.253Z"
+}

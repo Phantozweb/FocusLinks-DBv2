@@ -1,0 +1,17 @@
+{
+  "schema": "focuslinks.user/1",
+  "id": "doc-marcus-chen",
+  "emailSha": "d873e7b702082c3c2d63cf5adc38c43278bff4613f844fd2a1863c66b5323d2d",
+  "membershipId": "FL-7418-OD",
+  "displayName": "Dr. Marcus Chen",
+  "roleId": "optometrist",
+  "avatar": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&auto=format&fit=crop&q=80",
+  "credential": {
+    "algo": "bcrypt",
+    "cost": 12,
+    "hash": "$2b$12$cmX6IKZ.ETMzB6Y.a1XJve3LEAvwdaINfV3by0MWt.zDIGQ4sg3hC",
+    "rotatedAt": "2026-12-03T06:19:30.253Z"
+  },
+  "seed": true,
+  "createdAt": "2026-12-03T06:19:30.253Z"
+}

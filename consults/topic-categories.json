@@ -1,0 +1,54 @@
+{
+  "schema": "focuslinks.topic-categories/1",
+  "count": 6,
+  "categories": [
+    {
+      "id": "cat-medical",
+      "name": "Medical & Ocular Disease",
+      "tagline": "Retina, glaucoma, neuro, urgent care & ocular inflammation",
+      "iconName": "Stethoscope",
+      "gradient": "from-rose-500 to-orange-400",
+      "accentText": "text-rose-600 dark:text-rose-400"
+    },
+    {
+      "id": "cat-anterior",
+      "name": "Anterior Segment & Lenses",
+      "tagline": "Cornea, sclerals, dry eye & contact lens fitting",
+      "iconName": "Shield",
+      "gradient": "from-blue-500 to-cyan-400",
+      "accentText": "text-blue-600 dark:text-blue-400"
+    },
+    {
+      "id": "cat-peds",
+      "name": "Pediatrics & Binocular Vision",
+      "tagline": "Myopia control, strabismus, amblyopia & vision therapy",
+      "iconName": "Baby",
+      "gradient": "from-violet-500 to-fuchsia-400",
+      "accentText": "text-violet-600 dark:text-violet-400"
+    },
+    {
+      "id": "cat-surgical",
+      "name": "Surgical & Perioperative",
+      "tagline": "Cataract & refractive co-management protocols",
+      "iconName": "Layers",
+      "gradient": "from-emerald-500 to-teal-400",
+      "accentText": "text-emerald-600 dark:text-emerald-400"
+    },
+    {
+      "id": "cat-tech",
+      "name": "Technology & Imaging",
+      "tagline": "OCT, imaging roundtables, AI & digital diagnostics",
+      "iconName": "Zap",
+      "gradient": "from-amber-500 to-orange-400",
+      "accentText": "text-amber-600 dark:text-amber-400"
+    },
+    {
+      "id": "cat-practice",
+      "name": "Practice & Career",
+      "tagline": "Billing, optics, students & new grads, practice growth",
+      "iconName": "Briefcase",
+      "gradient": "from-indigo-500 to-blue-400",
+      "accentText": "text-indigo-600 dark:text-indigo-400"
+    }
+  ]
+}

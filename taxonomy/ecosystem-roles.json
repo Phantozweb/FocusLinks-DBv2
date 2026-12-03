@@ -1,0 +1,162 @@
+{
+  "schema": "focuslinks.ecosystem-roles/1",
+  "count": 12,
+  "roles": [
+    {
+      "id": "ophthalmologist",
+      "label": "Ophthalmologist",
+      "plural": "Ophthalmologists",
+      "short": "MD",
+      "tagline": "Medical and surgical eye care — retina, cornea, glaucoma, oculoplastics and beyond.",
+      "icon": {
+        "render": "Stethoscope"
+      },
+      "badgeClasses": "bg-rose-50 text-rose-700 border-rose-200 dark:bg-rose-950/50 dark:text-rose-300 dark:border-rose-900/60",
+      "gradient": "from-rose-500 to-red-400",
+      "category": "medical"
+    },
+    {
+      "id": "optometrist",
+      "label": "Optometrist",
+      "plural": "Optometrists",
+      "short": "OD",
+      "tagline": "Primary eye care, refraction, contact lenses, myopia management and ocular therapeutics.",
+      "icon": {
+        "render": "Eye"
+      },
+      "badgeClasses": "bg-blue-50 text-blue-700 border-blue-200 dark:bg-blue-950/50 dark:text-blue-300 dark:border-blue-900/60",
+      "gradient": "from-blue-600 to-indigo-400",
+      "category": "optometric"
+    },
+    {
+      "id": "optician",
+      "label": "Optician",
+      "plural": "Opticians",
+      "short": "Dispensing",
+      "tagline": "Lens craft, dispensing, fitting and the art of precise vision correction.",
+      "icon": {
+        "render": "Glasses"
+      },
+      "badgeClasses": "bg-amber-50 text-amber-700 border-amber-200 dark:bg-amber-950/50 dark:text-amber-300 dark:border-amber-900/60",
+      "gradient": "from-amber-500 to-orange-400",
+      "category": "allied"
+    },
+    {
+      "id": "orthoptist",
+      "label": "Orthoptist",
+      "plural": "Orthoptists",
+      "short": "Orthoptics",
+      "tagline": "Binocular vision, strabismus and neuro-ocular assessment and therapy.",
+      "icon": {
+        "render": "ScanEye"
+      },
+      "badgeClasses": "bg-violet-50 text-violet-700 border-violet-200 dark:bg-violet-950/50 dark:text-violet-300 dark:border-violet-900/60",
+      "gradient": "from-violet-500 to-purple-400",
+      "category": "allied"
+    },
+    {
+      "id": "ophthalmic-nurse",
+      "label": "Ophthalmic Nurse",
+      "plural": "Ophthalmic Nurses",
+      "short": "Nurse",
+      "tagline": "Peri-operative care, intravitreal clinics and the ophthalmic patient journey.",
+      "icon": {
+        "render": "HeartPulse"
+      },
+      "badgeClasses": "bg-pink-50 text-pink-700 border-pink-200 dark:bg-pink-950/50 dark:text-pink-300 dark:border-pink-900/60",
+      "gradient": "from-pink-500 to-rose-400",
+      "category": "allied"
+    },
+    {
+      "id": "ophthalmic-technician",
+      "label": "Ophthalmic Technician",
+      "plural": "Ophthalmic Technicians",
+      "short": "Imaging",
+      "tagline": "OCT, fundus photography, visual fields and diagnostic imaging excellence.",
+      "icon": {
+        "render": "Camera"
+      },
+      "badgeClasses": "bg-cyan-50 text-cyan-700 border-cyan-200 dark:bg-cyan-950/50 dark:text-cyan-300 dark:border-cyan-900/60",
+      "gradient": "from-cyan-500 to-sky-400",
+      "category": "allied"
+    },
+    {
+      "id": "vision-scientist",
+      "label": "Vision Scientist",
+      "plural": "Vision Scientists",
+      "short": "PhD",
+      "tagline": "Basic and translational research — from photoreceptors to population sight.",
+      "icon": {
+        "render": "Microscope"
+      },
+      "badgeClasses": "bg-indigo-50 text-indigo-700 border-indigo-200 dark:bg-indigo-950/50 dark:text-indigo-300 dark:border-indigo-900/60",
+      "gradient": "from-indigo-500 to-blue-400",
+      "category": "research"
+    },
+    {
+      "id": "educator",
+      "label": "Academic Faculty",
+      "plural": "Academic Faculty",
+      "short": "Faculty",
+      "tagline": "Teaching the next generation — curriculum, clinics and conference halls.",
+      "icon": {
+        "render": "GraduationCap"
+      },
+      "badgeClasses": "bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-950/50 dark:text-emerald-300 dark:border-emerald-900/60",
+      "gradient": "from-emerald-500 to-teal-400",
+      "category": "academic"
+    },
+    {
+      "id": "resident",
+      "label": "Resident & Fellow",
+      "plural": "Residents & Fellows",
+      "short": "Resident",
+      "tagline": "Ophthalmology and optometry residents and fellows in advanced training.",
+      "icon": {
+        "render": "ClipboardList"
+      },
+      "badgeClasses": "bg-orange-50 text-orange-700 border-orange-200 dark:bg-orange-950/50 dark:text-orange-300 dark:border-orange-900/60",
+      "gradient": "from-orange-500 to-amber-400",
+      "category": "trainee"
+    },
+    {
+      "id": "student",
+      "label": "Student",
+      "plural": "Students",
+      "short": "Student",
+      "tagline": "Optometry, ophthalmology and vision science students building their foundations.",
+      "icon": {
+        "render": "BookOpen"
+      },
+      "badgeClasses": "bg-teal-50 text-teal-700 border-teal-200 dark:bg-teal-950/50 dark:text-teal-300 dark:border-teal-900/60",
+      "gradient": "from-teal-500 to-emerald-400",
+      "category": "trainee"
+    },
+    {
+      "id": "industry",
+      "label": "Industry Professional",
+      "plural": "Industry Professionals",
+      "short": "Industry",
+      "tagline": "Device, imaging and pharmaceutical teams building the future of eye care.",
+      "icon": {
+        "render": "Building2"
+      },
+      "badgeClasses": "bg-slate-100 text-slate-700 border-slate-200 dark:bg-slate-900/60 dark:text-slate-300 dark:border-slate-800",
+      "gradient": "from-slate-500 to-gray-400",
+      "category": "industry"
+    },
+    {
+      "id": "public-health",
+      "label": "Public Health & Rehabilitation",
+      "plural": "Public Health & Rehabilitation Specialists",
+      "short": "Public Health",
+      "tagline": "Low-vision rehabilitation, community screening and global sight initiatives.",
+      "icon": {
+        "render": "Earth"
+      },
+      "badgeClasses": "bg-lime-50 text-lime-700 border-lime-200 dark:bg-lime-950/50 dark:text-lime-300 dark:border-lime-900/60",
+      "gradient": "from-lime-500 to-green-400",
+      "category": "community"
+    }
+  ]
+}

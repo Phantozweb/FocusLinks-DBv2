@@ -1,0 +1,17 @@
+{
+  "schema": "focuslinks.user/1",
+  "id": "doc-michael-tran",
+  "emailSha": "ad94fc589ea46fb1e66033d547724f971b22f253ac224143490a89175301dca1",
+  "membershipId": "FL-8268-OD",
+  "displayName": "Michael Tran",
+  "roleId": "industry",
+  "avatar": "https://images.unsplash.com/photo-1633332755192-727a05c4013d?w=400&auto=format&fit=crop&q=80",
+  "credential": {
+    "algo": "bcrypt",
+    "cost": 12,
+    "hash": "$2b$12$g4JCLylrMyTqbSLnlc7jpO0VbvtHLxsk5rQti8gvoPscjeJGpY.VW",
+    "rotatedAt": "2026-12-03T06:19:30.253Z"
+  },
+  "seed": true,
+  "createdAt": "2026-12-03T06:19:30.253Z"
+}

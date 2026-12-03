@@ -1,0 +1,126 @@
+{
+  "schema": "focuslinks.resources/1",
+  "updated": "2026-12-03T06:19:30.253Z",
+  "count": 8,
+  "resources": [
+    {
+      "id": "cr-deid",
+      "title": "De-identification Checklist for Case Imaging",
+      "description": "The exact pre-post checklist the moderation team uses: metadata strips, iris/peri-orbital crop rules and consent flags before any case goes public.",
+      "kind": "Checklist",
+      "format": "PDF",
+      "size": "0.8 MB",
+      "downloads": 5310,
+      "curator": "FocusLinks Moderation Team",
+      "updatedAt": "Oct 2026",
+      "collection": "Practice Toolkit"
+    },
+    {
+      "id": "cr-consent",
+      "title": "Consent Form Pack: Photography & Video in Clinic",
+      "description": "Editable consent pack for clinical imaging and teaching video, with patient-friendly summaries in plain language and a minor-guardian variant.",
+      "kind": "Template",
+      "format": "DOCX",
+      "size": "1.1 MB",
+      "downloads": 3988,
+      "curator": "Dr. Hannah Weiss",
+      "updatedAt": "Sep 2026",
+      "collection": "Practice Toolkit"
+    },
+    {
+      "id": "cr-rounds-slides",
+      "title": "Grand Rounds Slide Template (16:9)",
+      "description": "Brand-clean deck scaffold for presenting de-identified cases: history, imaging, differential, evidence and teaching points, with image-credit slides.",
+      "kind": "Template",
+      "format": "PPTX",
+      "size": "4.6 MB",
+      "downloads": 2751,
+      "curator": "Dr. Alison Hartley",
+      "updatedAt": "Aug 2026",
+      "collection": "Practice Toolkit"
+    },
+    {
+      "id": "cr-dryeye",
+      "title": "Patient Handout: Living Well with Dry Eye",
+      "description": "Two-sided A4 handout in plain language — heat, hygiene, drops schedule and what to expect from IPL — written at a grade-6 reading level.",
+      "kind": "Handout",
+      "format": "PDF",
+      "size": "1.9 MB",
+      "downloads": 4406,
+      "curator": "Dr. Sarah Jenkins",
+      "updatedAt": "Oct 2026"
+    },
+    {
+      "id": "cr-conduct",
+      "title": "FocusLinks Community Code of Conduct",
+      "description": "The rules that keep this network peer-only and clinically safe: scope of advice, case de-identification, commercial conduct and appeals.",
+      "kind": "Policy",
+      "format": "PDF",
+      "size": "0.4 MB",
+      "downloads": 9120,
+      "curator": "FocusLinks Team",
+      "updatedAt": "Oct 2026"
+    },
+    {
+      "id": "cr-ce-tracker",
+      "title": "CE Tracking Workbook for Multi-State Licensure",
+      "description": "Spreadsheet with per-state CE rules for ODs and nursing CE hours — auto-flags what is still owed before renewal season.",
+      "kind": "Toolkit",
+      "format": "XLSX",
+      "size": "0.6 MB",
+      "downloads": 3677,
+      "curator": "Dr. Chloe Bennett",
+      "updatedAt": "Jul 2026"
+    },
+    {
+      "id": "cr-screening",
+      "title": "School Vision Screening Kit Checklist",
+      "description": "Everything an outreach day needs: acuity kits, referral thresholds by age, volunteer rosters and the parent-notification letter template.",
+      "kind": "Checklist",
+      "format": "PDF",
+      "size": "1.3 MB",
+      "downloads": 2864,
+      "curator": "Dr. Rafael Dominguez",
+      "updatedAt": "Sep 2026",
+      "collection": "Outreach & Missions"
+    },
+    {
+      "id": "cr-newgrad",
+      "title": "First-Year Contract Review Checklist",
+      "description": "What new graduates should check before signing: production formulas, non-competes, CE allowances and the questions worth asking in the interview.",
+      "kind": "Checklist",
+      "format": "PDF",
+      "size": "0.7 MB",
+      "downloads": 5121,
+      "curator": "FocusLinks Student Circle",
+      "updatedAt": "Oct 2026",
+      "collection": "New Grad Kit"
+    }
+  ],
+  "collections": [
+    {
+      "id": "New Grad Kit",
+      "blurb": "Contracts, credentialing and first-year survival, curated with the student Circle.",
+      "gradient": "from-teal-500 via-emerald-500 to-green-400",
+      "icon": {
+        "render": "Sparkles"
+      }
+    },
+    {
+      "id": "Practice Toolkit",
+      "blurb": "Consent forms, SOPs and staffing templates for running the clinical week.",
+      "gradient": "from-blue-600 via-indigo-600 to-sky-500",
+      "icon": {
+        "render": "BookOpen"
+      }
+    },
+    {
+      "id": "Outreach & Missions",
+      "blurb": "Screening kits, logistics checklists and handouts for vision outreach programs.",
+      "gradient": "from-amber-500 via-orange-500 to-rose-400",
+      "icon": {
+        "render": "FlaskConical"
+      }
+    }
+  ]
+}

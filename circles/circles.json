@@ -1,0 +1,380 @@
+{
+  "schema": "focuslinks.circles/1",
+  "updated": "2026-12-03T06:19:30.253Z",
+  "count": 6,
+  "circles": [
+    {
+      "id": "grp-1",
+      "name": "Scleral Vault Mastermind Circle",
+      "description": "High-level clinical debates on irregular corneas, micro-vaulting AS-OCT metrics, impression-based 3D fitting, and toric haptic modifications.",
+      "membersCount": 4820,
+      "category": "Specialty Lenses",
+      "coverImage": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&auto=format&fit=crop&q=80",
+      "isJoined": true,
+      "isFeatured": true,
+      "tags": [
+        "Sclerals",
+        "AS-OCT",
+        "Keratoconus",
+        "Toric Haptics"
+      ],
+      "recentTopic": "Managing quadrant-specific blanching on 18.5mm sclerals",
+      "activeDiscussions": 34,
+      "type": "reddit-community",
+      "channelHandle": "@ScleralVaultCircle",
+      "activeOnline": 142,
+      "unreadCount": 3,
+      "channels": [
+        {
+          "id": "ch-1-1",
+          "name": "pinned-protocols",
+          "description": "Official verified scleral nomograms and PDF fitting manuals",
+          "category": "protocols"
+        },
+        {
+          "id": "ch-1-2",
+          "name": "chairside-triage",
+          "description": "Urgent on-eye fit assessment, apical clearance, and micro-vaulting",
+          "category": "text",
+          "unreadCount": 3
+        },
+        {
+          "id": "ch-1-3",
+          "name": "toric-haptics-fit",
+          "description": "Managing blanching, edge standoff, and rotational stability",
+          "category": "text"
+        },
+        {
+          "id": "ch-1-4",
+          "name": "clinical-polls",
+          "description": "Anonymous peer consensus polls on sagittal depth and edge design",
+          "category": "polls"
+        },
+        {
+          "id": "ch-1-5",
+          "name": "voice-pearls",
+          "description": "Chairside audio notes and recorded lens design pearls",
+          "category": "voice"
+        },
+        {
+          "id": "ch-1-6",
+          "name": "grand-rounds-cases",
+          "description": "Deep-dive case debates on post-PKP and extreme ectasias",
+          "category": "grand-rounds"
+        }
+      ],
+      "pinnedProtocol": {
+        "title": "Global Scleral Lens Assessment Protocol v4.2.pdf",
+        "fileType": "PDF",
+        "size": "3.8 MB",
+        "downloads": 1420
+      },
+      "rules": [
+        "Strictly HIPAA de-identified clinical topography & AS-OCT scans only",
+        "Cite lens diameter, sagittal depth, and corneal clearance in microns",
+        "No commercial vendor spam without educational peer relevance"
+      ]
+    },
+    {
+      "id": "grp-2",
+      "name": "Bay Area Urgent Case Triage Circle",
+      "description": "Real-time clinical peer consult room with end-to-end medical encryption. Rapid second opinions on acute anterior and posterior emergencies.",
+      "membersCount": 184,
+      "category": "Clinical Pathology",
+      "coverImage": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=800&auto=format&fit=crop&q=80",
+      "isJoined": true,
+      "isFeatured": true,
+      "tags": [
+        "Urgent Care",
+        "Corneal Infiltrates",
+        "Retinal Tear",
+        "Acute Triage"
+      ],
+      "recentTopic": "Acute corneal hydrops vs deep microbial infiltrate in 24yo keratoconus",
+      "activeDiscussions": 18,
+      "type": "whatsapp-consult",
+      "channelHandle": "@BayAreaTriageCircle",
+      "activeOnline": 24,
+      "unreadCount": 5,
+      "voiceNotesCount": 4,
+      "channels": [
+        {
+          "id": "ch-2-1",
+          "name": "triage-guidelines",
+          "description": "Immediate emergency triage criteria & escalation standards",
+          "category": "announcements"
+        },
+        {
+          "id": "ch-2-2",
+          "name": "acute-triage",
+          "description": "Real-time peer second opinions on active emergencies",
+          "category": "text",
+          "unreadCount": 5
+        },
+        {
+          "id": "ch-2-3",
+          "name": "anterior-emergencies",
+          "description": "Infiltrates, chemical burns, metallic foreign bodies, and hydrops",
+          "category": "text"
+        },
+        {
+          "id": "ch-2-4",
+          "name": "posterior-retina-calls",
+          "description": "Horseshoe tears, PAMM, CRAO/BRAO, and acute optic neuritis",
+          "category": "text"
+        },
+        {
+          "id": "ch-2-5",
+          "name": "clinical-polls",
+          "description": "Diagnostic dilemma polls and rapid consensus voting",
+          "category": "polls"
+        },
+        {
+          "id": "ch-2-6",
+          "name": "voice-pearls",
+          "description": "Voice memo updates from acute patient handoffs",
+          "category": "voice"
+        },
+        {
+          "id": "ch-2-7",
+          "name": "resolved-cases",
+          "description": "Follow-up clinical photographs and 48-hour treatment outcomes",
+          "category": "grand-rounds"
+        }
+      ],
+      "rules": [
+        "Emergency peer consults only — no routine billing or practice chatter",
+        "State patient age, systemic risks, current IOP, and visual acuity in first line",
+        "Tag verified corneal or retina subspecialists for surgical escalation"
+      ]
+    },
+    {
+      "id": "grp-3",
+      "name": "Pediatric Myopia Control Collective",
+      "description": "High-speed clinical broadcast community by AAOMC fellows. Instant protocol updates, axial length distribution percentiles, and audio pearls.",
+      "membersCount": 6240,
+      "category": "Pediatrics",
+      "coverImage": "https://images.unsplash.com/photo-1516549655169-df83a0774514?w=800&auto=format&fit=crop&q=80",
+      "isJoined": true,
+      "isFeatured": true,
+      "tags": [
+        "Myopia Control",
+        "Axial Length",
+        "Atropine",
+        "Orthokeratology"
+      ],
+      "recentTopic": "0.05% vs 0.025% atropine tolerability in elementary schoolers (LAMP 5-Yr Data)",
+      "activeDiscussions": 52,
+      "type": "telegram-broadcast",
+      "channelHandle": "@MyopiaControlCollective",
+      "activeOnline": 512,
+      "unreadCount": 2,
+      "channels": [
+        {
+          "id": "ch-3-1",
+          "name": "nomograms-and-lamp",
+          "description": "LAMP 5-Yr data nomograms & growth curve percentiles",
+          "category": "protocols"
+        },
+        {
+          "id": "ch-3-2",
+          "name": "atropine-protocols",
+          "description": "Topical atropine concentration, compounding, and tapering",
+          "category": "text",
+          "unreadCount": 2
+        },
+        {
+          "id": "ch-3-3",
+          "name": "orthok-and-misight",
+          "description": "Dual-focus optics, corneal mold fitting, and biometry monitoring",
+          "category": "text"
+        },
+        {
+          "id": "ch-3-4",
+          "name": "clinical-polls",
+          "description": "Consensus voting on progression velocity thresholds",
+          "category": "polls"
+        },
+        {
+          "id": "ch-3-5",
+          "name": "fellow-pearls",
+          "description": "AAOMC Fellow chairside communication pearls",
+          "category": "voice"
+        }
+      ],
+      "pinnedProtocol": {
+        "title": "Pediatric Axial Elongation Percentile Nomogram 2026.pdf",
+        "fileType": "PDF",
+        "size": "2.1 MB",
+        "downloads": 4890
+      },
+      "rules": [
+        "Official verified peer broadcasts only with verified evidence citations",
+        "Peer discussions routed to linked discussion forum"
+      ]
+    },
+    {
+      "id": "grp-4",
+      "name": "Grand Rounds Diagnostic Circle",
+      "description": "Collaborative case community for de-identified diagnostic puzzles, anomalous visual fields, neuro-ophthalmic dilemmas, and rare fundus findings.",
+      "membersCount": 12400,
+      "category": "Clinical Pathology",
+      "coverImage": "https://images.unsplash.com/photo-1583912267670-6575ad472688?w=800&auto=format&fit=crop&q=80",
+      "isJoined": true,
+      "isFeatured": true,
+      "tags": [
+        "Grand Rounds",
+        "Neuro-Optometry",
+        "Rare Disease",
+        "OCT-A"
+      ],
+      "recentTopic": "Paracentral acute middle maculopathy (PAMM) post-systemic viral infection",
+      "activeDiscussions": 89,
+      "type": "reddit-community",
+      "channelHandle": "@GrandRoundsCircle",
+      "activeOnline": 388,
+      "unreadCount": 8,
+      "channels": [
+        {
+          "id": "ch-4-1",
+          "name": "diagnostic-guidelines",
+          "description": "Case presentation guidelines & de-identification checklist",
+          "category": "announcements"
+        },
+        {
+          "id": "ch-4-2",
+          "name": "case-debates",
+          "description": "Reddit-style threaded case debates with upvotes & flairs",
+          "category": "grand-rounds",
+          "unreadCount": 8
+        },
+        {
+          "id": "ch-4-3",
+          "name": "diagnostic-puzzles",
+          "description": "Mystery visual symptoms and unexplained visual loss",
+          "category": "text"
+        },
+        {
+          "id": "ch-4-4",
+          "name": "visual-field-defects",
+          "description": "Humphrey visual field pattern analysis & neurological localization",
+          "category": "text"
+        },
+        {
+          "id": "ch-4-5",
+          "name": "mystery-polls",
+          "description": "Interactive guess-the-diagnosis clinical quizzes",
+          "category": "polls"
+        }
+      ],
+      "rules": [
+        "Always use appropriate flair: [Differential Dx], [Case Solved], [Retina], or [Neuro]",
+        "Provide full systemic history, medications, and visual field / OCT if available",
+        "Be respectful and construct clinical hypotheses with peer literature citations"
+      ]
+    },
+    {
+      "id": "grp-5",
+      "name": "Scleral Lens Troubleshooting Lounge",
+      "description": "Rapid peer group for on-the-eye lens adjustments, limbal clearance troubleshooting, and bubble management while patient is in the chair.",
+      "membersCount": 312,
+      "category": "Specialty Lenses",
+      "coverImage": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&auto=format&fit=crop&q=80",
+      "isJoined": false,
+      "isFeatured": false,
+      "tags": [
+        "Chairside Fixes",
+        "Bubble Removal",
+        "Limbal Staining",
+        "Lens Mod"
+      ],
+      "recentTopic": "Quick fix for inferior edge standoff causing 3 & 9 staining",
+      "activeDiscussions": 14,
+      "type": "whatsapp-consult",
+      "channelHandle": "@ScleralTroubleshoot",
+      "activeOnline": 38,
+      "unreadCount": 0,
+      "voiceNotesCount": 7,
+      "channels": [
+        {
+          "id": "ch-5-1",
+          "name": "chairside-help",
+          "description": "Immediate live adjustments while patient is in chair",
+          "category": "text"
+        },
+        {
+          "id": "ch-5-2",
+          "name": "bubble-management",
+          "description": "Insertion techniques, viscosity selection & bubble troubleshooting",
+          "category": "text"
+        },
+        {
+          "id": "ch-5-3",
+          "name": "clinical-polls",
+          "description": "Best solution for midday fogging and tear exchange polls",
+          "category": "polls"
+        },
+        {
+          "id": "ch-5-4",
+          "name": "voice-pearls",
+          "description": "Quick audio tips on toric peripheral curves",
+          "category": "voice"
+        }
+      ]
+    },
+    {
+      "id": "grp-6",
+      "name": "Dry Eye & Ocular Surface Academy",
+      "description": "Interventional ocular surface community: IPL fluence parameters, RF protocols, and amniotic membrane handling guidelines.",
+      "membersCount": 5120,
+      "category": "Anterior Segment",
+      "coverImage": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=800&auto=format&fit=crop&q=80",
+      "isJoined": false,
+      "isFeatured": false,
+      "tags": [
+        "IPL",
+        "Radiofrequency",
+        "Amniotic Membrane",
+        "MGD"
+      ],
+      "recentTopic": "Setting pulse frequency parameters for Fitzpatrick skin type IV",
+      "activeDiscussions": 27,
+      "type": "telegram-broadcast",
+      "channelHandle": "@DryEyeAestheticsOD",
+      "activeOnline": 240,
+      "unreadCount": 0,
+      "channels": [
+        {
+          "id": "ch-6-1",
+          "name": "ipl-cheat-sheets",
+          "description": "Downloadable clinical fluence parameters & filter nomograms",
+          "category": "protocols"
+        },
+        {
+          "id": "ch-6-2",
+          "name": "interventional-dry-eye",
+          "description": "IPL, RF, thermal pulsation, and meibomian gland probing",
+          "category": "text"
+        },
+        {
+          "id": "ch-6-3",
+          "name": "amniotic-membranes",
+          "description": "Cryopreserved vs dehydrated amniotic placement protocols",
+          "category": "text"
+        },
+        {
+          "id": "ch-6-4",
+          "name": "clinical-polls",
+          "description": "Maintenance schedule consensus for severe recalcitrant MGD",
+          "category": "polls"
+        }
+      ],
+      "pinnedProtocol": {
+        "title": "IPL Clinical Setting Cheat Sheet by Fitzpatrick Class.pdf",
+        "fileType": "PDF",
+        "size": "1.4 MB",
+        "downloads": 3120
+      }
+    }
+  ]
+}

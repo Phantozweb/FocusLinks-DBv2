@@ -1,0 +1,19 @@
+name: validate-db
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install tool deps
+        run: npm ci || npm install
+      - name: Validate database integrity
+        run: node tools/validate.js

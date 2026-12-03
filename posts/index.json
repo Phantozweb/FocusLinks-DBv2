@@ -1,0 +1,37 @@
+{
+  "schema": "focuslinks.posts-index/1",
+  "all": [
+    "post-media-1",
+    "post-media-2",
+    "post-article-1",
+    "post-1",
+    "post-2",
+    "post-3",
+    "post-5",
+    "post-6",
+    "post-7",
+    "post-8",
+    "post-10",
+    "post-11"
+  ],
+  "byAuthor": {
+    "doc-marcus-chen": [
+      "post-media-1",
+      "post-article-1",
+      "post-2",
+      "post-6"
+    ],
+    "doc-sirenjeev": [
+      "post-media-2",
+      "post-1",
+      "post-5",
+      "post-7",
+      "post-10"
+    ],
+    "doc-amara-thorne": [
+      "post-3",
+      "post-8",
+      "post-11"
+    ]
+  }
+}

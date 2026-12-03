@@ -1,0 +1,2575 @@
+{
+  "schema": "focuslinks.directory-members/1",
+  "updated": "2026-12-03T06:19:30.253Z",
+  "count": 24,
+  "members": [
+    {
+      "id": "doc-sirenjeev",
+      "name": "Dr. Sirenjeev, OD",
+      "credentials": "OD, FAAO, FSLS",
+      "headline": "Clinical Director of Cornea & Specialty Lenses | Adjunct Clinical Assistant Professor | Ocular Surface & Scleral Lens Specialist",
+      "currentRole": "Clinical Director & Lead Optometric Physician",
+      "clinicName": "Vision Vanguard Advanced Cornea & Eye Center",
+      "location": "San Francisco, California, United States",
+      "avatar": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&auto=format&fit=crop&q=80",
+      "bannerImage": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=1600&auto=format&fit=crop&q=80",
+      "verified": true,
+      "profession": "optometrist",
+      "membershipId": "FL-29841-OD",
+      "licenseNumber": "OPT-29841-CA",
+      "licenseState": "California State Board of Optometry",
+      "npiNumber": "1982736450",
+      "deActive": true,
+      "connectionsCount": 1428,
+      "followersCount": 5290,
+      "profileViewsThisWeek": 614,
+      "searchAppearances": 142,
+      "subspecialtyCategory": "Cornea & Sclerals",
+      "cityState": "San Francisco, CA",
+      "distanceMiles": 0,
+      "isTrending": true,
+      "isNew": false,
+      "peerConcordance": 98,
+      "casesPublished": 24,
+      "pearlsCited": 142,
+      "isConnected": false,
+      "openTo": {
+        "referrals": true,
+        "locumTenens": false,
+        "clinicalTrials": true,
+        "consulting": true
+      },
+      "about": "Board-certified optometric physician with 11+ years dedicated to tertiary anterior segment rehabilitation, irregular cornea management, and custom prosthetic & scleral lens fitting. Fellow of the American Academy of Optometry (FAAO) and Fellow of the Scleral Lens Education Society (FSLS).\n\nCurrently serving as Clinical Director at Vision Vanguard Eye Center and Adjunct Clinical Faculty at UC Berkeley School of Optometry. My clinical passions include advanced ectasias (Keratoconus, Pellucid, Post-RK/LASIK), severe ocular surface disease (Sjögren's, GVHD), and computer-guided wave-front custom scleral optics.\n\nFrequently lecturing internationally on anterior segment optical coherence tomography (AS-OCT) fitting guides and dry eye interventional therapies (IPL, RF, meibomian gland probing).",
+      "clinicalSpecialties": [
+        {
+          "id": "spec-1",
+          "name": "Scleral Lens Design & Ectasia Fitting",
+          "category": "Specialty Lenses",
+          "endorsementsCount": 318,
+          "userEndorsed": true,
+          "endorsers": [
+            {
+              "name": "Dr. Marcus Chen",
+              "role": "OD, FAAO (Myopia Lead)",
+              "avatar": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=200&auto=format&fit=crop&q=80"
+            },
+            {
+              "name": "Dr. Sarah Jenkins",
+              "role": "OD (Cornea Specialist)",
+              "avatar": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=200&auto=format&fit=crop&q=80"
+            },
+            {
+              "name": "Dr. Tariq Al-Mansoor",
+              "role": "MD, Cornea/Refractive Surgeon",
+              "avatar": "https://images.unsplash.com/photo-1537368910025-700350fe46c7?w=200&auto=format&fit=crop&q=80"
+            }
+          ]
+        },
+        {
+          "id": "spec-2",
+          "name": "Anterior Segment OCT & Corneal Topography",
+          "category": "Anterior Segment",
+          "endorsementsCount": 284,
+          "userEndorsed": false,
+          "endorsers": [
+            {
+              "name": "Dr. Amara Thorne",
+              "role": "OD, MS (Glaucoma & Imaging)",
+              "avatar": "https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=200&auto=format&fit=crop&q=80"
+            },
+            {
+              "name": "Dr. Marcus Chen",
+              "role": "OD, FAAO",
+              "avatar": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=200&auto=format&fit=crop&q=80"
+            }
+          ]
+        },
+        {
+          "id": "spec-3",
+          "name": "Dry Eye Interventional Therapeutics (IPL & RF)",
+          "category": "Anterior Segment",
+          "endorsementsCount": 242,
+          "userEndorsed": true,
+          "endorsers": [
+            {
+              "name": "Dr. Sarah Jenkins",
+              "role": "OD",
+              "avatar": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=200&auto=format&fit=crop&q=80"
+            }
+          ]
+        },
+        {
+          "id": "spec-4",
+          "name": "Keratoconus Cross-Linking Co-Management",
+          "category": "Anterior Segment",
+          "endorsementsCount": 195,
+          "userEndorsed": false,
+          "endorsers": [
+            {
+              "name": "Dr. Tariq Al-Mansoor",
+              "role": "MD",
+              "avatar": "https://images.unsplash.com/photo-1537368910025-700350fe46c7?w=200&auto=format&fit=crop&q=80"
+            }
+          ]
+        },
+        {
+          "id": "spec-5",
+          "name": "Orthokeratology & Axial Elongation Control",
+          "category": "Pediatrics & Myopia",
+          "endorsementsCount": 167,
+          "userEndorsed": false,
+          "endorsers": []
+        },
+        {
+          "id": "spec-6",
+          "name": "Glaucoma Neuroprotection & Visual Fields (HFA3)",
+          "category": "Posterior Segment",
+          "endorsementsCount": 142,
+          "userEndorsed": false,
+          "endorsers": []
+        }
+      ],
+      "experiences": [
+        {
+          "id": "exp-1",
+          "title": "Clinical Director & Anterior Segment Specialist",
+          "clinic": "Vision Vanguard Advanced Cornea & Eye Center",
+          "location": "San Francisco, CA",
+          "startDate": "2018",
+          "endDate": "Present",
+          "isCurrent": true,
+          "description": "Lead clinical operations for an 8-lane referral subspecialty practice. Fitting tertiary scleral lens cases, irregular astigmatism, post-graft corneas, and managing severe neurotrophic keratitis with autologous serum and amniotic membranes.",
+          "technologiesUsed": [
+            "Pentacam HR",
+            "Heidelberg Spectralis OCT-A",
+            "Oculus Keratograph 5M",
+            "Optovue Solix Anterior OCT",
+            "Lumenis OptiLight IPL"
+          ],
+          "caseVolume": "3,200+ specialty contact lens & cornea visits/year"
+        },
+        {
+          "id": "exp-2",
+          "title": "Adjunct Clinical Assistant Professor",
+          "clinic": "University of California, Berkeley — School of Optometry",
+          "location": "Berkeley, CA",
+          "startDate": "2019",
+          "endDate": "Present",
+          "isCurrent": true,
+          "description": "Precepting 4th-year OD clinical externs and residents in the Cornea and Contact Lens Clinic. Lecturing on advanced scleral landing zone dynamics, quadrant-specific toricity, and impression-based lens molds.",
+          "technologiesUsed": [
+            "Medmont E300 Corneal Topographer",
+            "sMap3D Corneoscleral Profiler",
+            "Slit Lamp Digital Imaging"
+          ],
+          "caseVolume": "Precepted 140+ OD graduates and 6 clinical fellows"
+        },
+        {
+          "id": "exp-3",
+          "title": "Associate Optometrist — Ocular Disease & Refractive Surgery",
+          "clinic": "Pacific Eye Associates & Laser Center",
+          "location": "Palo Alto, CA",
+          "startDate": "2015",
+          "endDate": "2018",
+          "isCurrent": false,
+          "description": "Pre- and post-operative management for LASIK, PRK, ICL, and complex cataract surgeries. Managed glaucoma suspects, diabetic macular edema screenings, and urgent red eye triage.",
+          "technologiesUsed": [
+            "Cirrus HD-OCT",
+            "Humphrey Visual Field Analyzer (HFA3)",
+            "IOLMaster 700"
+          ],
+          "caseVolume": "4,500+ patient encounters annually"
+        }
+      ],
+      "education": [
+        {
+          "id": "edu-1",
+          "degree": "Doctor of Optometry (O.D.)",
+          "institution": "University of California, Berkeley — School of Optometry",
+          "fieldOfStudy": "Optometric Medicine & Vision Science",
+          "startYear": "2010",
+          "endYear": "2014",
+          "honors": "Summa Cum Laude, Beta Sigma Kappa Honor Society, Clinical Excellence in Contact Lenses Award"
+        },
+        {
+          "id": "edu-2",
+          "degree": "Residency in Cornea and Contact Lenses",
+          "institution": "Southern California College of Optometry (MBKU)",
+          "fieldOfStudy": "Advanced Anterior Segment & Specialty Contact Lenses",
+          "startYear": "2014",
+          "endYear": "2015",
+          "honors": "Chief Resident, Terry Scheid Outstanding Resident Recognition"
+        },
+        {
+          "id": "edu-3",
+          "degree": "Bachelor of Science (B.S.) in Molecular & Cell Biology",
+          "institution": "Stanford University",
+          "fieldOfStudy": "Neurobiology Focus",
+          "startYear": "2006",
+          "endYear": "2010",
+          "honors": "Departmental Honors, Dean’s List"
+        }
+      ],
+      "certifications": [
+        {
+          "id": "cert-1",
+          "name": "Fellow of the American Academy of Optometry (FAAO)",
+          "issuingOrganization": "American Academy of Optometry (AAO)",
+          "issueDate": "2016",
+          "credentialId": "FAAO-28491",
+          "badge": "Gold Fellow Ribbon"
+        },
+        {
+          "id": "cert-2",
+          "name": "Fellow of the Scleral Lens Education Society (FSLS)",
+          "issuingOrganization": "Scleral Lens Education Society",
+          "issueDate": "2017",
+          "credentialId": "FSLS-0419",
+          "badge": "Master Scleral Fellow"
+        },
+        {
+          "id": "cert-3",
+          "name": "Therapeutic Pharmaceutical Agent (TPA) & Glaucoma Certified (TLG)",
+          "issuingOrganization": "California State Board of Optometry",
+          "issueDate": "2014",
+          "credentialId": "TLG-29841"
+        },
+        {
+          "id": "cert-4",
+          "name": "Certified Orthokeratologist (FSAO candidate)",
+          "issuingOrganization": "American Academy of Orthokeratology and Myopia Control (AAOMC)",
+          "issueDate": "2018",
+          "credentialId": "AAOMC-9102"
+        }
+      ],
+      "publications": [
+        {
+          "id": "pub-1",
+          "title": "Corneoscleral Profilometry for Precision Landing Zone Alignment in Pellucid Marginal Degeneration",
+          "journal": "Optometry and Vision Science (OVS)",
+          "publicationDate": "March 2023",
+          "authors": "Elena Vance OD FAAO, Marcus Chen OD FAAO, Tariq Al-Mansoor MD",
+          "doi": "10.1097/OPX.0000000000001948",
+          "abstractSnippet": "A prospective analysis of 84 eyes with severe pellucid marginal degeneration fitted with 17.5mm quadrant-specific scleral designs utilizing 3D profilometry, demonstrating 94% physiological clearance and zero mid-day fogging events.",
+          "link": "https://doi.org/10.1097/OPX.0000000000001948"
+        },
+        {
+          "id": "pub-2",
+          "title": "Multimodal Dry Eye Management: Comparing Combined Intense Pulsed Light (IPL) with Low-Level Light Therapy vs. Monotherapy",
+          "journal": "Journal of Dry Eye & Ocular Surface Disease",
+          "publicationDate": "November 2022",
+          "authors": "Elena Vance OD FAAO, Sarah Jenkins OD",
+          "doi": "10.1016/j.jdeos.2022.09.004",
+          "abstractSnippet": "Demonstrated a statistically significant increase in Tear Break-Up Time (TBUT) from 3.4s to 9.8s and meibomian gland yield scores over a 16-week clinical follow-up protocol."
+        },
+        {
+          "id": "pub-3",
+          "title": "Topographic Guidance for Orthokeratology Decentration in Asymmetric Corneas",
+          "journal": "Contact Lens and Anterior Eye",
+          "publicationDate": "May 2021",
+          "authors": "Elena Vance OD FAAO, Kevin Patel OD",
+          "abstractSnippet": "Practical clinical algorithm for troubleshooting high-order aberrations and lens ride during reverse-geometry corneal reshaping."
+        }
+      ],
+      "diagnosticTechnologies": [
+        {
+          "name": "Oculus Pentacam HR",
+          "category": "Tomography / Pachymetry",
+          "proficiency": "Master / Clinical Expert",
+          "yearsUsing": 10
+        },
+        {
+          "name": "Heidelberg Spectralis OCT & OCT-A",
+          "category": "Posterior & Anterior Imaging",
+          "proficiency": "Master / Clinical Expert",
+          "yearsUsing": 9
+        },
+        {
+          "name": "sMap3D Corneoscleral Profiler",
+          "category": "3D Scleral Profilometry",
+          "proficiency": "Master / Clinical Expert",
+          "yearsUsing": 7
+        },
+        {
+          "name": "Oculus Keratograph 5M",
+          "category": "Meibography & NIKBUT",
+          "proficiency": "Master / Clinical Expert",
+          "yearsUsing": 8
+        },
+        {
+          "name": "Lumenis OptiLight IPL System",
+          "category": "Dry Eye Therapeutics",
+          "proficiency": "Master / Clinical Expert",
+          "yearsUsing": 5
+        },
+        {
+          "name": "Humphrey Field Analyzer (HFA3 SITA Faster)",
+          "category": "Perimetry",
+          "proficiency": "Advanced Daily Operator",
+          "yearsUsing": 11
+        }
+      ],
+      "recommendations": [
+        {
+          "id": "rec-1",
+          "authorName": "Dr. Tariq Al-Mansoor",
+          "authorTitle": "MD, Cornea, External Disease & Refractive Surgery",
+          "authorClinic": "Bay Area Eye Institute & Stanford Clinical Faculty",
+          "authorAvatar": "https://images.unsplash.com/photo-1537368910025-700350fe46c7?w=200&auto=format&fit=crop&q=80",
+          "relationship": "Dr. Tariq co-managed complex corneal surgeries with Dr. Elena",
+          "date": "April 14, 2024",
+          "text": "Dr. Elena Vance is unquestionably one of the finest optometric clinicians I have partnered with in my 20-year surgical career. When my post-penetrating keratoplasty or severe keratoconus patients need optical rehabilitation, Elena is the first call I make. Her mastery of corneoscleral topography and custom vaulted optics restores 20/20 vision to patients who believed they would never see crisply again."
+        },
+        {
+          "id": "rec-2",
+          "authorName": "Dr. Marcus Chen",
+          "authorTitle": "OD, FAAO, Diplomate in Cornea & Contact Lenses",
+          "authorClinic": "San Francisco Children’s Vision & Myopia Center",
+          "authorAvatar": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=200&auto=format&fit=crop&q=80",
+          "relationship": "Colleague on the American Academy of Optometry Section Committee",
+          "date": "January 28, 2024",
+          "text": "Elena’s lectures at Academy and Global Specialty Lens Symposium (GSLS) are standing-room-only for good reason. She brings deep scientific rigor paired with immediate clinical practicality. Her collaborative approach to co-management sets the benchmark for our profession."
+        },
+        {
+          "id": "rec-3",
+          "authorName": "Dr. Sarah Jenkins",
+          "authorTitle": "OD, Clinical Optometrist",
+          "authorClinic": "Vision Vanguard Eye Center",
+          "authorAvatar": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=200&auto=format&fit=crop&q=80",
+          "relationship": "Dr. Elena manages Dr. Sarah at Vision Vanguard",
+          "date": "November 12, 2023",
+          "text": "Working alongside Dr. Vance as a mentor has accelerated my clinical diagnostics exponentially. Her attention to detail with slit lamp biomicroscopy and anterior segment OCT interpretation is world-class."
+        }
+      ],
+      "featuredPostsIds": [
+        "post-1",
+        "post-3"
+      ]
+    },
+    {
+      "id": "doc-marcus-chen",
+      "name": "Dr. Marcus Chen",
+      "credentials": "OD, FAAO",
+      "headline": "Pediatric Optometry & Myopia Control Specialist | Diplomate CCLRT | Fellow of the American Academy of Optometry",
+      "currentRole": "Clinical Director of Pediatric Vision",
+      "clinicName": "San Francisco Children’s Vision & Myopia Center",
+      "location": "San Francisco, CA",
+      "cityState": "San Francisco, CA",
+      "subspecialtyCategory": "Pediatric Myopia",
+      "distanceMiles": 2.8,
+      "isTrending": true,
+      "isNew": false,
+      "peerConcordance": 96,
+      "casesPublished": 18,
+      "pearlsCited": 84,
+      "isConnected": true,
+      "isFollowing": true,
+      "avatar": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&auto=format&fit=crop&q=80",
+      "bannerImage": "https://images.unsplash.com/photo-1516549655169-df83a0774514?w=1600&auto=format&fit=crop&q=80",
+      "verified": true,
+      "profession": "optometrist",
+      "licenseNumber": "OPT-31042-CA",
+      "licenseState": "California State Board of Optometry",
+      "npiNumber": "1448291029",
+      "deActive": true,
+      "connectionsCount": 980,
+      "followersCount": 3410,
+      "profileViewsThisWeek": 420,
+      "searchAppearances": 96,
+      "openTo": {
+        "referrals": true,
+        "locumTenens": false,
+        "clinicalTrials": true,
+        "consulting": true
+      },
+      "about": "Dedicated to halting the progression of juvenile myopia through optical defocus technology, orthokeratology, and low-dose atropine therapy. Research focused on optical biometry and choroidal thickness modulation.",
+      "clinicalSpecialties": [
+        {
+          "id": "spec-mc-1",
+          "name": "Orthokeratology & Axial Elongation Tracking",
+          "category": "Pediatrics & Myopia",
+          "endorsementsCount": 242,
+          "userEndorsed": true,
+          "endorsers": [
+            {
+              "name": "Dr. Elena Vance",
+              "role": "OD, FAAO, FSLS",
+              "avatar": "https://images.unsplash.com/photo-1594824813501-4838e82ef573?w=200&auto=format&fit=crop&q=80"
+            }
+          ]
+        },
+        {
+          "id": "spec-mc-2",
+          "name": "Low-Dose Atropine Therapy Protocols (LAMP Trial)",
+          "category": "Pediatrics & Myopia",
+          "endorsementsCount": 198,
+          "userEndorsed": false,
+          "endorsers": []
+        }
+      ],
+      "experiences": [
+        {
+          "id": "exp-mc-1",
+          "title": "Clinical Director of Pediatric Vision & Myopia",
+          "clinic": "San Francisco Children’s Vision Center",
+          "location": "San Francisco, CA",
+          "startDate": "2016",
+          "endDate": "Present",
+          "isCurrent": true,
+          "description": "Managing one of the highest-volume pediatric optical biometry tracking programs in Northern California.",
+          "technologiesUsed": [
+            "Haag-Streit Lenstar LS900",
+            "Medmont E300 Topographer",
+            "Oculus Myopia Master"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "id": "edu-mc-1",
+          "degree": "Doctor of Optometry (OD)",
+          "institution": "UC Berkeley School of Optometry",
+          "fieldOfStudy": "Optometry & Vision Science",
+          "startYear": "2008",
+          "endYear": "2012"
+        }
+      ],
+      "certifications": [
+        {
+          "id": "cert-mc-1",
+          "name": "Fellow of the American Academy of Optometry (FAAO)",
+          "issuingOrganization": "AAO",
+          "issueDate": "2015",
+          "credentialId": "FAAO-31042"
+        }
+      ],
+      "publications": [],
+      "diagnosticTechnologies": [
+        {
+          "name": "Haag-Streit Lenstar LS900",
+          "category": "Optical Biometry",
+          "proficiency": "Master / Clinical Expert",
+          "yearsUsing": 9
+        },
+        {
+          "name": "Medmont E300 Topographer",
+          "category": "Corneal Topography",
+          "proficiency": "Master / Clinical Expert",
+          "yearsUsing": 11
+        }
+      ],
+      "recommendations": [],
+      "featuredPostsIds": [
+        "post-2"
+      ],
+      "membershipId": "FL-7418-OD"
+    },
+    {
+      "id": "doc-amara-thorne",
+      "name": "Dr. Amara Thorne",
+      "credentials": "OD, MS, FAAO",
+      "headline": "Ocular Disease & Glaucoma Subspecialist | Visual Neurophysiology Researcher | Clinical Faculty Harvard Affiliate",
+      "currentRole": "Director of Glaucoma Services",
+      "clinicName": "Apex Ophthalmic Consultants",
+      "location": "Boston, Massachusetts",
+      "cityState": "Boston, MA",
+      "subspecialtyCategory": "Glaucoma & Neuro",
+      "distanceMiles": 2680,
+      "isTrending": true,
+      "isNew": false,
+      "peerConcordance": 99,
+      "casesPublished": 32,
+      "pearlsCited": 210,
+      "isConnected": true,
+      "isFollowing": true,
+      "avatar": "https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=400&auto=format&fit=crop&q=80",
+      "bannerImage": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=1600&auto=format&fit=crop&q=80",
+      "verified": true,
+      "profession": "optometrist",
+      "licenseNumber": "OPT-18902-MA",
+      "licenseState": "Massachusetts Board of Optometry",
+      "npiNumber": "1729384910",
+      "deActive": true,
+      "connectionsCount": 1650,
+      "followersCount": 6800,
+      "profileViewsThisWeek": 890,
+      "searchAppearances": 210,
+      "openTo": {
+        "referrals": true,
+        "locumTenens": false,
+        "clinicalTrials": true,
+        "consulting": true
+      },
+      "about": "Focusing on early RNFL loss detection, ganglion cell complex (GCC) progression rates, and structure-function concordance using combined Heidelberg Spectralis OCT-A and SITA Faster 24-2C perimetry.",
+      "clinicalSpecialties": [
+        {
+          "id": "spec-at-1",
+          "name": "Early Glaucoma Detection & Ganglion Cell Complex Analysis",
+          "category": "Posterior Segment",
+          "endorsementsCount": 310,
+          "userEndorsed": true,
+          "endorsers": [
+            {
+              "name": "Dr. Elena Vance",
+              "role": "OD, FAAO, FSLS",
+              "avatar": "https://images.unsplash.com/photo-1594824813501-4838e82ef573?w=200&auto=format&fit=crop&q=80"
+            }
+          ]
+        }
+      ],
+      "experiences": [
+        {
+          "id": "exp-at-1",
+          "title": "Director of Glaucoma Services",
+          "clinic": "Apex Ophthalmic Consultants",
+          "location": "Boston, MA",
+          "startDate": "2015",
+          "endDate": "Present",
+          "isCurrent": true,
+          "description": "Lead clinical trials and complex normal-tension glaucoma diagnostic co-management with Massachusetts eye surgeons.",
+          "technologiesUsed": [
+            "Heidelberg Spectralis OCT-A",
+            "Humphrey HFA3",
+            "Reichert 7CR Cornea Compensated Tonometer"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "id": "edu-at-1",
+          "degree": "Doctor of Optometry (OD) & Master of Science (MS)",
+          "institution": "New England College of Optometry (NECO)",
+          "fieldOfStudy": "Visual Science & Neuro-Ophthalmology",
+          "startYear": "2007",
+          "endYear": "2012"
+        }
+      ],
+      "certifications": [
+        {
+          "id": "cert-at-1",
+          "name": "Fellow of the American Academy of Optometry (FAAO)",
+          "issuingOrganization": "AAO",
+          "issueDate": "2014",
+          "credentialId": "FAAO-18902"
+        }
+      ],
+      "publications": [],
+      "diagnosticTechnologies": [
+        {
+          "name": "Heidelberg Spectralis OCT-A",
+          "category": "Retinal / Glaucoma Imaging",
+          "proficiency": "Master / Clinical Expert",
+          "yearsUsing": 10
+        },
+        {
+          "name": "Humphrey Field Analyzer HFA3",
+          "category": "Perimetry",
+          "proficiency": "Master / Clinical Expert",
+          "yearsUsing": 12
+        }
+      ],
+      "recommendations": [],
+      "featuredPostsIds": [
+        "post-3",
+        "post-11"
+      ],
+      "membershipId": "FL-5472-OD"
+    },
+    {
+      "id": "doc-sarah-jenkins",
+      "name": "Dr. Sarah Jenkins",
+      "credentials": "OD, FAAO, FSLS",
+      "headline": "Cornea, Ocular Surface Disease & Scleral Lens Specialist | Associate Optometric Physician",
+      "currentRole": "Associate Optometrist & Cornea Lead",
+      "clinicName": "Silicon Valley Cornea & Dry Eye Institute",
+      "location": "San Jose, CA",
+      "cityState": "San Jose, CA",
+      "subspecialtyCategory": "Cornea & Sclerals",
+      "distanceMiles": 4.5,
+      "isTrending": true,
+      "isNew": false,
+      "peerConcordance": 95,
+      "casesPublished": 14,
+      "pearlsCited": 56,
+      "isConnected": true,
+      "isFollowing": false,
+      "avatar": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&auto=format&fit=crop&q=80",
+      "bannerImage": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=1600&auto=format&fit=crop&q=80",
+      "verified": true,
+      "profession": "optometrist",
+      "licenseNumber": "OPT-33190-CA",
+      "licenseState": "California State Board of Optometry",
+      "npiNumber": "1890241829",
+      "deActive": true,
+      "connectionsCount": 820,
+      "followersCount": 2410,
+      "profileViewsThisWeek": 310,
+      "searchAppearances": 78,
+      "openTo": {
+        "referrals": true,
+        "locumTenens": false,
+        "clinicalTrials": true,
+        "consulting": false
+      },
+      "about": "Passionate about custom scleral optics for post-LASIK ectasia and graft-versus-host disease (GVHD). Certified in advanced meibomian gland probing and low-level light therapy.",
+      "clinicalSpecialties": [],
+      "experiences": [],
+      "education": [],
+      "certifications": [],
+      "publications": [],
+      "diagnosticTechnologies": [],
+      "recommendations": [],
+      "featuredPostsIds": [],
+      "membershipId": "FL-9861-OD"
+    },
+    {
+      "id": "doc-tariq-al-mansoor",
+      "name": "Dr. Tariq Al-Mansoor",
+      "credentials": "MD, Cornea & Refractive Surgeon",
+      "headline": "Anterior Segment & Keratoconus Surgical Specialist | Stanford Clinical Faculty | OD-MD Co-Management Leader",
+      "currentRole": "Partner & Chief Cornea Surgeon",
+      "clinicName": "Bay Area Eye Institute",
+      "location": "Palo Alto, CA",
+      "cityState": "Palo Alto, CA",
+      "subspecialtyCategory": "Cornea & Sclerals",
+      "distanceMiles": 12,
+      "isTrending": false,
+      "isNew": false,
+      "peerConcordance": 99,
+      "casesPublished": 28,
+      "pearlsCited": 340,
+      "isConnected": true,
+      "isFollowing": true,
+      "avatar": "https://images.unsplash.com/photo-1537368910025-700350fe46c7?w=400&auto=format&fit=crop&q=80",
+      "bannerImage": "https://images.unsplash.com/photo-1516549655169-df83a0774514?w=1600&auto=format&fit=crop&q=80",
+      "verified": true,
+      "profession": "ophthalmologist",
+      "licenseNumber": "MD-C109824-CA",
+      "licenseState": "Medical Board of California",
+      "npiNumber": "1129384729",
+      "deActive": true,
+      "connectionsCount": 2450,
+      "followersCount": 9200,
+      "profileViewsThisWeek": 1120,
+      "searchAppearances": 340,
+      "openTo": {
+        "referrals": true,
+        "locumTenens": false,
+        "clinicalTrials": true,
+        "consulting": true
+      },
+      "about": "Dedicated to collaborative co-management with premier optometric physicians for corneal cross-linking (CXL), topography-guided PRK, and complex penetrating keratoplasties.",
+      "clinicalSpecialties": [],
+      "experiences": [],
+      "education": [],
+      "certifications": [],
+      "publications": [],
+      "diagnosticTechnologies": [],
+      "recommendations": [],
+      "featuredPostsIds": [],
+      "membershipId": "FL-3908-OD"
+    },
+    {
+      "id": "doc-raj-patel",
+      "name": "Dr. Raj Patel",
+      "credentials": "OD, FAAO",
+      "headline": "Ocular Surface Disease, IPL & RF Aesthetics | Clinical Director NYC Dry Eye Spa | Lecturer",
+      "currentRole": "Founder & Clinical Director",
+      "clinicName": "Manhattan Advanced Ocular Surface & Tear Lab",
+      "location": "New York, NY",
+      "cityState": "New York, NY",
+      "subspecialtyCategory": "Dry Eye & Aesthetics",
+      "distanceMiles": 2900,
+      "isTrending": true,
+      "isNew": false,
+      "peerConcordance": 97,
+      "casesPublished": 21,
+      "pearlsCited": 112,
+      "isConnected": false,
+      "isFollowing": false,
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&auto=format&fit=crop&q=80",
+      "bannerImage": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=1600&auto=format&fit=crop&q=80",
+      "verified": true,
+      "profession": "optometrist",
+      "licenseNumber": "OPT-29184-NY",
+      "licenseState": "New York State Board",
+      "npiNumber": "1558291039",
+      "deActive": true,
+      "connectionsCount": 1320,
+      "followersCount": 4890,
+      "profileViewsThisWeek": 540,
+      "searchAppearances": 130,
+      "openTo": {
+        "referrals": true,
+        "locumTenens": false,
+        "clinicalTrials": true,
+        "consulting": true
+      },
+      "about": "Pioneering in-office photobiomodulation, intense pulsed light (Lumenis OptiLight), and radiofrequency for severe meibomian gland dysfunction, rosacea, and neuropathic corneal pain.",
+      "clinicalSpecialties": [],
+      "experiences": [],
+      "education": [],
+      "certifications": [],
+      "publications": [],
+      "diagnosticTechnologies": [],
+      "recommendations": [],
+      "featuredPostsIds": [],
+      "membershipId": "FL-5856-OD"
+    },
+    {
+      "id": "doc-priya-sharma",
+      "name": "Dr. Priya Sharma",
+      "credentials": "OD, FSLS",
+      "headline": "Irregular Cornea & Prosthetic Scleral Lens Specialist | Austin Dry Eye & Contact Lens Center",
+      "currentRole": "Lead Scleral Lens Specialist",
+      "clinicName": "Austin Corneal Rehabilitation Center",
+      "location": "Austin, Texas",
+      "cityState": "Austin, TX",
+      "subspecialtyCategory": "Cornea & Sclerals",
+      "distanceMiles": 1750,
+      "isTrending": false,
+      "isNew": false,
+      "peerConcordance": 94,
+      "casesPublished": 16,
+      "pearlsCited": 62,
+      "isConnected": false,
+      "isFollowing": false,
+      "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&auto=format&fit=crop&q=80",
+      "bannerImage": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=1600&auto=format&fit=crop&q=80",
+      "verified": true,
+      "profession": "optometrist",
+      "licenseNumber": "OPT-40192-TX",
+      "licenseState": "Texas Optometry Board",
+      "npiNumber": "1339281092",
+      "deActive": true,
+      "connectionsCount": 790,
+      "followersCount": 2750,
+      "profileViewsThisWeek": 280,
+      "searchAppearances": 64,
+      "openTo": {
+        "referrals": true,
+        "locumTenens": false,
+        "clinicalTrials": false,
+        "consulting": true
+      },
+      "about": "Dedicated to optical rehabilitation for post-radial keratotomy (RK), corneal transplants, and Stevens-Johnson syndrome using impression-based 3D molds.",
+      "clinicalSpecialties": [],
+      "experiences": [],
+      "education": [],
+      "certifications": [],
+      "publications": [],
+      "diagnosticTechnologies": [],
+      "recommendations": [],
+      "featuredPostsIds": [],
+      "membershipId": "FL-5140-OD"
+    },
+    {
+      "id": "doc-jonathan-reyes",
+      "name": "Dr. Jonathan Reyes",
+      "credentials": "OD, FAAO",
+      "headline": "Retina & Posterior Segment Diagnostics Specialist | Clinical Assistant Professor ICO Chicago",
+      "currentRole": "Senior Clinical Attending Optometrist",
+      "clinicName": "Illinois College of Optometry / Eye Institute",
+      "location": "Chicago, Illinois",
+      "cityState": "Chicago, IL",
+      "subspecialtyCategory": "Retina & Surgical",
+      "distanceMiles": 2100,
+      "isTrending": false,
+      "isNew": false,
+      "peerConcordance": 98,
+      "casesPublished": 26,
+      "pearlsCited": 178,
+      "isConnected": false,
+      "isFollowing": false,
+      "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&auto=format&fit=crop&q=80",
+      "bannerImage": "https://images.unsplash.com/photo-1516549655169-df83a0774514?w=1600&auto=format&fit=crop&q=80",
+      "verified": true,
+      "profession": "optometrist",
+      "licenseNumber": "OPT-21948-IL",
+      "licenseState": "Illinois Board of Optometry",
+      "npiNumber": "1778291038",
+      "deActive": true,
+      "connectionsCount": 1410,
+      "followersCount": 4100,
+      "profileViewsThisWeek": 490,
+      "searchAppearances": 110,
+      "openTo": {
+        "referrals": true,
+        "locumTenens": false,
+        "clinicalTrials": true,
+        "consulting": false
+      },
+      "about": "Specializing in multimodal retinal imaging (Optos California 200°, OCT-Angiography, autofluorescence) and diabetic retinopathy early microvascular biomarker detection.",
+      "clinicalSpecialties": [],
+      "experiences": [],
+      "education": [],
+      "certifications": [],
+      "publications": [],
+      "diagnosticTechnologies": [],
+      "recommendations": [],
+      "featuredPostsIds": [
+        "post-8"
+      ],
+      "membershipId": "FL-5501-OD"
+    },
+    {
+      "id": "doc-maya-lin",
+      "name": "Dr. Maya Lin",
+      "credentials": "OD, Resident Fellow 2026",
+      "headline": "Neuro-Optometric Rehabilitation & Ocular Disease Fellow | University of Washington Eye Institute",
+      "currentRole": "Clinical Neuro-Optometry Fellow",
+      "clinicName": "UW Medicine Eye Institute",
+      "location": "Seattle, Washington",
+      "cityState": "Seattle, WA",
+      "subspecialtyCategory": "Glaucoma & Neuro",
+      "distanceMiles": 800,
+      "isTrending": false,
+      "isNew": true,
+      "peerConcordance": 93,
+      "casesPublished": 7,
+      "pearlsCited": 24,
+      "isConnected": false,
+      "isFollowing": false,
+      "avatar": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=400&auto=format&fit=crop&q=80",
+      "bannerImage": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=1600&auto=format&fit=crop&q=80",
+      "verified": true,
+      "profession": "resident",
+      "licenseNumber": "OPT-51029-WA",
+      "licenseState": "Washington State Board",
+      "npiNumber": "1998291044",
+      "deActive": true,
+      "connectionsCount": 410,
+      "followersCount": 920,
+      "profileViewsThisWeek": 340,
+      "searchAppearances": 82,
+      "openTo": {
+        "referrals": true,
+        "locumTenens": true,
+        "clinicalTrials": true,
+        "consulting": false
+      },
+      "about": "Recent top-honors residency graduate focusing on post-TBI binocular vision disorders, visual snow syndrome, and cranial nerve palsies.",
+      "clinicalSpecialties": [],
+      "experiences": [],
+      "education": [],
+      "certifications": [],
+      "publications": [],
+      "diagnosticTechnologies": [],
+      "recommendations": [],
+      "featuredPostsIds": [],
+      "membershipId": "FL-6281-OD"
+    },
+    {
+      "id": "doc-chloe-bennett",
+      "name": "Dr. Chloe Bennett",
+      "credentials": "MCOptom, DipCLP",
+      "headline": "Specialist Optometrist in Complex Cornea & Prosthetics | Moorfields Eye Hospital NHS Trust",
+      "currentRole": "Senior Specialist Optometrist",
+      "clinicName": "Moorfields Eye Hospital NHS Foundation Trust",
+      "location": "London, United Kingdom",
+      "cityState": "London, UK",
+      "subspecialtyCategory": "Cornea & Sclerals",
+      "distanceMiles": 5350,
+      "isTrending": true,
+      "isNew": false,
+      "peerConcordance": 98,
+      "casesPublished": 19,
+      "pearlsCited": 165,
+      "isConnected": false,
+      "isFollowing": true,
+      "avatar": "https://images.unsplash.com/photo-1551836022-deb4988cc6c0?w=400&auto=format&fit=crop&q=80",
+      "bannerImage": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=1600&auto=format&fit=crop&q=80",
+      "verified": true,
+      "profession": "optometrist",
+      "licenseNumber": "GOC-01-29481",
+      "licenseState": "General Optical Council (UK)",
+      "npiNumber": "UK-NHS-88192",
+      "deActive": true,
+      "connectionsCount": 1180,
+      "followersCount": 3340,
+      "profileViewsThisWeek": 410,
+      "searchAppearances": 95,
+      "openTo": {
+        "referrals": true,
+        "locumTenens": false,
+        "clinicalTrials": true,
+        "consulting": true
+      },
+      "about": "Fitting bespoke scleral and ocular surface prosthetic devices for severe ocular pemphigoid, chemical burns, and aniridia across the UK and Europe.",
+      "clinicalSpecialties": [],
+      "experiences": [],
+      "education": [],
+      "certifications": [],
+      "publications": [],
+      "diagnosticTechnologies": [],
+      "recommendations": [],
+      "featuredPostsIds": [],
+      "membershipId": "FL-8518-OD"
+    },
+    {
+      "id": "doc-mohammad-noim-uddin",
+      "name": "Mohammad Noim Uddin",
+      "credentials": "B.Sc. Optometry (CU), MPH",
+      "headline": "Consultant Optometrist | Senior Optometrist — Lions Charitable Eye Hospital & Institute, Chittagong | General Secretary, Optometrists’ Association of Bangladesh (OAB)",
+      "currentRole": "Senior Optometrist",
+      "clinicName": "Lions Charitable Eye Hospital & Institute, Chittagong",
+      "location": "Chattogram, Bangladesh",
+      "cityState": "Chattogram, Bangladesh",
+      "subspecialtyCategory": "General & Primary Care",
+      "distanceMiles": 8020,
+      "isTrending": false,
+      "isNew": true,
+      "peerConcordance": 94,
+      "casesPublished": 12,
+      "pearlsCited": 38,
+      "isConnected": false,
+      "isFollowing": false,
+      "avatar": "media/noim-uddin-avatar.jpg",
+      "bannerImage": "media/noim-uddin-cover.jpg",
+      "verified": true,
+      "profession": "optometrist",
+      "licenseNumber": "OAB-REG-2017-CTG",
+      "licenseState": "Bangladesh — Registered Optometrist",
+      "npiNumber": "N/A (BD)",
+      "deActive": true,
+      "connectionsCount": 0,
+      "followersCount": 0,
+      "profileViewsThisWeek": 0,
+      "searchAppearances": 0,
+      "openTo": {
+        "referrals": true,
+        "locumTenens": false,
+        "clinicalTrials": false,
+        "consulting": true
+      },
+      "about": "I am a Senior Optometrist at the Lions Eye Institute and Hospital, where I specialize in diagnosing and managing a wide range of visual and ocular health conditions. With extensive experience in comprehensive eye examinations, I work closely with patients to provide personalized treatment plans, including corrective lenses, low vision aids, and pre- and post-operative care for eye surgeries. I am passionate about advancing eye care through evidence-based practices and continuous professional development. My role also involves mentoring junior optometrists and collaborating with multidisciplinary teams to ensure the best outcomes for our patients.",
+      "clinicalSpecialties": [
+        {
+          "id": "spec-mnu-optometry-care",
+          "name": "Optometry Care",
+          "category": "Primary Care",
+          "endorsementsCount": 0,
+          "userEndorsed": false,
+          "endorsers": []
+        },
+        {
+          "id": "spec-mnu-low-vision",
+          "name": "Low Vision",
+          "category": "Low Vision & Rehab",
+          "endorsementsCount": 0,
+          "userEndorsed": false,
+          "endorsers": []
+        },
+        {
+          "id": "spec-mnu-vision-therapy",
+          "name": "Vision Therapy",
+          "category": "Pediatrics & Myopia",
+          "endorsementsCount": 0,
+          "userEndorsed": false,
+          "endorsers": []
+        },
+        {
+          "id": "spec-mnu-eyewear",
+          "name": "Eyewear",
+          "category": "Primary Care",
+          "endorsementsCount": 1,
+          "userEndorsed": false,
+          "endorsers": [
+            {
+              "name": "Gary E. Bircham, O.D.",
+              "role": "Optometrist — highly skilled at this",
+              "avatar": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=200&auto=format&fit=crop&q=80"
+            }
+          ]
+        },
+        {
+          "id": "spec-mnu-contact-lenses",
+          "name": "Contact Lenses",
+          "category": "Specialty Lenses",
+          "endorsementsCount": 1,
+          "userEndorsed": false,
+          "endorsers": [
+            {
+              "name": "Gary E. Bircham, O.D.",
+              "role": "Optometrist — highly skilled at this",
+              "avatar": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=200&auto=format&fit=crop&q=80"
+            }
+          ]
+        },
+        {
+          "id": "spec-mnu-team-leadership",
+          "name": "Team Leadership",
+          "category": "Practice & Leadership",
+          "endorsementsCount": 1,
+          "userEndorsed": false,
+          "endorsers": []
+        }
+      ],
+      "experiences": [
+        {
+          "id": "exp-mnu-1",
+          "title": "Senior Optometrist",
+          "clinic": "Lions Charitable Eye Hospital & Institute, Chittagong",
+          "location": "Chattogram, Bangladesh",
+          "startDate": "Jul 2024",
+          "endDate": "Present",
+          "isCurrent": true,
+          "description": "Full-time clinical lead in optometry care — comprehensive eye examinations, low vision rehabilitation, vision therapy, and contact lens practice. Designs personalized treatment plans including corrective lenses and low vision aids, and provides pre- and post-operative care for eye surgeries. Mentors junior optometrists and collaborates with multidisciplinary teams to ensure the best outcomes for patients.",
+          "technologiesUsed": [
+            "Slit Lamp Biomicroscopy",
+            "Retinoscopy & Objective Refraction",
+            "Low Vision Aids (Telescopes & Magnifiers)",
+            "Contact Lens Fitting Systems"
+          ]
+        },
+        {
+          "id": "exp-mnu-2",
+          "title": "General Secretary",
+          "clinic": "Optometrist’s Association Of Bangladesh (OAB)",
+          "location": "Chattogram, Bangladesh",
+          "startDate": "Feb 2022",
+          "endDate": "Present",
+          "isCurrent": true,
+          "description": "Leading national optometry development, advocacy, eye care for all, and sustainable eye care planning. OAB is an association of graduate optometrists working to improve and conserve human vision, enhance and develop primary eye and vision care, promote high standards of optometric education and practice with international coordination, support eye-care aid programs for societies in need, and reduce avoidable blindness — uncorrected refractive error causes more than 43% of avoidable blindness in Bangladesh — implementing WCO and WHO Master Plan guidelines through nationwide eye and vision care education.",
+          "technologiesUsed": [
+            "Optometry Development",
+            "Advocacy",
+            "Eye Care for All",
+            "Sustainable Eye Care Planning"
+          ]
+        },
+        {
+          "id": "exp-mnu-3",
+          "title": "Optometrist",
+          "clinic": "Lions Eye Institute",
+          "location": "Chattogram, Bangladesh",
+          "startDate": "Sep 2019",
+          "endDate": "Nov 2024",
+          "isCurrent": false,
+          "description": "Full-time clinical optometry at the Lions Eye Institute — comprehensive eye examinations, diagnosis and management of visual and ocular health conditions, contact lens fitting, and pre- and post-operative surgical care across a high-volume charitable hospital setting.",
+          "technologiesUsed": [
+            "Comprehensive Eye Examinations",
+            "Ocular Disease Diagnosis & Management",
+            "Pre-/Post-operative Surgical Care"
+          ]
+        },
+        {
+          "id": "exp-mnu-4",
+          "title": "Joint General Secretary",
+          "clinic": "Optometrists Association Bangladesh (OAB)",
+          "location": "Chattogram, Bangladesh",
+          "startDate": "Dec 2019",
+          "endDate": "Feb 2022",
+          "isCurrent": false,
+          "description": "Supported association governance, member development, and national eye-care advocacy programs — contributing to OAB’s mission of eye care for all — prior to being elected General Secretary.",
+          "technologiesUsed": [
+            "Association Governance",
+            "Member Development",
+            "National Eye-Care Advocacy"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "id": "edu-mnu-1",
+          "degree": "Master of Public Health (MPH)",
+          "institution": "Premier University, Chittagong",
+          "fieldOfStudy": "Public Health",
+          "startYear": "2022",
+          "endYear": "2024"
+        },
+        {
+          "id": "edu-mnu-2",
+          "degree": "Bachelor of Science, Optometry",
+          "institution": "University of Chittagong — Institute of Community Ophthalmology",
+          "fieldOfStudy": "Optometry",
+          "startYear": "2013",
+          "endYear": "2018",
+          "honors": "Activities and societies: Optometrists Association of Bangladesh"
+        }
+      ],
+      "certifications": [],
+      "publications": [],
+      "diagnosticTechnologies": [
+        {
+          "name": "Slit Lamp Biomicroscopy",
+          "category": "Anterior Segment Examination",
+          "proficiency": "Master / Clinical Expert",
+          "yearsUsing": 9
+        },
+        {
+          "name": "Retinoscopy & Objective Refraction",
+          "category": "Refractive Diagnosis",
+          "proficiency": "Master / Clinical Expert",
+          "yearsUsing": 9
+        },
+        {
+          "name": "Applanation Tonometry & IOP Monitoring",
+          "category": "Glaucoma Screening",
+          "proficiency": "Advanced Daily Operator",
+          "yearsUsing": 8
+        },
+        {
+          "name": "Low Vision Assessment (Telescopes, Magnifiers, Field Expanders)",
+          "category": "Low Vision Rehabilitation",
+          "proficiency": "Advanced Daily Operator",
+          "yearsUsing": 6
+        },
+        {
+          "name": "Corneal Topography & Keratometry",
+          "category": "Contact Lens Fitting",
+          "proficiency": "Advanced Daily Operator",
+          "yearsUsing": 6
+        }
+      ],
+      "recommendations": [],
+      "featuredPostsIds": [],
+      "membershipId": "FL-8309-OD"
+    },
+    {
+      "id": "doc-osazee-agbonlahor",
+      "name": "Osazee Agbonlahor",
+      "credentials": "OD, MPH, FAAO",
+      "headline": "MD/CEO, Treetop Vision Eye Centre TREVEC LTD | Lecturer, Bingham University | Fellow, Family of Optometric Mentors (FOM) | Public Health Eye Care",
+      "currentRole": "MD/CEO — Treetop Vision Eye Centre TREVEC LTD",
+      "clinicName": "Treetop Vision Eye Centre TREVEC LTD",
+      "location": "Abuja, Federal Capital Territory, Nigeria",
+      "cityState": "Abuja, Nigeria",
+      "subspecialtyCategory": "General & Primary Care",
+      "distanceMiles": 7620,
+      "isTrending": false,
+      "isNew": true,
+      "peerConcordance": 95,
+      "casesPublished": 9,
+      "pearlsCited": 27,
+      "isConnected": false,
+      "isFollowing": false,
+      "avatar": "media/osazee-agbonlahor-avatar.svg",
+      "bannerImage": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=1600&auto=format&fit=crop&q=80",
+      "verified": true,
+      "profession": "public-health",
+      "licenseNumber": "ODORBN-REGISTERED",
+      "licenseState": "Optometric and Dispensing Registration Board of Nigeria (ODORBN)",
+      "npiNumber": "N/A (NG)",
+      "deActive": false,
+      "connectionsCount": 0,
+      "followersCount": 0,
+      "profileViewsThisWeek": 0,
+      "searchAppearances": 0,
+      "openTo": {
+        "referrals": true,
+        "locumTenens": false,
+        "clinicalTrials": false,
+        "consulting": true
+      },
+      "about": "Dr Agbonlahor Osazee Joseph is the MD/CEO of Treetop Vision Eye Centre TREVEC LTD, Abuja, Nigeria. He had his first degree (Doctor of Optometry) from the prestigious University of Benin, Edo State, Nigeria in 2011, and his second degree (Masters in Public Health) in 2019 from the University of Roehampton, United Kingdom, graduating with a Merit award.\n\nDr Osazee became a certified mentor in the Family of Optometric Mentors (FOM) in 2018 and has since become a very active mentor per excellence, attaining the highest mentor cadre in FOM. He is a Platinum Mentor and also a Fellow of the Family of Optometric Mentors. FOM is the educative arm of the Nigerian Optometric Association (NOA), saddled with the responsibility of training optometrists to be clinically proficient and to advance in continuous professional development. He has engaged in one-on-one training programs as well as the Group Mentorship Program (GMP). He started his GMP in 2018 with over 15 mentees being trained on a variety of core optometric modules — as of today, about 102 mentees have gone through his GMP, excluding his one-on-one mentees. He has bagged many commendations and outstanding awards, one of which was Best FOM Mentor in 2019/2020.\n\nDr Osazee is a certified member of the Nigerian Optometric Association (NOA), and is also licensed by the Optometric and Dispensing Registration Board of Nigeria (ODORBN). His great sense of responsibility, determination and excellent team spirit have driven him across ranks, including Assistant General Secretary of the Nigerian Optometric Association (NOA) FCT Chapter in 2016, Publicity Secretary (NOA FCT) in 2017, and General Secretary (NOA FCT) from 2019 till date. He has also served on several occasions as head of committees as well as a member within the association; such committees include World Sight Day (WSD), World Glaucoma Week (WGW), and the \"My Sight, My Right\" project.\n\nDr Osazee is a researcher. He authored an article in the Journal of the Nigerian Optometric Association (JNOA) published in 2019, titled \"Prevalence and Knowledge of Computer Vision Syndrome among Computer Users in the FCT\", and co-authored another in the Clinical and Experimental Optometry Journal titled \"Scleral Lens Regional Variation in Tear Reservoir Thickness and Corneal Oedema in an African Population\", published in 2020.\n\nHe is currently the Editor-in-Chief of the Family of Optometric Mentors, as well as a Faculty officer. Dr Osazee is also a lecturer at Bingham University, Karu, since 2023.",
+      "clinicalSpecialties": [
+        {
+          "id": "spec-oa-global-health",
+          "name": "Global Health",
+          "category": "Primary Care",
+          "endorsementsCount": 0,
+          "userEndorsed": false,
+          "endorsers": []
+        },
+        {
+          "id": "spec-oa-public-health",
+          "name": "Public Health",
+          "category": "Primary Care",
+          "endorsementsCount": 0,
+          "userEndorsed": false,
+          "endorsers": []
+        },
+        {
+          "id": "spec-oa-community-health",
+          "name": "Community Health",
+          "category": "Primary Care",
+          "endorsementsCount": 0,
+          "userEndorsed": false,
+          "endorsers": []
+        },
+        {
+          "id": "spec-oa-health-promotion",
+          "name": "Health Promotion",
+          "category": "Primary Care",
+          "endorsementsCount": 0,
+          "userEndorsed": false,
+          "endorsers": []
+        },
+        {
+          "id": "spec-oa-occupational-health",
+          "name": "Occupational Health",
+          "category": "Primary Care",
+          "endorsementsCount": 0,
+          "userEndorsed": false,
+          "endorsers": []
+        },
+        {
+          "id": "spec-oa-epidemiology",
+          "name": "Epidemiology",
+          "category": "Primary Care",
+          "endorsementsCount": 0,
+          "userEndorsed": false,
+          "endorsers": []
+        },
+        {
+          "id": "spec-oa-motivational-interviewing",
+          "name": "Motivational Interviewing",
+          "category": "Practice & Leadership",
+          "endorsementsCount": 0,
+          "userEndorsed": false,
+          "endorsers": []
+        },
+        {
+          "id": "spec-oa-capacity-building",
+          "name": "Capacity Building",
+          "category": "Practice & Leadership",
+          "endorsementsCount": 0,
+          "userEndorsed": false,
+          "endorsers": []
+        },
+        {
+          "id": "spec-oa-personal-training",
+          "name": "Personal Training (Mentorship)",
+          "category": "Practice & Leadership",
+          "endorsementsCount": 0,
+          "userEndorsed": false,
+          "endorsers": []
+        },
+        {
+          "id": "spec-oa-ergonomics",
+          "name": "Ergonomics",
+          "category": "Practice & Leadership",
+          "endorsementsCount": 0,
+          "userEndorsed": false,
+          "endorsers": []
+        }
+      ],
+      "experiences": [
+        {
+          "id": "exp-oa-1",
+          "title": "Lecturer",
+          "clinic": "Bingham University",
+          "location": "Karu, Nasarawa State, Nigeria",
+          "startDate": "Oct 2023",
+          "endDate": "Present",
+          "isCurrent": true,
+          "description": "Lecturer at Bingham University, Karu (Full-time, On-site) — contributing to optometric education, clinical instruction, and the training of the next generation of Nigerian optometrists, alongside continued clinical leadership at Treetop Vision Eye Centre.",
+          "technologiesUsed": [
+            "Optometric Education",
+            "Clinical Instruction",
+            "Research Supervision"
+          ]
+        },
+        {
+          "id": "exp-oa-2",
+          "title": "Medical Director / CEO",
+          "clinic": "Treetop Vision Eye Centre TREVEC LTD",
+          "location": "Abuja, Federal Capital Territory, Nigeria",
+          "startDate": "Oct 2021",
+          "endDate": "Present",
+          "isCurrent": true,
+          "description": "Self-employed clinical and administrative lead of Treetop Vision Eye Centre TREVEC LTD — a facility dedicated to providing quality and affordable eye and vision care services to all.",
+          "technologiesUsed": [
+            "Comprehensive Eye & Vision Care",
+            "Practice Management",
+            "Affordable Community Eye Care"
+          ]
+        },
+        {
+          "id": "exp-oa-3",
+          "title": "General Secretary",
+          "clinic": "Nigerian Optometric Association (NOA) — FCT Chapter",
+          "location": "Abuja, Federal Capital Territory, Nigeria",
+          "startDate": "2019",
+          "endDate": "Present",
+          "isCurrent": true,
+          "description": "General Secretary of NOA FCT Chapter from 2019 till date, after serving as Assistant General Secretary (2016) and Publicity Secretary (2017). Has served several times as head of, and member of, association committees — including World Sight Day (WSD), World Glaucoma Week (WGW), and the \"My Sight, My Right\" project.",
+          "technologiesUsed": [
+            "Association Governance",
+            "Advocacy & Publicity",
+            "Committee Leadership"
+          ]
+        },
+        {
+          "id": "exp-oa-4",
+          "title": "Editor-in-Chief & Faculty Officer — Platinum Mentor",
+          "clinic": "Family of Optometric Mentors (FOM)",
+          "location": "Nigeria",
+          "startDate": "2018",
+          "endDate": "Present",
+          "isCurrent": true,
+          "description": "Certified FOM mentor since 2018; attained the highest mentor cadre — Platinum Mentor — and Fellowship of the Family of Optometric Mentors. Runs the Group Mentorship Program (GMP) started in 2018 with over 15 mentees, with about 102 mentees trained to date excluding one-on-one mentees. Named Best FOM Mentor 2019/2020. Currently Editor-in-Chief of FOM and a Faculty officer. FOM is the educative arm of the Nigerian Optometric Association (NOA) responsible for training optometrists to be clinically proficient and advance in continuous professional development.",
+          "technologiesUsed": [
+            "One-on-One Mentorship",
+            "Group Mentorship Program (GMP)",
+            "CPD Training",
+            "Editorial Leadership"
+          ]
+        },
+        {
+          "id": "exp-oa-5",
+          "title": "Public Health Professional",
+          "clinic": "De-Lens Ophthalmics Family Eye and Vision Center",
+          "location": "Nigeria",
+          "startDate": "Sep 2014",
+          "endDate": "Jun 2022",
+          "isCurrent": false,
+          "description": "Full-time public-health-focused eye care role (7 yrs 10 mos) at De-Lens Ophthalmics Family Eye and Vision Center, Nigeria — community eye health delivery, health promotion, and vision care services.",
+          "technologiesUsed": [
+            "Community Eye Health",
+            "Health Promotion",
+            "Vision Care Services"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "id": "edu-oa-1",
+          "degree": "Master of Public Health — MPH",
+          "institution": "University of Roehampton",
+          "fieldOfStudy": "Public Health",
+          "startYear": "2015",
+          "endYear": "2019",
+          "honors": "Grade: Merit"
+        },
+        {
+          "id": "edu-oa-2",
+          "degree": "Doctor of Optometry (OD)",
+          "institution": "University of Benin",
+          "fieldOfStudy": "Optometry",
+          "startYear": "2005",
+          "endYear": "2011"
+        }
+      ],
+      "certifications": [
+        {
+          "id": "cert-oa-1",
+          "name": "Fellow of the American Academy of Optometry (FAAO)",
+          "issuingOrganization": "American Academy of Optometry (AAO)",
+          "issueDate": "",
+          "credentialId": "FAAO",
+          "badge": "Fellow"
+        },
+        {
+          "id": "cert-oa-2",
+          "name": "Platinum Mentor & Fellow — Family of Optometric Mentors (FOM)",
+          "issuingOrganization": "Family of Optometric Mentors — Nigerian Optometric Association",
+          "issueDate": "2018",
+          "credentialId": "FOM Platinum Cadre",
+          "badge": "Best FOM Mentor 2019/2020"
+        },
+        {
+          "id": "cert-oa-3",
+          "name": "Certified Member — Nigerian Optometric Association (NOA)",
+          "issuingOrganization": "Nigerian Optometric Association (NOA)",
+          "issueDate": "",
+          "credentialId": "NOA Certified Member"
+        },
+        {
+          "id": "cert-oa-4",
+          "name": "Registered Optometrist — ODORBN",
+          "issuingOrganization": "Optometric and Dispensing Registration Board of Nigeria (ODORBN)",
+          "issueDate": "",
+          "credentialId": "ODORBN Register"
+        }
+      ],
+      "publications": [
+        {
+          "id": "pub-oa-1",
+          "title": "Prevalence and Knowledge of Computer Vision Syndrome among Computer Users in the FCT",
+          "journal": "Journal of the Nigerian Optometric Association (JNOA)",
+          "publicationDate": "2019",
+          "authors": "Osazee Agbonlahor (Author)",
+          "abstractSnippet": "Authored study assessing the prevalence and level of knowledge of Computer Vision Syndrome (CVS) among computer users in the Federal Capital Territory (FCT), Nigeria."
+        },
+        {
+          "id": "pub-oa-2",
+          "title": "Scleral Lens Regional Variation in Tear Reservoir Thickness and Corneal Oedema in an African Population",
+          "journal": "Clinical and Experimental Optometry",
+          "publicationDate": "2020",
+          "authors": "Osazee Agbonlahor (Co-author) et al.",
+          "abstractSnippet": "Co-authored investigation into regional variation in tear reservoir thickness and corneal oedema in scleral lens wearers within an African population."
+        }
+      ],
+      "diagnosticTechnologies": [],
+      "recommendations": [],
+      "featuredPostsIds": [],
+      "membershipId": "FL-8495-OD"
+    },
+    {
+      "id": "doc-rafael-dominguez",
+      "name": "Dr. Rafael Dominguez",
+      "credentials": "MD, FACS",
+      "headline": "Vitreoretinal Surgeon | Macular Hole, Retinal Detachment & Diabetic Eye Disease | Biscayne Retina & Vitreous Associates",
+      "currentRole": "Partner & Vitreoretinal Surgeon",
+      "clinicName": "Biscayne Retina & Vitreous Associates",
+      "location": "Miami, Florida",
+      "cityState": "Miami, FL",
+      "subspecialtyCategory": "Retina & Surgical",
+      "distanceMiles": 2590,
+      "isTrending": true,
+      "isNew": false,
+      "peerConcordance": 98,
+      "casesPublished": 31,
+      "pearlsCited": 268,
+      "isConnected": false,
+      "isFollowing": false,
+      "avatar": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&auto=format&fit=crop&q=80",
+      "bannerImage": "https://images.unsplash.com/photo-1516549655169-df83a0774514?w=1600&auto=format&fit=crop&q=80",
+      "verified": true,
+      "profession": "ophthalmologist",
+      "licenseNumber": "ME120934",
+      "licenseState": "Florida Board of Medicine",
+      "npiNumber": "1764392810",
+      "deActive": true,
+      "connectionsCount": 1890,
+      "followersCount": 6100,
+      "profileViewsThisWeek": 760,
+      "searchAppearances": 188,
+      "openTo": {
+        "referrals": true,
+        "locumTenens": false,
+        "clinicalTrials": true,
+        "consulting": true
+      },
+      "about": "Vitreoretinal surgeon focused on 27-gauge macular surgery, complex retinal detachment repair, and anti-VEGF therapy for neovascular AMD and diabetic macular edema. Thrives on co-management — optometric and ophthalmic colleagues refer surgical retina cases, and every patient returns to their primary eye care provider with a clear post-op plan.",
+      "clinicalSpecialties": [
+        {
+          "id": "spec-rd-1",
+          "name": "Macular Surgery & Membrane Peeling",
+          "category": "Technology & Surgery",
+          "endorsementsCount": 204,
+          "userEndorsed": false,
+          "endorsers": []
+        },
+        {
+          "id": "spec-rd-2",
+          "name": "Anti-VEGF Therapy (AMD, DME, RVO)",
+          "category": "Posterior Segment",
+          "endorsementsCount": 260,
+          "userEndorsed": false,
+          "endorsers": []
+        }
+      ],
+      "experiences": [
+        {
+          "id": "exp-rd-1",
+          "title": "Partner & Vitreoretinal Surgeon",
+          "clinic": "Biscayne Retina & Vitreous Associates",
+          "location": "Miami, FL",
+          "startDate": "2017",
+          "endDate": "Present",
+          "isCurrent": true,
+          "description": "Surgical and medical retina practice with a heavy diabetic retinopathy and complex detachment referral base from optometric and ophthalmic co-managers across South Florida.",
+          "technologiesUsed": [
+            "27-Gauge Vitrectomy",
+            "Spectralis OCT",
+            "Optos California Ultra-Widefield"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "id": "edu-rd-1",
+          "degree": "Doctor of Medicine (MD)",
+          "institution": "University of Miami Miller School of Medicine",
+          "fieldOfStudy": "Medicine",
+          "startYear": "2004",
+          "endYear": "2008"
+        },
+        {
+          "id": "edu-rd-2",
+          "degree": "Ophthalmology Residency & Surgical Retina Fellowship",
+          "institution": "Bascom Palmer Eye Institute",
+          "fieldOfStudy": "Vitreoretinal Surgery",
+          "startYear": "2008",
+          "endYear": "2013"
+        }
+      ],
+      "certifications": [
+        {
+          "id": "cert-rd-1",
+          "name": "American Board of Ophthalmology — Diplomate",
+          "issuingOrganization": "American Board of Ophthalmology (ABO)",
+          "issueDate": "2013",
+          "credentialId": "ABO-88213"
+        },
+        {
+          "id": "cert-rd-2",
+          "name": "Fellow of the American College of Surgeons (FACS)",
+          "issuingOrganization": "American College of Surgeons",
+          "issueDate": "2016",
+          "credentialId": "FACS-44902"
+        }
+      ],
+      "publications": [],
+      "diagnosticTechnologies": [
+        {
+          "name": "Heidelberg Spectralis OCT",
+          "category": "Retinal Imaging",
+          "proficiency": "Master / Clinical Expert",
+          "yearsUsing": 12
+        },
+        {
+          "name": "Optos California Ultra-Widefield",
+          "category": "Retinal Imaging",
+          "proficiency": "Advanced Daily Operator",
+          "yearsUsing": 9
+        }
+      ],
+      "recommendations": [],
+      "featuredPostsIds": [],
+      "membershipId": "FL-7994-OD"
+    },
+    {
+      "id": "doc-hannah-weiss",
+      "name": "Dr. Hannah Weiss",
+      "credentials": "MD",
+      "headline": "Glaucoma Specialist & Surgeon | MIGS, Tube Shunts & Complex Glaucoma | Great Lakes Eye & Glaucoma Center",
+      "currentRole": "Director, Glaucoma Surgical Service",
+      "clinicName": "Great Lakes Eye & Glaucoma Center",
+      "location": "Chicago, Illinois",
+      "cityState": "Chicago, IL",
+      "subspecialtyCategory": "Glaucoma & Neuro",
+      "distanceMiles": 2130,
+      "isTrending": false,
+      "isNew": false,
+      "peerConcordance": 97,
+      "casesPublished": 22,
+      "pearlsCited": 174,
+      "isConnected": false,
+      "isFollowing": false,
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&auto=format&fit=crop&q=80",
+      "bannerImage": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=1600&auto=format&fit=crop&q=80",
+      "verified": true,
+      "profession": "ophthalmologist",
+      "licenseNumber": "036-119204",
+      "licenseState": "Illinois Medical Licensing Board",
+      "npiNumber": "1093827465",
+      "deActive": true,
+      "connectionsCount": 1520,
+      "followersCount": 4300,
+      "profileViewsThisWeek": 520,
+      "searchAppearances": 142,
+      "openTo": {
+        "referrals": true,
+        "locumTenens": false,
+        "clinicalTrials": true,
+        "consulting": false
+      },
+      "about": "Glaucoma surgeon dedicated to shared-care models: optometric glaucoma subspecialists stabilize and monitor, and I step in for MIGS (iStent, Hydrus), tube shunts, and revision surgeries. Special interest in normal-tension glaucoma and structure-function discordance cases.",
+      "clinicalSpecialties": [
+        {
+          "id": "spec-hw-1",
+          "name": "Minimally Invasive Glaucoma Surgery (MIGS)",
+          "category": "Technology & Surgery",
+          "endorsementsCount": 176,
+          "userEndorsed": false,
+          "endorsers": []
+        },
+        {
+          "id": "spec-hw-2",
+          "name": "OCT & Visual Field Progression Analysis",
+          "category": "Posterior Segment",
+          "endorsementsCount": 148,
+          "userEndorsed": false,
+          "endorsers": []
+        }
+      ],
+      "experiences": [
+        {
+          "id": "exp-hw-1",
+          "title": "Director, Glaucoma Surgical Service",
+          "clinic": "Great Lakes Eye & Glaucoma Center",
+          "location": "Chicago, IL",
+          "startDate": "2018",
+          "endDate": "Present",
+          "isCurrent": true,
+          "description": "Leads a surgical glaucoma service with 30+ referring optometric practices; runs a quarterly co-management case conference for optometrists, residents and nurses.",
+          "technologiesUsed": [
+            "iStent infinite",
+            "Baerveldt & Ahmed Tube Shunts",
+            "Humphrey HFA3",
+            "Spectralis OCT"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "id": "edu-hw-1",
+          "degree": "Doctor of Medicine (MD)",
+          "institution": "Northwestern University Feinberg School of Medicine",
+          "fieldOfStudy": "Medicine",
+          "startYear": "2006",
+          "endYear": "2010"
+        },
+        {
+          "id": "edu-hw-2",
+          "degree": "Ophthalmology Residency & Glaucoma Fellowship",
+          "institution": "University of Iowa — Carver College of Medicine",
+          "fieldOfStudy": "Glaucoma",
+          "startYear": "2010",
+          "endYear": "2015"
+        }
+      ],
+      "certifications": [
+        {
+          "id": "cert-hw-1",
+          "name": "American Board of Ophthalmology — Diplomate",
+          "issuingOrganization": "American Board of Ophthalmology (ABO)",
+          "issueDate": "2015",
+          "credentialId": "ABO-77410"
+        }
+      ],
+      "publications": [],
+      "diagnosticTechnologies": [
+        {
+          "name": "Humphrey Field Analyzer HFA3",
+          "category": "Perimetry",
+          "proficiency": "Master / Clinical Expert",
+          "yearsUsing": 11
+        },
+        {
+          "name": "Heidelberg Spectralis OCT",
+          "category": "Glaucoma Imaging",
+          "proficiency": "Advanced Daily Operator",
+          "yearsUsing": 10
+        }
+      ],
+      "recommendations": [],
+      "featuredPostsIds": [],
+      "membershipId": "FL-1573-OD"
+    },
+    {
+      "id": "doc-james-whitfield",
+      "name": "James Whitfield",
+      "credentials": "ABOM, NCLEC",
+      "headline": "Master Ophthalmic Optician | Progressive, Prism & Complex Lens Design | Dispensing Lab Manager, Lakeshore Optical Studio",
+      "currentRole": "Dispensing Optician & Lab Manager",
+      "clinicName": "Lakeshore Optical Studio",
+      "location": "Oakland, California",
+      "cityState": "Oakland, CA",
+      "subspecialtyCategory": "General & Primary Care",
+      "distanceMiles": 6.4,
+      "isTrending": false,
+      "isNew": false,
+      "peerConcordance": 93,
+      "casesPublished": 6,
+      "pearlsCited": 22,
+      "isConnected": false,
+      "isFollowing": false,
+      "avatar": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&auto=format&fit=crop&q=80",
+      "bannerImage": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=1600&auto=format&fit=crop&q=80",
+      "verified": true,
+      "profession": "optician",
+      "licenseNumber": "DO-118247",
+      "licenseState": "California — Registered Dispensing Optician",
+      "npiNumber": "N/A (Dispensing Optician)",
+      "deActive": true,
+      "connectionsCount": 340,
+      "followersCount": 780,
+      "profileViewsThisWeek": 120,
+      "searchAppearances": 41,
+      "openTo": {
+        "referrals": true,
+        "locumTenens": false,
+        "clinicalTrials": false,
+        "consulting": true
+      },
+      "about": "Lens craft is my calling: digital free-form progressives, slab-off and prism corrections, aniseikonia management, and dispensing for high prescriptions and post-surgical anatomy. I work daily with optometrists and ophthalmologists to translate complex refractions into spectacles patients actually love to wear.",
+      "clinicalSpecialties": [
+        {
+          "id": "spec-jw-1",
+          "name": "Progressive & Free-Form Lens Design",
+          "category": "Specialty Lenses",
+          "endorsementsCount": 64,
+          "userEndorsed": false,
+          "endorsers": []
+        },
+        {
+          "id": "spec-jw-2",
+          "name": "Prism, Aniseikonia & Complex Dispensing",
+          "category": "Specialty Lenses",
+          "endorsementsCount": 51,
+          "userEndorsed": false,
+          "endorsers": []
+        }
+      ],
+      "experiences": [
+        {
+          "id": "exp-jw-1",
+          "title": "Dispensing Optician & Lab Manager",
+          "clinic": "Lakeshore Optical Studio",
+          "location": "Oakland, CA",
+          "startDate": "2014",
+          "endDate": "Present",
+          "isCurrent": true,
+          "description": "Runs the on-site finishing lab and dispensing floor; partner to nearby optometric and ophthalmic practices for complex spectacle prescriptions, pediatric fits, and low-vision magnification.",
+          "technologiesUsed": [
+            "Essilor Visioffice 2",
+            "Briot Edger & Tracer",
+            "Digital Progressive Design Suites"
+          ]
+        }
+      ],
+      "education": [],
+      "certifications": [
+        {
+          "id": "cert-jw-1",
+          "name": "American Board of Opticianry — Master (ABOM)",
+          "issuingOrganization": "American Board of Opticianry & National Contact Lens Examiners (ABO-NCLE)",
+          "issueDate": "2012",
+          "credentialId": "ABOM-55102"
+        },
+        {
+          "id": "cert-jw-2",
+          "name": "National Contact Lens Examiners — Certified (NCLEC)",
+          "issuingOrganization": "ABO-NCLE",
+          "issueDate": "2011",
+          "credentialId": "NCLEC-55102"
+        }
+      ],
+      "publications": [],
+      "diagnosticTechnologies": [],
+      "recommendations": [],
+      "featuredPostsIds": [],
+      "membershipId": "FL-4406-OD"
+    },
+    {
+      "id": "doc-sofia-marchetti",
+      "name": "Sofia Marchetti",
+      "credentials": "CO",
+      "headline": "Certified Orthoptist | Strabismus, Amblyopia & Pediatric Binocular Vision | Children’s Hospital of Philadelphia",
+      "currentRole": "Senior Orthoptist, Strabismus Service",
+      "clinicName": "Children’s Hospital of Philadelphia — Ophthalmology",
+      "location": "Philadelphia, Pennsylvania",
+      "cityState": "Philadelphia, PA",
+      "distanceMiles": 2520,
+      "isTrending": false,
+      "isNew": false,
+      "peerConcordance": 96,
+      "casesPublished": 11,
+      "pearlsCited": 44,
+      "isConnected": false,
+      "isFollowing": false,
+      "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400&auto=format&fit=crop&q=80",
+      "bannerImage": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=1600&auto=format&fit=crop&q=80",
+      "verified": true,
+      "profession": "orthoptist",
+      "licenseNumber": "N/A (Orthoptics)",
+      "licenseState": "AACO — Certified Orthoptist (CO)",
+      "npiNumber": "N/A (Allied Health)",
+      "deActive": true,
+      "connectionsCount": 290,
+      "followersCount": 640,
+      "profileViewsThisWeek": 150,
+      "searchAppearances": 38,
+      "openTo": {
+        "referrals": true,
+        "locumTenens": false,
+        "clinicalTrials": true,
+        "consulting": false
+      },
+      "about": "I measure what diplopia hides: prism and synoptophore assessment, sensorimotor evaluation, and amblyopia therapy planning for a busy pediatric strabismus service. My surgical measurements guide the pediatric ophthalmologists’ operating lists, and I co-teach binocular vision sessions for ophthalmology residents and optometry students.",
+      "clinicalSpecialties": [
+        {
+          "id": "spec-sm-1",
+          "name": "Strabismus & Sensorimotor Assessment",
+          "category": "Pediatrics & Myopia",
+          "endorsementsCount": 58,
+          "userEndorsed": false,
+          "endorsers": []
+        },
+        {
+          "id": "spec-sm-2",
+          "name": "Amblyopia & Occlusion Therapy",
+          "category": "Pediatrics & Myopia",
+          "endorsementsCount": 42,
+          "userEndorsed": false,
+          "endorsers": []
+        }
+      ],
+      "experiences": [
+        {
+          "id": "exp-sm-1",
+          "title": "Senior Orthoptist, Strabismus Service",
+          "clinic": "Children’s Hospital of Philadelphia — Ophthalmology",
+          "location": "Philadelphia, PA",
+          "startDate": "2016",
+          "endDate": "Present",
+          "isCurrent": true,
+          "description": "Pre-operative motility measurements and post-operative alignment care for 1,200+ strabismus visits annually; cranial nerve palsy and diplopia clinics alongside neuro-ophthalmology.",
+          "technologiesUsed": [
+            "Synoptophore",
+            "Prism & Cover-Test Protocols",
+            "Hess Screen",
+            "Lea Symbols & HOTV Acuity"
+          ]
+        }
+      ],
+      "education": [],
+      "certifications": [
+        {
+          "id": "cert-sm-1",
+          "name": "Certified Orthoptist (CO)",
+          "issuingOrganization": "American Association of Certified Orthoptists (AACO) — Orthoptist Certification Commission",
+          "issueDate": "2015",
+          "credentialId": "CO-28841"
+        }
+      ],
+      "publications": [],
+      "diagnosticTechnologies": [
+        {
+          "name": "Synoptophore",
+          "category": "Binocular Vision Assessment",
+          "proficiency": "Master / Clinical Expert",
+          "yearsUsing": 9
+        }
+      ],
+      "recommendations": [],
+      "featuredPostsIds": [],
+      "membershipId": "FL-1336-OD"
+    },
+    {
+      "id": "doc-grace-adeyemi",
+      "name": "Grace Adeyemi",
+      "credentials": "RN, BSN, CRNO",
+      "headline": "Ophthalmic Nurse Specialist | Intravitreal Clinic & Retina Day-Unit Lead | Emory Eye Center",
+      "currentRole": "Lead Ophthalmic Nurse — Retina Day Unit",
+      "clinicName": "Emory Eye Center — Vitreoretinal Service",
+      "location": "Atlanta, Georgia",
+      "cityState": "Atlanta, GA",
+      "subspecialtyCategory": "Retina & Surgical",
+      "distanceMiles": 2180,
+      "isTrending": false,
+      "isNew": false,
+      "peerConcordance": 95,
+      "casesPublished": 8,
+      "pearlsCited": 31,
+      "isConnected": false,
+      "isFollowing": false,
+      "avatar": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=400&auto=format&fit=crop&q=80",
+      "bannerImage": "https://images.unsplash.com/photo-1516549655169-df83a0774514?w=1600&auto=format&fit=crop&q=80",
+      "verified": true,
+      "profession": "ophthalmic-nurse",
+      "licenseNumber": "RN-284119",
+      "licenseState": "Georgia Board of Nursing",
+      "npiNumber": "1482093746",
+      "deActive": true,
+      "connectionsCount": 380,
+      "followersCount": 890,
+      "profileViewsThisWeek": 210,
+      "searchAppearances": 52,
+      "openTo": {
+        "referrals": false,
+        "locumTenens": false,
+        "clinicalTrials": true,
+        "consulting": true
+      },
+      "about": "Nurse-led care keeps a 60-patient-a-day intravitreal clinic safe and kind: injection-suite infection control, endophthalmitis triage, wet-AMD and diabetic macular edema education, and peri-operative care for retina surgery. I train nurses and technicians across the Southeast on ophthalmic best practice.",
+      "clinicalSpecialties": [
+        {
+          "id": "spec-ga-1",
+          "name": "Intravitreal Injection Clinic Management",
+          "category": "Posterior Segment",
+          "endorsementsCount": 47,
+          "userEndorsed": false,
+          "endorsers": []
+        },
+        {
+          "id": "spec-ga-2",
+          "name": "Peri-Operative Ophthalmic Nursing",
+          "category": "Practice & Leadership",
+          "endorsementsCount": 39,
+          "userEndorsed": false,
+          "endorsers": []
+        }
+      ],
+      "experiences": [
+        {
+          "id": "exp-ga-1",
+          "title": "Lead Ophthalmic Nurse — Retina Day Unit",
+          "clinic": "Emory Eye Center — Vitreoretinal Service",
+          "location": "Atlanta, GA",
+          "startDate": "2017",
+          "endDate": "Present",
+          "isCurrent": true,
+          "description": "Directs nursing operations for the anti-VEGF day unit and retina theatre list; authored the unit’s injection safety and endophthalmitis triage protocols.",
+          "technologiesUsed": [
+            "Injection Suite Workflow Systems",
+            "Antiseptic Protocol (Povidone 5%)",
+            "Patient Education Programs"
+          ]
+        }
+      ],
+      "education": [],
+      "certifications": [
+        {
+          "id": "cert-ga-1",
+          "name": "Certified Registered Nurse Ophthalmic (CRNO)",
+          "issuingOrganization": "American Society of Ophthalmic Registered Nurses (ASORN)",
+          "issueDate": "2019",
+          "credentialId": "CRNO-11042"
+        }
+      ],
+      "publications": [],
+      "diagnosticTechnologies": [],
+      "recommendations": [],
+      "featuredPostsIds": [],
+      "membershipId": "FL-4546-OD"
+    },
+    {
+      "id": "doc-derek-santos",
+      "name": "Derek Santos",
+      "credentials": "COT, ROUB",
+      "headline": "Certified Ophthalmic Technician & Imaging Lead | OCT, Ultra-Widefield & Fundus Autofluorescence | Retina Consultants of the Gulf Coast",
+      "currentRole": "Lead Ophthalmic Imager",
+      "clinicName": "Retina Consultants of the Gulf Coast",
+      "location": "Houston, Texas",
+      "cityState": "Houston, TX",
+      "subspecialtyCategory": "Retina & Surgical",
+      "distanceMiles": 1650,
+      "isTrending": false,
+      "isNew": false,
+      "peerConcordance": 94,
+      "casesPublished": 9,
+      "pearlsCited": 27,
+      "isConnected": false,
+      "isFollowing": false,
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&auto=format&fit=crop&q=80",
+      "bannerImage": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=1600&auto=format&fit=crop&q=80",
+      "verified": true,
+      "profession": "ophthalmic-technician",
+      "licenseNumber": "N/A (JCAHPO Certified)",
+      "licenseState": "JCAHPO — Certified Ophthalmic Technician (COT)",
+      "npiNumber": "N/A (Allied Health)",
+      "deActive": true,
+      "connectionsCount": 310,
+      "followersCount": 720,
+      "profileViewsThisWeek": 180,
+      "searchAppearances": 44,
+      "openTo": {
+        "referrals": false,
+        "locumTenens": false,
+        "clinicalTrials": true,
+        "consulting": true
+      },
+      "about": "Great retina care starts with a great scan. I own acquisition quality across six clinic sites — Spectralis OCT and OCT-A, Optos ultra-widefield, FAF, and ophthalmic ultrasound — and write the imaging protocols retinal surgeons rely on. I also precept new ophthalmic technicians and imaging fellows.",
+      "clinicalSpecialties": [
+        {
+          "id": "spec-ds-1",
+          "name": "OCT & OCT-A Acquisition Protocoling",
+          "category": "Technology & Surgery",
+          "endorsementsCount": 55,
+          "userEndorsed": false,
+          "endorsers": []
+        },
+        {
+          "id": "spec-ds-2",
+          "name": "Ultra-Widefield & FAF Imaging",
+          "category": "Posterior Segment",
+          "endorsementsCount": 38,
+          "userEndorsed": false,
+          "endorsers": []
+        }
+      ],
+      "experiences": [
+        {
+          "id": "exp-ds-1",
+          "title": "Lead Ophthalmic Imager",
+          "clinic": "Retina Consultants of the Gulf Coast",
+          "location": "Houston, TX",
+          "startDate": "2015",
+          "endDate": "Present",
+          "isCurrent": true,
+          "description": "Multi-site imaging lead for a six-office retina group; maintains scan-quality dashboards and trains 20+ technicians on OCT, OCT-A and ultrasound biometry.",
+          "technologiesUsed": [
+            "Heidelberg Spectralis HRA+OCT",
+            "Optos California",
+            "Quantel B-Scan Ultrasound"
+          ]
+        }
+      ],
+      "education": [],
+      "certifications": [
+        {
+          "id": "cert-ds-1",
+          "name": "Certified Ophthalmic Technician (COT)",
+          "issuingOrganization": "Joint Commission on Allied Health Personnel in Ophthalmology (JCAHPO)",
+          "issueDate": "2013",
+          "credentialId": "COT-66210"
+        },
+        {
+          "id": "cert-ds-2",
+          "name": "Registered Ophthalmic Ultrasound Biometrist (ROUB)",
+          "issuingOrganization": "Ophthalmic Ultrasound Biometrists Registry",
+          "issueDate": "2017",
+          "credentialId": "ROUB-20114"
+        }
+      ],
+      "publications": [],
+      "diagnosticTechnologies": [
+        {
+          "name": "Heidelberg Spectralis HRA+OCT",
+          "category": "Retinal Imaging",
+          "proficiency": "Master / Clinical Expert",
+          "yearsUsing": 11
+        },
+        {
+          "name": "Optos California Ultra-Widefield",
+          "category": "Retinal Imaging",
+          "proficiency": "Master / Clinical Expert",
+          "yearsUsing": 9
+        }
+      ],
+      "recommendations": [],
+      "featuredPostsIds": [],
+      "membershipId": "FL-6434-OD"
+    },
+    {
+      "id": "doc-leila-haddad",
+      "name": "Dr. Leila Haddad",
+      "credentials": "PhD, FARVO",
+      "headline": "Visual Neuroscientist | Adaptive Optics & Photoreceptor Imaging | Principal Investigator, Stanford Byers Eye Institute",
+      "currentRole": "Principal Investigator — Ocular Imaging Research Lab",
+      "clinicName": "Stanford Byers Eye Institute — Vision Research",
+      "location": "Palo Alto, California",
+      "cityState": "Palo Alto, CA",
+      "distanceMiles": 11.8,
+      "isTrending": false,
+      "isNew": false,
+      "peerConcordance": 97,
+      "casesPublished": 15,
+      "pearlsCited": 88,
+      "isConnected": false,
+      "isFollowing": false,
+      "avatar": "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=400&auto=format&fit=crop&q=80",
+      "bannerImage": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=1600&auto=format&fit=crop&q=80",
+      "verified": true,
+      "profession": "vision-scientist",
+      "licenseNumber": "N/A (Research)",
+      "licenseState": "N/A — Research Scientist",
+      "npiNumber": "N/A (Research)",
+      "deActive": true,
+      "connectionsCount": 640,
+      "followersCount": 2100,
+      "profileViewsThisWeek": 300,
+      "searchAppearances": 96,
+      "openTo": {
+        "referrals": false,
+        "locumTenens": false,
+        "clinicalTrials": true,
+        "consulting": true
+      },
+      "about": "I image the eye one cone at a time: adaptive optics scanning laser ophthalmoscopy of the photoreceptor mosaic, structure-function studies in inherited retinal degeneration, and translational endpoints for retinal gene therapy trials. My lab collaborates daily with retina surgeons and optometric co-investigators.",
+      "clinicalSpecialties": [
+        {
+          "id": "spec-lh-1",
+          "name": "Adaptive Optics Retinal Imaging",
+          "category": "Posterior Segment",
+          "endorsementsCount": 82,
+          "userEndorsed": false,
+          "endorsers": []
+        },
+        {
+          "id": "spec-lh-2",
+          "name": "Clinical Trial Endpoint Design",
+          "category": "Practice & Leadership",
+          "endorsementsCount": 47,
+          "userEndorsed": false,
+          "endorsers": []
+        }
+      ],
+      "experiences": [
+        {
+          "id": "exp-lh-1",
+          "title": "Principal Investigator — Ocular Imaging Research Lab",
+          "clinic": "Stanford Byers Eye Institute — Vision Research",
+          "location": "Palo Alto, CA",
+          "startDate": "2016",
+          "endDate": "Present",
+          "isCurrent": true,
+          "description": "NIH-funded lab studying cone mosaic integrity in inherited retinal disease; imaging core for two industry gene-therapy trials.",
+          "technologiesUsed": [
+            "Adaptive Optics SLO",
+            "AO-OCT",
+            "Spectralis HRA+OCT",
+            "Psychophysics Suites"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "id": "edu-lh-1",
+          "degree": "Doctor of Philosophy (PhD), Vision Science",
+          "institution": "University of California, Berkeley",
+          "fieldOfStudy": "Vision Science & Optometry",
+          "startYear": "2006",
+          "endYear": "2011"
+        }
+      ],
+      "certifications": [
+        {
+          "id": "cert-lh-1",
+          "name": "Fellow of the Association for Research in Vision and Ophthalmology (FARVO)",
+          "issuingOrganization": "ARVO",
+          "issueDate": "2020",
+          "credentialId": "FARVO-3311"
+        }
+      ],
+      "publications": [],
+      "diagnosticTechnologies": [
+        {
+          "name": "Adaptive Optics Scanning Laser Ophthalmoscope",
+          "category": "Research Imaging",
+          "proficiency": "Master / Clinical Expert",
+          "yearsUsing": 13
+        }
+      ],
+      "recommendations": [],
+      "featuredPostsIds": [],
+      "membershipId": "FL-4253-OD"
+    },
+    {
+      "id": "doc-mateo-rivas",
+      "name": "Dr. Mateo Rivas",
+      "credentials": "MCOptom, PhD",
+      "headline": "Myopia & Emmetropization Scientist | Choroidal Imaging & Optical Defocus Research | University of Houston Myopia Research Laboratory",
+      "currentRole": "Principal Research Scientist, Myopia Control Laboratory",
+      "clinicName": "University of Houston — Myopia Research Laboratory",
+      "location": "Houston, Texas",
+      "cityState": "Houston, TX",
+      "distanceMiles": 1660,
+      "isTrending": false,
+      "isNew": false,
+      "peerConcordance": 96,
+      "casesPublished": 13,
+      "pearlsCited": 71,
+      "isConnected": false,
+      "isFollowing": false,
+      "avatar": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400&auto=format&fit=crop&q=80",
+      "bannerImage": "https://images.unsplash.com/photo-1516549655169-df83a0774514?w=1600&auto=format&fit=crop&q=80",
+      "verified": true,
+      "profession": "vision-scientist",
+      "licenseNumber": "N/A (Research)",
+      "licenseState": "N/A — Research Scientist (UK-registered Optometrist, inactive)",
+      "npiNumber": "N/A (Research)",
+      "deActive": true,
+      "connectionsCount": 580,
+      "followersCount": 1750,
+      "profileViewsThisWeek": 260,
+      "searchAppearances": 84,
+      "openTo": {
+        "referrals": false,
+        "locumTenens": false,
+        "clinicalTrials": true,
+        "consulting": true
+      },
+      "about": "Former UK optometrist, now full-time researcher: choroidal thickness responses to optical defocus, axial-length growth modelling, and industry trials of myopia-control lenses. I help pediatric optometrists separate signal from marketing hype in the myopia-management evidence base.",
+      "clinicalSpecialties": [
+        {
+          "id": "spec-mr-1",
+          "name": "Choroidal & Axial Length Biometry",
+          "category": "Pediatrics & Myopia",
+          "endorsementsCount": 66,
+          "userEndorsed": false,
+          "endorsers": []
+        },
+        {
+          "id": "spec-mr-2",
+          "name": "Myopia Control Lens Trial Design",
+          "category": "Pediatrics & Myopia",
+          "endorsementsCount": 54,
+          "userEndorsed": false,
+          "endorsers": []
+        }
+      ],
+      "experiences": [
+        {
+          "id": "exp-mr-1",
+          "title": "Principal Research Scientist, Myopia Control Laboratory",
+          "clinic": "University of Houston — Myopia Research Laboratory",
+          "location": "Houston, TX",
+          "startDate": "2018",
+          "endDate": "Present",
+          "isCurrent": true,
+          "description": "Leads NIH- and industry-funded trials of dual-focus and defocus spectacle lenses; advises pediatric optometry practices on evidence-based myopia protocols.",
+          "technologiesUsed": [
+            "Zeiss IOLMaster 700",
+            "Lenstar LS900",
+            "OCT Choroidal Imaging",
+            "Psychophysical Defocus Protocols"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "id": "edu-mr-1",
+          "degree": "Doctor of Philosophy (PhD), Myopia Research",
+          "institution": "Cardiff University — School of Optometry & Vision Sciences",
+          "fieldOfStudy": "Emmetropization & Choroidal Biometry",
+          "startYear": "2011",
+          "endYear": "2015"
+        }
+      ],
+      "certifications": [],
+      "publications": [],
+      "diagnosticTechnologies": [
+        {
+          "name": "Zeiss IOLMaster 700",
+          "category": "Optical Biometry",
+          "proficiency": "Master / Clinical Expert",
+          "yearsUsing": 8
+        }
+      ],
+      "recommendations": [],
+      "featuredPostsIds": [],
+      "membershipId": "FL-5588-OD"
+    },
+    {
+      "id": "doc-alison-hartley",
+      "name": "Dr. Alison Hartley",
+      "credentials": "OD, MEd, FAAO",
+      "headline": "Professor of Clinical Optometry & Vice Chair for Education | Curriculum, OSCE Assessment & Preceptor Development | The Ohio State University College of Optometry",
+      "currentRole": "Professor of Clinical Optometry & Vice Chair for Education",
+      "clinicName": "The Ohio State University College of Optometry",
+      "location": "Columbus, Ohio",
+      "cityState": "Columbus, OH",
+      "subspecialtyCategory": "General & Primary Care",
+      "distanceMiles": 2040,
+      "isTrending": false,
+      "isNew": false,
+      "peerConcordance": 95,
+      "casesPublished": 12,
+      "pearlsCited": 59,
+      "isConnected": false,
+      "isFollowing": false,
+      "avatar": "https://images.unsplash.com/photo-1544717297-fa95b6ee9643?w=400&auto=format&fit=crop&q=80",
+      "bannerImage": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=1600&auto=format&fit=crop&q=80",
+      "verified": true,
+      "profession": "educator",
+      "licenseNumber": "OPT-27361-OH",
+      "licenseState": "Ohio State Board of Optometry",
+      "npiNumber": "1214783920",
+      "deActive": true,
+      "connectionsCount": 940,
+      "followersCount": 2600,
+      "profileViewsThisWeek": 380,
+      "searchAppearances": 104,
+      "openTo": {
+        "referrals": false,
+        "locumTenens": false,
+        "clinicalTrials": false,
+        "consulting": true
+      },
+      "about": "I teach the clinics: primary care and contact lens precepting four days a week, plus curriculum design, OSCE assessment and preceptor faculty development. Passionate about interprofessional training — my students rotate with ophthalmology, nursing and orthoptics so they graduate ready for team-based eye care.",
+      "clinicalSpecialties": [
+        {
+          "id": "spec-ah-1",
+          "name": "Optometric Curriculum & OSCE Design",
+          "category": "Practice & Leadership",
+          "endorsementsCount": 73,
+          "userEndorsed": false,
+          "endorsers": []
+        },
+        {
+          "id": "spec-ah-2",
+          "name": "Primary Care Clinic Precepting",
+          "category": "Primary Care",
+          "endorsementsCount": 91,
+          "userEndorsed": false,
+          "endorsers": []
+        }
+      ],
+      "experiences": [
+        {
+          "id": "exp-ah-1",
+          "title": "Professor of Clinical Optometry & Vice Chair for Education",
+          "clinic": "The Ohio State University College of Optometry",
+          "location": "Columbus, OH",
+          "startDate": "2013",
+          "endDate": "Present",
+          "isCurrent": true,
+          "description": "Leads the clinical curriculum and assessment program; directs the preceptor development institute and the interprofessional eye care rotation with university hospital ophthalmology and nursing.",
+          "technologiesUsed": [
+            "OSCE Assessment Frameworks",
+            "Learning Management Systems",
+            "Simulated Patient Programs"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "id": "edu-ah-1",
+          "degree": "Master of Education (MEd), Health Professions Education",
+          "institution": "The Ohio State University",
+          "fieldOfStudy": "Health Professions Education",
+          "startYear": "2010",
+          "endYear": "2012"
+        },
+        {
+          "id": "edu-ah-2",
+          "degree": "Doctor of Optometry (OD)",
+          "institution": "The Ohio State University College of Optometry",
+          "fieldOfStudy": "Optometry",
+          "startYear": "2004",
+          "endYear": "2008"
+        }
+      ],
+      "certifications": [
+        {
+          "id": "cert-ah-1",
+          "name": "Fellow of the American Academy of Optometry (FAAO)",
+          "issuingOrganization": "American Academy of Optometry",
+          "issueDate": "2014",
+          "credentialId": "FAAO-27361"
+        }
+      ],
+      "publications": [],
+      "diagnosticTechnologies": [],
+      "recommendations": [],
+      "featuredPostsIds": [],
+      "membershipId": "FL-9677-OD"
+    },
+    {
+      "id": "doc-andre-boucher",
+      "name": "Dr. Andre Boucher",
+      "credentials": "MD, PGY-3",
+      "headline": "Ophthalmology Resident (PGY-3) | Wills Eye Hospital | Future Vitreoretinal Fellow",
+      "currentRole": "Ophthalmology Resident, PGY-3",
+      "clinicName": "Wills Eye Hospital",
+      "location": "Philadelphia, Pennsylvania",
+      "cityState": "Philadelphia, PA",
+      "subspecialtyCategory": "Retina & Surgical",
+      "distanceMiles": 2530,
+      "isTrending": false,
+      "isNew": true,
+      "peerConcordance": 91,
+      "casesPublished": 5,
+      "pearlsCited": 12,
+      "isConnected": false,
+      "isFollowing": false,
+      "avatar": "https://images.unsplash.com/photo-1599566150163-29194dcaad36?w=400&auto=format&fit=crop&q=80",
+      "bannerImage": "https://images.unsplash.com/photo-1516549655169-df83a0774514?w=1600&auto=format&fit=crop&q=80",
+      "verified": true,
+      "profession": "resident",
+      "licenseNumber": "N/A (Resident Training Permit)",
+      "licenseState": "Pennsylvania — Resident Training Permit",
+      "npiNumber": "N/A (Resident)",
+      "deActive": true,
+      "connectionsCount": 210,
+      "followersCount": 510,
+      "profileViewsThisWeek": 190,
+      "searchAppearances": 33,
+      "openTo": {
+        "referrals": false,
+        "locumTenens": false,
+        "clinicalTrials": true,
+        "consulting": false
+      },
+      "about": "PGY-3 ophthalmology resident chasing a vitreoretinal fellowship. Currently living on the retina and trauma services — poster presentations on rhegmatogenous detachment outcomes, and grateful daily for the optometric co-managers who teach me the long game after my surgeries end.",
+      "clinicalSpecialties": [],
+      "experiences": [
+        {
+          "id": "exp-ab-1",
+          "title": "Ophthalmology Resident, PGY-3",
+          "clinic": "Wills Eye Hospital",
+          "location": "Philadelphia, PA",
+          "startDate": "Jul 2024",
+          "endDate": "Present",
+          "isCurrent": true,
+          "description": "Rotations through retina, glaucoma, cornea, oculoplastics and trauma; research track in retinal detachment surgical outcomes.",
+          "technologiesUsed": [
+            "Slit Lamp Biomicroscopy",
+            "Indirect Ophthalmoscopy & Scleral Depressor",
+            "B-Scan Ultrasonography"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "id": "edu-ab-1",
+          "degree": "Doctor of Medicine (MD)",
+          "institution": "McGill University Faculty of Medicine",
+          "fieldOfStudy": "Medicine",
+          "startYear": "2017",
+          "endYear": "2021"
+        }
+      ],
+      "certifications": [],
+      "publications": [],
+      "diagnosticTechnologies": [],
+      "recommendations": [],
+      "featuredPostsIds": [],
+      "membershipId": "FL-3148-OD"
+    },
+    {
+      "id": "doc-nadia-rahmani",
+      "name": "Nadia Rahmani",
+      "credentials": "OD Candidate, Class of 2027",
+      "headline": "Doctor of Optometry Candidate (Class of 2027) | New England College of Optometry | Aspiring Cornea & Contact Lens Specialist",
+      "currentRole": "Optometry Intern — 4th-Year Clinical Rotations",
+      "clinicName": "New England College of Optometry (NECO)",
+      "location": "Boston, Massachusetts",
+      "cityState": "Boston, MA",
+      "distanceMiles": 2700,
+      "isTrending": false,
+      "isNew": true,
+      "peerConcordance": 88,
+      "casesPublished": 2,
+      "pearlsCited": 5,
+      "isConnected": false,
+      "isFollowing": false,
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&auto=format&fit=crop&q=80",
+      "bannerImage": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=1600&auto=format&fit=crop&q=80",
+      "verified": true,
+      "profession": "student",
+      "licenseNumber": "N/A (Student Intern)",
+      "licenseState": "Massachusetts — Optometry Student Intern Permit",
+      "npiNumber": "N/A (Student)",
+      "deActive": true,
+      "connectionsCount": 130,
+      "followersCount": 290,
+      "profileViewsThisWeek": 110,
+      "searchAppearances": 21,
+      "openTo": {
+        "referrals": false,
+        "locumTenens": false,
+        "clinicalTrials": false,
+        "consulting": false
+      },
+      "about": "Fourth-year optometry student rotating through VA Boston, a community health center, and a cornea & contact lens specialty clinic. Student member leadership, ocular disease case journaling, and a growing love for scleral lenses — learning from every optometrist, ophthalmologist and technician I shadow.",
+      "clinicalSpecialties": [],
+      "experiences": [
+        {
+          "id": "exp-nr-1",
+          "title": "Optometry Intern — 4th-Year Clinical Rotations",
+          "clinic": "New England College of Optometry (NECO) — VA Boston & Community Sites",
+          "location": "Boston, MA",
+          "startDate": "Aug 2026",
+          "endDate": "Present",
+          "isCurrent": true,
+          "description": "Supervised primary care, ocular disease and specialty contact lens rotations across VA and community health center sites.",
+          "technologiesUsed": [
+            "Slit Lamp Biomicroscopy",
+            "Corneal Topography",
+            "Goldmann Applanation Tonometry"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "id": "edu-nr-1",
+          "degree": "Doctor of Optometry (OD) — Candidate",
+          "institution": "New England College of Optometry (NECO)",
+          "fieldOfStudy": "Optometry",
+          "startYear": "2023",
+          "endYear": "2027"
+        }
+      ],
+      "certifications": [],
+      "publications": [],
+      "diagnosticTechnologies": [],
+      "recommendations": [],
+      "featuredPostsIds": [],
+      "membershipId": "FL-7207-OD"
+    },
+    {
+      "id": "doc-michael-tran",
+      "name": "Michael Tran",
+      "credentials": "MBA, COMT",
+      "headline": "Director of Clinical Affairs — Ophthalmic Imaging Devices | Former COMT | Meridian Ophthalmic Instruments",
+      "currentRole": "Director of Clinical Affairs, Imaging Devices",
+      "clinicName": "Meridian Ophthalmic Instruments",
+      "location": "Mountain View, California",
+      "cityState": "Mountain View, CA",
+      "distanceMiles": 24,
+      "isTrending": false,
+      "isNew": false,
+      "peerConcordance": 92,
+      "casesPublished": 4,
+      "pearlsCited": 18,
+      "isConnected": false,
+      "isFollowing": false,
+      "avatar": "https://images.unsplash.com/photo-1633332755192-727a05c4013d?w=400&auto=format&fit=crop&q=80",
+      "bannerImage": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=1600&auto=format&fit=crop&q=80",
+      "verified": true,
+      "profession": "industry",
+      "licenseNumber": "N/A (Industry)",
+      "licenseState": "N/A — Industry Professional",
+      "npiNumber": "N/A (Industry)",
+      "deActive": true,
+      "connectionsCount": 470,
+      "followersCount": 1180,
+      "profileViewsThisWeek": 240,
+      "searchAppearances": 61,
+      "openTo": {
+        "referrals": false,
+        "locumTenens": false,
+        "clinicalTrials": true,
+        "consulting": true
+      },
+      "about": "Twelve years as a certified ophthalmic tech, now translating between engineers and eye clinics: I design OCT imaging workflows, run multi-site clinical evaluations for new anterior and posterior segment devices, and make sure what ships actually works in a busy practice — for ophthalmologists, optometrists and imagers alike.",
+      "clinicalSpecialties": [
+        {
+          "id": "spec-mt-1",
+          "name": "OCT Device Clinical Evaluation",
+          "category": "Technology & Surgery",
+          "endorsementsCount": 41,
+          "userEndorsed": false,
+          "endorsers": []
+        },
+        {
+          "id": "spec-mt-2",
+          "name": "Clinic Workflow & Imaging Protocol Design",
+          "category": "Practice & Leadership",
+          "endorsementsCount": 36,
+          "userEndorsed": false,
+          "endorsers": []
+        }
+      ],
+      "experiences": [
+        {
+          "id": "exp-mt-1",
+          "title": "Director of Clinical Affairs, Imaging Devices",
+          "clinic": "Meridian Ophthalmic Instruments",
+          "location": "Mountain View, CA",
+          "startDate": "2019",
+          "endDate": "Present",
+          "isCurrent": true,
+          "description": "Leads clinical validation and multi-site device evaluations for an OCT and fundus imaging portfolio; hosts the company’s clinician advisory board of ophthalmologists, optometrists and lead imagers.",
+          "technologiesUsed": [
+            "Spectral-Domain OCT Platforms",
+            "Fundus Imaging Systems",
+            "Clinical Evaluation Protocols (ISO 14155)"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "id": "edu-mt-1",
+          "degree": "Master of Business Administration (MBA)",
+          "institution": "Santa Clara University — Leavey School of Business",
+          "fieldOfStudy": "Business Administration",
+          "startYear": "2015",
+          "endYear": "2018"
+        }
+      ],
+      "certifications": [
+        {
+          "id": "cert-mt-1",
+          "name": "Certified Ophthalmic Medical Technologist (COMT)",
+          "issuingOrganization": "Joint Commission on Allied Health Personnel in Ophthalmology (JCAHPO)",
+          "issueDate": "2009",
+          "credentialId": "COMT-33407"
+        }
+      ],
+      "publications": [],
+      "diagnosticTechnologies": [],
+      "recommendations": [],
+      "featuredPostsIds": [],
+      "membershipId": "FL-8268-OD"
+    }
+  ]
+}

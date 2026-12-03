@@ -1,0 +1,17 @@
+{
+  "schema": "focuslinks.user/1",
+  "id": "doc-sirenjeev",
+  "emailSha": "d34ca499919f2416227dea57e8785c288e751b3bd3d45868bdf927cb4ce00c90",
+  "membershipId": "FL-29841-OD",
+  "displayName": "Dr. Sirenjeev, OD",
+  "roleId": "optometrist",
+  "avatar": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&auto=format&fit=crop&q=80",
+  "credential": {
+    "algo": "bcrypt",
+    "cost": 12,
+    "hash": "$2b$12$Qv.sf1gM6VAImL/F6YuMqOKSSbM4i9EyZoI87JqpHklyq3kCAqBbS",
+    "rotatedAt": "2026-12-03T06:19:30.253Z"
+  },
+  "seed": true,
+  "createdAt": "2026-12-03T06:19:30.253Z"
+}

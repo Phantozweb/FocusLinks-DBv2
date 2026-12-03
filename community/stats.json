@@ -1,0 +1,22 @@
+{
+  "schema": "focuslinks.community-stats/1",
+  "updated": "2026-12-03T06:19:30.253Z",
+  "stats": [
+    {
+      "value": "8",
+      "label": "Academy courses"
+    },
+    {
+      "value": "300",
+      "label": "Focus Cast episodes"
+    },
+    {
+      "value": "26k+",
+      "label": "Webinar attendees"
+    },
+    {
+      "value": "200+",
+      "label": "Labs beta participants"
+    }
+  ]
+}

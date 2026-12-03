@@ -1,0 +1,14 @@
+{
+  "name": "focuslinks-dbv2",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "FocusLinks-DBv2 — file-based database (data + validation tools)",
+  "scripts": {
+    "validate": "node tools/validate.js",
+    "build-index": "node tools/build-index.js"
+  },
+  "devDependencies": {
+    "bcryptjs": "^3.0.2"
+  }
+}

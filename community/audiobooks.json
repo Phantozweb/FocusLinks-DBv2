@@ -1,0 +1,155 @@
+{
+  "schema": "focuslinks.library-audiobooks/1",
+  "updated": "2026-12-03T06:19:30.253Z",
+  "count": 6,
+  "audiobooks": [
+    {
+      "id": "ab-slitlamp",
+      "title": "The Art of the Slit Lamp: Twelve Bedside Pearls",
+      "description": "Twelve short chapters of examination craft — illumination angles, the van Herick rhythm, and how to never miss a subtle Krukenberg spindle.",
+      "narrator": {
+        "name": "Dr. Tariq Al-Mansoor",
+        "credentials": "MD",
+        "profession": "ophthalmologist"
+      },
+      "category": "Clinical Craft",
+      "durationMin": 54,
+      "chapters": [
+        "Setup secrets & the neutral sweep",
+        "Van Herick at speed",
+        "Corneal storytelling: maps, rings, lines",
+        "Anterior chamber in twelve seconds",
+        "The lens tapestry",
+        "Closing the exam, opening the case"
+      ],
+      "listens": 8412,
+      "addedAgo": "Added Oct 2026",
+      "gradient": "from-blue-600 via-indigo-600 to-violet-500",
+      "icon": {
+        "render": "Eye"
+      }
+    },
+    {
+      "id": "ab-retina-rounds",
+      "title": "Retina Rounds: A Hundred Cases in Your Ears",
+      "description": "A commute-length grand rounds: one hundred posterior segment cases narrated with the exact differential and the one clue that cracked each.",
+      "narrator": {
+        "name": "Dr. Hannah Weiss",
+        "credentials": "MD",
+        "profession": "ophthalmologist"
+      },
+      "category": "Case Listening",
+      "durationMin": 192,
+      "chapters": [
+        "How to listen to a case",
+        "Macula: the first forty",
+        "Vessels, veins and the vascular forty",
+        "Periphery & the final twenty",
+        "The pattern-review chapter"
+      ],
+      "listens": 6208,
+      "addedAgo": "Added Sep 2026",
+      "gradient": "from-rose-500 via-red-400 to-orange-400",
+      "icon": {
+        "render": "Stethoscope"
+      }
+    },
+    {
+      "id": "ab-sleepers",
+      "title": "Vision Science Sleepers: Papers That Changed Practice",
+      "description": "The studies behind your every clinical reflex — OHTS, CATT, LAMP and the trials that quietly rewrote the guidelines, told as stories.",
+      "narrator": {
+        "name": "Dr. Leila Haddad",
+        "credentials": "PhD, FARVO",
+        "profession": "vision-scientist"
+      },
+      "category": "Research Stories",
+      "durationMin": 165,
+      "chapters": [
+        "OHTS: treating the pre-glaucoma",
+        "CATT & the equivalent-drug era",
+        "LAMP: low-dose atropine logic",
+        "PEDIG: patching vs atropine",
+        "What we still get wrong"
+      ],
+      "listens": 4106,
+      "addedAgo": "Added Aug 2026",
+      "gradient": "from-indigo-500 via-blue-500 to-cyan-400",
+      "icon": {
+        "render": "Microscope"
+      }
+    },
+    {
+      "id": "ab-refractionist",
+      "title": "The Compassionate Refractionist",
+      "description": "Patient-centred dispensing and prescribing: honest uncertainty, juddery duochrome moments and the words that keep patients returning.",
+      "narrator": {
+        "name": "Dr. Priya Sharma",
+        "credentials": "OD",
+        "profession": "optometrist"
+      },
+      "category": "Patient Communication",
+      "durationMin": 68,
+      "chapters": [
+        "The prescription is a conversation",
+        "Explaining without frightening",
+        "When \"neither is better\" is the truth",
+        "The dispensing follow-up call"
+      ],
+      "listens": 5341,
+      "addedAgo": "Added Jul 2026",
+      "gradient": "from-emerald-500 via-teal-500 to-cyan-500",
+      "icon": {
+        "render": "HeartPulse"
+      }
+    },
+    {
+      "id": "ab-surgassist",
+      "title": "Surgical Assist Field Notes",
+      "description": "Fifteen years of theatre nursing distilled: instrument economics, the sterile dance and speaking up when something looks wrong.",
+      "narrator": {
+        "name": "Grace Adeyemi",
+        "credentials": "RN, OND",
+        "profession": "ophthalmic-nurse"
+      },
+      "category": "Surgical Care",
+      "durationMin": 48,
+      "chapters": [
+        "The trolley tells a story",
+        "Sterility is choreography",
+        "Seeing what the surgeon cannot",
+        "After the last case"
+      ],
+      "listens": 2190,
+      "addedAgo": "Added Jun 2026",
+      "gradient": "from-pink-500 via-rose-500 to-red-400",
+      "icon": {
+        "render": "Syringe"
+      }
+    },
+    {
+      "id": "ab-educator",
+      "title": "From Clinician to Educator",
+      "description": "A listening guide for the teaching transition: lecture craft, bedside teaching, curriculum politics and staying a clinician while you do it.",
+      "narrator": {
+        "name": "Dr. Alison Hartley",
+        "credentials": "PhD, MEd, FAAO",
+        "profession": "educator"
+      },
+      "category": "Education",
+      "durationMin": 92,
+      "chapters": [
+        "Why good clinicians doubt teaching",
+        "The lecture is a clinical instrument",
+        "Bedside teaching without an audience effect",
+        "Portfolios, promotion & staying sane"
+      ],
+      "listens": 1833,
+      "addedAgo": "Added May 2026",
+      "gradient": "from-emerald-500 via-green-500 to-lime-400",
+      "icon": {
+        "render": "GraduationCap"
+      }
+    }
+  ]
+}

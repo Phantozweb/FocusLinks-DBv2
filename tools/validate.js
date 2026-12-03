@@ -99,6 +99,90 @@ else {
   if (userErr === 0) console.log(`  ok  users collection consistent (${userFiles.length} records, bcrypt cost-12, sha256 email keying, no raw emails)`);
 }
 
+/* 3d. circles consistency (circles + memberships + threads + messages) */
+const circlesDoc = parsed.get('circles/circles.json');
+const membershipsDoc = parsed.get('circles/memberships.json');
+const threadsDoc = parsed.get('circles/threads.json');
+const messagesDoc = parsed.get('circles/messages.json');
+let circlesErr = 0;
+const registeredIds = new Set(index ? Object.values(index).map((e) => e.id) : []);
+/** byUser entries carry the circleId either bare (string) or as { circleId, joinedAt }. */
+const entryCircleId = (e) => (typeof e === 'string' ? e : e?.circleId);
+
+if (!circlesDoc || !Array.isArray(circlesDoc.circles)) { console.log('  ERR circles/circles.json missing or malformed'); errors.push('circles doc'); circlesErr++; }
+if (!membershipsDoc || typeof membershipsDoc.byUser !== 'object' || membershipsDoc.byUser === null || Array.isArray(membershipsDoc.byUser)) { console.log('  ERR circles/memberships.json missing or malformed'); errors.push('memberships doc'); circlesErr++; }
+if (!threadsDoc || !Array.isArray(threadsDoc.threads)) { console.log('  ERR circles/threads.json missing or malformed'); errors.push('threads doc'); circlesErr++; }
+if (!messagesDoc || !Array.isArray(messagesDoc.messages)) { console.log('  ERR circles/messages.json missing or malformed'); errors.push('messages doc'); circlesErr++; }
+
+if (circlesErr === 0) {
+  const circleIds = new Set();
+
+  // every circle id unique; official seed circles keep isOfficial true
+  const seenCircleIds = new Set();
+  for (const c of circlesDoc.circles) {
+    if (!c || typeof c !== 'object' || !c.id || typeof c.id !== 'string') { console.log('  ERR circles: record without an id'); errors.push('circles id'); circlesErr++; continue; }
+    if (seenCircleIds.has(c.id)) { console.log(`  ERR circles: duplicate circle id ${c.id}`); errors.push(c.id); circlesErr++; }
+    seenCircleIds.add(c.id);
+    circleIds.add(c.id);
+    if (/^grp-\d+$/.test(c.id) && c.isOfficial !== true) { console.log(`  ERR circles: official circle ${c.id} lost isOfficial:true`); errors.push(c.id); circlesErr++; }
+    if (/^cir-[0-9a-f]{12}$/.test(c.id) && c.isOfficial === true) { console.log(`  ERR circles: user-created circle ${c.id} must not claim isOfficial:true`); errors.push(c.id); circlesErr++; }
+  }
+
+  // memberships: keys are registered user ids, referenced circles exist
+  const memberCounts = new Map(); // circleId -> number of byUser entries referencing it
+  for (const [uid, list] of Object.entries(membershipsDoc.byUser)) {
+    if (!registeredIds.has(uid)) { console.log(`  ERR memberships: key ${uid} is not a registered user id`); errors.push(uid); circlesErr++; }
+    if (!Array.isArray(list)) { console.log(`  ERR memberships: byUser[${uid}] is not an array`); errors.push(uid); circlesErr++; continue; }
+    for (const e of list) {
+      const cid = entryCircleId(e);
+      if (!cid || !circleIds.has(cid)) { console.log(`  ERR memberships: user ${uid} references unknown circle ${cid ?? '(none)'}`); errors.push(String(cid)); circlesErr++; continue; }
+      memberCounts.set(cid, (memberCounts.get(cid) ?? 0) + 1);
+    }
+  }
+
+  // membersCount of each circle MUST equal its membership entry count (hard ERR)
+  for (const c of circlesDoc.circles) {
+    if (typeof c?.membersCount !== 'number' || c.membersCount < 0) { console.log(`  ERR circles: ${c?.id ?? '?'} membersCount must be a non-negative number`); errors.push(String(c?.id)); circlesErr++; continue; }
+    const actual = memberCounts.get(c.id) ?? 0;
+    if (c.membersCount !== actual) { console.log(`  ERR circles: ${c.id} membersCount=${c.membersCount} but memberships list ${actual} member(s)`); errors.push(c.id); circlesErr++; }
+  }
+
+  // threads: registered author, existing circle, bounded title/body
+  const threadById = new Map();
+  for (const t of threadsDoc.threads) {
+    if (!t || !t.id || typeof t.id !== 'string') { console.log('  ERR threads: record without an id'); errors.push('threads id'); circlesErr++; continue; }
+    threadById.set(t.id, t);
+    if (!registeredIds.has(t.authorId)) { console.log(`  ERR threads: ${t.id} authorId is not a registered user: ${t.authorId}`); errors.push(t.id); circlesErr++; }
+    if (!t.circleId || !circleIds.has(t.circleId)) { console.log(`  ERR threads: ${t.id} references unknown circle ${t.circleId ?? '(none)'}`); errors.push(t.id); circlesErr++; }
+    if (typeof t.title !== 'string' || t.title.trim().length < 5 || t.title.trim().length > 140) { console.log(`  ERR threads: ${t.id} title must be 5–140 characters`); errors.push(t.id); circlesErr++; }
+    if (typeof t.content !== 'string' || t.content.trim().length < 10 || t.content.trim().length > 4000) { console.log(`  ERR threads: ${t.id} body must be 10–4000 characters`); errors.push(t.id); circlesErr++; }
+  }
+
+  // messages: existing thread, registered author, bounded body
+  for (const m of messagesDoc.messages) {
+    if (!m || !m.id || typeof m.id !== 'string') { console.log('  ERR messages: record without an id'); errors.push('messages id'); circlesErr++; continue; }
+    if (!m.threadId || !threadById.has(m.threadId)) { console.log(`  ERR messages: ${m.id} references unknown thread ${m.threadId ?? '(none)'}`); errors.push(m.id); circlesErr++; }
+    if (!registeredIds.has(m.authorId)) { console.log(`  ERR messages: ${m.id} authorId is not a registered user: ${m.authorId}`); errors.push(m.id); circlesErr++; }
+    if (typeof m.body !== 'string' || m.body.trim().length < 1 || m.body.trim().length > 2000) { console.log(`  ERR messages: ${m.id} body must be 1–2000 characters`); errors.push(m.id); circlesErr++; }
+  }
+
+  // replyCount of each thread MUST equal its message count (hard ERR)
+  for (const t of threadsDoc.threads) {
+    if (!t?.id || !threadById.has(t.id)) continue;
+    const replies = messagesDoc.messages.filter((m) => m?.threadId === t.id).length;
+    if (t.replyCount !== replies) { console.log(`  ERR threads: ${t.id} replyCount=${t.replyCount} but ${replies} message(s) reference it`); errors.push(t.id); circlesErr++; }
+  }
+
+  // no raw emails in the public circles collections
+  for (const rel of ['circles/memberships.json', 'circles/threads.json', 'circles/messages.json']) {
+    const leak = fs.readFileSync(path.join(ROOT, rel), 'utf-8').match(emailLeakRe);
+    if (leak) { console.log(`  ERR ${rel}: possible raw email in public circles collection ("${leak[0].slice(0, 3)}…")`); errors.push(rel); circlesErr++; }
+  }
+}
+if (circlesErr === 0 && circlesDoc && membershipsDoc && threadsDoc && messagesDoc) {
+  console.log(`  ok  circles consistent (${circlesDoc.circles.length} circles, ${Object.keys(membershipsDoc.byUser ?? {}).length} membership users, ${threadsDoc.threads.length} threads, ${messagesDoc.messages.length} messages, membersCount/replyCount verified)`);
+}
+
 /* 4. reference integrity (warnings only — phantom refs are documented) */
 const members = parsed.get('directory/members.json');
 const memberIds = new Set(members ? members.members.map((m) => m.id) : []);

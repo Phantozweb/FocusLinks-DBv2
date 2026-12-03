@@ -1,10 +1,10 @@
 {
   "name": "FocusLinks-DBv2",
-  "version": "v1.0.0-202612031900",
-  "generatedAt": "2026-12-03T19:00:41.327Z",
+  "version": "v1.0.0-202612031857",
+  "generatedAt": "2026-12-03T18:57:17.572Z",
   "collections": {
     "circles/circles.json": {
-      "sha256": "14c5894f9ad7abdd48403660d7eed9bb08ae19be35843bec5e9def7fad865f5b",
+      "sha256": "fc9902d8fe63f04b33490aa1dc965af8116358e31bbc0155e23ca1b4ff743ec6",
       "bytes": 13102,
       "records": 6
     },
@@ -14,9 +14,9 @@
       "records": 0
     },
     "circles/threads.json": {
-      "sha256": "c7132207c41c4fe8dc1556691d1f39d033150377af4952e50355b83ba97d49ab",
-      "bytes": 592,
-      "records": 1
+      "sha256": "79e72df89ce4a774075bb3f447a83d80c9ed19e4c9932e91f72db7dc53e92dc1",
+      "bytes": 118,
+      "records": 0
     },
     "community/audiobooks.json": {
       "sha256": "c158bbe51715bfba87d78f2a235cb8dd7a6c6f456ef12da687435c17c27d85fa",
@@ -74,7 +74,7 @@
       "records": 22
     },
     "db.config.json": {
-      "sha256": "e35edf378eceb30311b3dc59b39ef483f0bccd69ca7e5b834e2d8d7c102011dc",
+      "sha256": "0076a931c9941acfc9b1bc4223e368bbb0e36689284a357f04b67877f9528b59",
       "bytes": 549,
       "records": 0
     },

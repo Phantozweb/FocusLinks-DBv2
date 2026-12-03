@@ -1,25 +1,6 @@
 {
   "schema": "focuslinks.circle-threads/1",
-  "updated": "2026-12-03T19:00:41.324Z",
-  "count": 1,
-  "threads": [
-    {
-      "id": "th-e2e11a11aaaa",
-      "circleId": "grp-1",
-      "authorId": "doc-86e51bb2",
-      "createdAt": "2026-12-03T19:00:41.324Z",
-      "title": "E2E thread: vault check flow",
-      "content": "Testing the circle thread sync end to end.",
-      "tags": [
-        "e2e"
-      ],
-      "flair": "Discussion",
-      "flairColor": "blue",
-      "upvotes": 0,
-      "replyCount": 0,
-      "commentsCount": 0,
-      "image": null,
-      "isPinned": false
-    }
-  ]
+  "updated": "2026-12-03T17:49:48.000Z",
+  "count": 0,
+  "threads": []
 }

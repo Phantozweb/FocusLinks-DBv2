@@ -1,0 +1,17 @@
+{
+  "schema": "focuslinks.user/1",
+  "id": "doc-e2eb2de0",
+  "emailSha": "9bb9659c023bb3db857898cbdcd8601106c188de5e0e05976e5c07e2f37fa15e",
+  "membershipId": null,
+  "displayName": "E2E Bridge Test",
+  "roleId": null,
+  "avatar": null,
+  "credential": {
+    "algo": "bcrypt",
+    "cost": 12,
+    "hash": "$2b$12$KQv.sf1gM6VAImL/F6YuMqOKSSbM4i9EyZoI87JqpHklyq3kCAqBb",
+    "rotatedAt": "2026-12-03T00:00:00.000Z"
+  },
+  "seed": false,
+  "createdAt": "2026-12-03T15:14:42.655Z"
+}

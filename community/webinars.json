@@ -1,107 +1,83 @@
 {
   "schema": "focuslinks.webinars/1",
-  "updated": "2026-12-03T06:19:30.253Z",
+  "updated": "2026-12-03T17:49:48.000Z",
   "count": 6,
   "webinars": [
     {
       "id": "wb-myopia26",
       "title": "The Myopia Management Landscape in 2026",
-      "description": "Where low-dose atropine, ortho-k and defocus lenses actually stand after this years trials — with prescribing flow-charts you can adopt Monday.",
+      "description": "Where low-dose atropine, ortho-k and defocus lenses actually stand after this years trials \u2014 with prescribing flow-charts you can adopt Monday.",
       "speakers": [
         {
-          "name": "Dr. Marcus Chen",
-          "credentials": "OD, FAAO, FSLS",
-          "profession": "optometrist"
-        },
-        {
-          "name": "Dr. Elena Vance",
-          "credentials": "OD, FAAO, FSLS",
-          "profession": "optometrist"
+          "name": "FocusLinks Education Team",
+          "credentials": "Clinical Education Team",
+          "profession": "educator"
         }
       ],
-      "schedule": "Wed, Nov 12 2026 · 19:00 GMT",
+      "schedule": "Wed, Nov 12 2026 \u00b7 19:00 GMT",
       "duration": "45 min + Q&A",
-      "registered": 1204,
+      "registered": 0,
       "ce": 1,
       "tags": [
         "Myopia",
         "Pediatrics"
       ],
       "status": "upcoming",
-      "speakerIds": [
-        "doc-marcus-chen",
-        null
-      ]
+      "speakerIds": []
     },
     {
       "id": "wb-caps-vid",
       "title": "Surgical Video Grand Rounds: The Challenging Capsulorrhexis",
-      "description": "A live narrated teardown of eight difficult capsulorrhexis videos — floppy iris, white cataracts, small pupils — with audience polls between cases.",
+      "description": "A live narrated teardown of eight difficult capsulorrhexis videos \u2014 floppy iris, white cataracts, small pupils \u2014 with audience polls between cases.",
       "speakers": [
         {
-          "name": "Dr. Hannah Weiss",
-          "credentials": "MD",
-          "profession": "ophthalmologist"
+          "name": "FocusLinks Education Team",
+          "credentials": "Clinical Education Team",
+          "profession": "educator"
         }
       ],
-      "schedule": "Thu, Nov 20 2026 · 18:30 GMT",
+      "schedule": "Thu, Nov 20 2026 \u00b7 18:30 GMT",
       "duration": "60 min + Q&A",
-      "registered": 867,
+      "registered": 0,
       "ce": 1,
       "tags": [
         "Cataract",
         "Surgery"
       ],
       "status": "upcoming",
-      "speakerIds": [
-        "doc-hannah-weiss"
-      ]
+      "speakerIds": []
     },
     {
       "id": "wb-allied-panel",
       "title": "Allied Eye Care Career Panel: Orthoptics, Nursing & Imaging",
-      "description": "Three career paths, three live stories — training routes, day-in-the-life and where each profession is heading, hosted with the student Circle.",
+      "description": "Three career paths, three live stories \u2014 training routes, day-in-the-life and where each profession is heading, hosted with the student Circle.",
       "speakers": [
         {
-          "name": "Sofia Marchetti",
-          "credentials": "DOrth, CO",
-          "profession": "orthoptist"
-        },
-        {
-          "name": "Grace Adeyemi",
-          "credentials": "RN, OND",
-          "profession": "ophthalmic-nurse"
-        },
-        {
-          "name": "Derek Santos",
-          "credentials": "COT, ROUB",
-          "profession": "ophthalmic-technician"
+          "name": "FocusLinks Education Team",
+          "credentials": "Clinical Education Team",
+          "profession": "educator"
         }
       ],
-      "schedule": "Fri, Nov 28 2026 · 17:00 GMT",
+      "schedule": "Fri, Nov 28 2026 \u00b7 17:00 GMT",
       "duration": "50 min + Q&A",
-      "registered": 1543,
+      "registered": 0,
       "ce": 0,
       "tags": [
         "Careers",
         "Allied Health"
       ],
       "status": "upcoming",
-      "speakerIds": [
-        "doc-sofia-marchetti",
-        "doc-grace-adeyemi",
-        "doc-derek-santos"
-      ]
+      "speakerIds": []
     },
     {
       "id": "wb-dryeye",
-      "title": "Dry Eye Devices: IPL, RF & Beyond — The Evidence Review",
+      "title": "Dry Eye Devices: IPL, RF & Beyond \u2014 The Evidence Review",
       "description": "Device-by-device evidence audit for the dry eye chair, including patient-selection rules and the Numbers Needed to Treat nobody advertises.",
       "speakers": [
         {
-          "name": "Dr. Sarah Jenkins",
-          "credentials": "OD",
-          "profession": "optometrist"
+          "name": "FocusLinks Education Team",
+          "credentials": "Clinical Education Team",
+          "profession": "educator"
         }
       ],
       "schedule": "Oct 2026",
@@ -114,19 +90,17 @@
         "Devices"
       ],
       "status": "past",
-      "speakerIds": [
-        "doc-sarah-jenkins"
-      ]
+      "speakerIds": []
     },
     {
       "id": "wb-rp-gene",
       "title": "Retinitis Pigmentosa: The Gene Therapy Horizon",
-      "description": "Trial landscape and counselling language for inherited retinal disease — what to promise, what to monitor and how to refer into trials.",
+      "description": "Trial landscape and counselling language for inherited retinal disease \u2014 what to promise, what to monitor and how to refer into trials.",
       "speakers": [
         {
-          "name": "Dr. Mateo Rivas",
-          "credentials": "PhD",
-          "profession": "vision-scientist"
+          "name": "FocusLinks Education Team",
+          "credentials": "Clinical Education Team",
+          "profession": "educator"
         }
       ],
       "schedule": "Sep 2026",
@@ -139,9 +113,7 @@
         "Genetics"
       ],
       "status": "past",
-      "speakerIds": [
-        "doc-mateo-rivas"
-      ]
+      "speakerIds": []
     },
     {
       "id": "wb-optical",
@@ -149,14 +121,9 @@
       "description": "Opticians, practice owners and lab reps on the new dispensing economics: free-form labs, AR coatings worth selling and warranty policy that retains.",
       "speakers": [
         {
-          "name": "James Whitfield",
-          "credentials": "ABOM, NCLEC",
-          "profession": "optician"
-        },
-        {
-          "name": "Dr. Jonathan Reyes",
-          "credentials": "OD",
-          "profession": "optometrist"
+          "name": "FocusLinks Education Team",
+          "credentials": "Clinical Education Team",
+          "profession": "educator"
         }
       ],
       "schedule": "Aug 2026",
@@ -169,10 +136,7 @@
         "Dispensing"
       ],
       "status": "past",
-      "speakerIds": [
-        "doc-james-whitfield",
-        "doc-jonathan-reyes"
-      ]
+      "speakerIds": []
     }
   ]
 }

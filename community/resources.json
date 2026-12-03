@@ -1,6 +1,6 @@
 {
   "schema": "focuslinks.resources/1",
-  "updated": "2026-12-03T06:19:30.253Z",
+  "updated": "2026-12-03T17:49:48.000Z",
   "count": 8,
   "resources": [
     {
@@ -10,7 +10,7 @@
       "kind": "Checklist",
       "format": "PDF",
       "size": "0.8 MB",
-      "downloads": 5310,
+      "downloads": 0,
       "curator": "FocusLinks Moderation Team",
       "updatedAt": "Oct 2026",
       "collection": "Practice Toolkit"
@@ -22,8 +22,8 @@
       "kind": "Template",
       "format": "DOCX",
       "size": "1.1 MB",
-      "downloads": 3988,
-      "curator": "Dr. Hannah Weiss",
+      "downloads": 0,
+      "curator": "FocusLinks Moderation Team",
       "updatedAt": "Sep 2026",
       "collection": "Practice Toolkit"
     },
@@ -34,20 +34,20 @@
       "kind": "Template",
       "format": "PPTX",
       "size": "4.6 MB",
-      "downloads": 2751,
-      "curator": "Dr. Alison Hartley",
+      "downloads": 0,
+      "curator": "FocusLinks Moderation Team",
       "updatedAt": "Aug 2026",
       "collection": "Practice Toolkit"
     },
     {
       "id": "cr-dryeye",
       "title": "Patient Handout: Living Well with Dry Eye",
-      "description": "Two-sided A4 handout in plain language — heat, hygiene, drops schedule and what to expect from IPL — written at a grade-6 reading level.",
+      "description": "Two-sided A4 handout in plain language \u2014 heat, hygiene, drops schedule and what to expect from IPL \u2014 written at a grade-6 reading level.",
       "kind": "Handout",
       "format": "PDF",
       "size": "1.9 MB",
-      "downloads": 4406,
-      "curator": "Dr. Sarah Jenkins",
+      "downloads": 0,
+      "curator": "FocusLinks Moderation Team",
       "updatedAt": "Oct 2026"
     },
     {
@@ -57,19 +57,19 @@
       "kind": "Policy",
       "format": "PDF",
       "size": "0.4 MB",
-      "downloads": 9120,
-      "curator": "FocusLinks Team",
+      "downloads": 0,
+      "curator": "FocusLinks Moderation Team",
       "updatedAt": "Oct 2026"
     },
     {
       "id": "cr-ce-tracker",
       "title": "CE Tracking Workbook for Multi-State Licensure",
-      "description": "Spreadsheet with per-state CE rules for ODs and nursing CE hours — auto-flags what is still owed before renewal season.",
+      "description": "Spreadsheet with per-state CE rules for ODs and nursing CE hours \u2014 auto-flags what is still owed before renewal season.",
       "kind": "Toolkit",
       "format": "XLSX",
       "size": "0.6 MB",
-      "downloads": 3677,
-      "curator": "Dr. Chloe Bennett",
+      "downloads": 0,
+      "curator": "FocusLinks Moderation Team",
       "updatedAt": "Jul 2026"
     },
     {
@@ -79,8 +79,8 @@
       "kind": "Checklist",
       "format": "PDF",
       "size": "1.3 MB",
-      "downloads": 2864,
-      "curator": "Dr. Rafael Dominguez",
+      "downloads": 0,
+      "curator": "FocusLinks Moderation Team",
       "updatedAt": "Sep 2026",
       "collection": "Outreach & Missions"
     },
@@ -91,8 +91,8 @@
       "kind": "Checklist",
       "format": "PDF",
       "size": "0.7 MB",
-      "downloads": 5121,
-      "curator": "FocusLinks Student Circle",
+      "downloads": 0,
+      "curator": "FocusLinks Moderation Team",
       "updatedAt": "Oct 2026",
       "collection": "New Grad Kit"
     }

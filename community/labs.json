@@ -1,16 +1,16 @@
 {
   "schema": "focuslinks.labs/1",
-  "updated": "2026-12-03T06:19:30.253Z",
+  "updated": "2026-12-03T17:49:48.000Z",
   "count": 6,
   "labs": [
     {
       "id": "lp-smap",
-      "name": "sMap3D Scleral Profiler — Beta Program",
+      "name": "sMap3D Scleral Profiler \u2014 Beta Program",
       "summary": "Chairside 3D scleral profilometry that exports directly to free-form lens labs. Sites receive loan hardware and priority shape-library access.",
       "lead": {
-        "name": "Michael Tran",
-        "credentials": "Director, Clinical Innovation",
-        "profession": "industry"
+        "name": "FocusLinks Labs Team",
+        "credentials": "Research Operations",
+        "profession": "vision-scientist"
       },
       "organization": "Tran Ocular Devices",
       "status": "Beta Recruiting",
@@ -18,20 +18,20 @@
         "OD / MD beta sites",
         "Contact lens fellows"
       ],
-      "participants": 34,
+      "participants": 0,
       "tags": [
         "Devices",
         "Contact Lens"
       ],
-      "leadId": "doc-michael-tran"
+      "leadId": null
     },
     {
       "id": "lp-retinagrid",
-      "name": "RetinaGrid AI — Screening Assistant",
+      "name": "RetinaGrid AI \u2014 Screening Assistant",
       "summary": "Fundus triage model for diabetic eye pathways, trained on de-identified community cases. Now in blinded peer review by roster ophthalmologists.",
       "lead": {
-        "name": "Dr. Mateo Rivas",
-        "credentials": "PhD",
+        "name": "FocusLinks Labs Team",
+        "credentials": "Research Operations",
         "profession": "vision-scientist"
       },
       "organization": "FocusLinks Labs Resident Project",
@@ -39,22 +39,22 @@
       "seeking": [
         "Blinded graders (MD/OD)"
       ],
-      "participants": 61,
+      "participants": 0,
       "tags": [
         "AI",
         "Retina",
         "Screening"
       ],
-      "leadId": "doc-mateo-rivas"
+      "leadId": null
     },
     {
       "id": "lp-homevep",
-      "name": "HomeVEP — Portable Visual Evoked Potential",
+      "name": "HomeVEP \u2014 Portable Visual Evoked Potential",
       "summary": "Sensor headset for pediatric VEP at home, streaming structured results to the clinic. Pilot live across three pediatric ophthalmology services.",
       "lead": {
-        "name": "Dr. Marcus Chen",
-        "credentials": "OD, FAAO, FSLS",
-        "profession": "optometrist"
+        "name": "FocusLinks Labs Team",
+        "credentials": "Research Operations",
+        "profession": "vision-scientist"
       },
       "organization": "HomeVEP Consortium",
       "status": "Live Pilot",
@@ -62,21 +62,21 @@
         "Pediatric ODs",
         "Orthoptists"
       ],
-      "participants": 12,
+      "participants": 0,
       "tags": [
         "Pediatrics",
         "Diagnostics"
       ],
-      "leadId": "doc-marcus-chen"
+      "leadId": null
     },
     {
       "id": "lp-lenslink",
-      "name": "LensLink Optic — Dispensing Workflow Suite",
+      "name": "LensLink Optic \u2014 Dispensing Workflow Suite",
       "summary": "Job-tracking, remake analytics and patient pickup notifications built with opticians, for opticians. Integrates with the major free-form labs.",
       "lead": {
-        "name": "James Whitfield",
-        "credentials": "ABOM, NCLEC",
-        "profession": "optician"
+        "name": "FocusLinks Labs Team",
+        "credentials": "Research Operations",
+        "profession": "vision-scientist"
       },
       "organization": "Whitfield Optical Systems",
       "status": "Live Pilot",
@@ -84,21 +84,21 @@
         "Dispensing labs",
         "Multi-store practices"
       ],
-      "participants": 27,
+      "participants": 0,
       "tags": [
         "Optical",
         "Software"
       ],
-      "leadId": "doc-james-whitfield"
+      "leadId": null
     },
     {
       "id": "lp-orthotrack",
-      "name": "OrthoTrack — Strabismus Measurement App",
+      "name": "OrthoTrack \u2014 Strabismus Measurement App",
       "summary": "Tablet-based prism alternate cover test logging with synoptophore correlation charts, built to standardise orthoptic records between clinics.",
       "lead": {
-        "name": "Sofia Marchetti",
-        "credentials": "DOrth, CO",
-        "profession": "orthoptist"
+        "name": "FocusLinks Labs Team",
+        "credentials": "Research Operations",
+        "profession": "vision-scientist"
       },
       "organization": "Marchetti Clinical Tools",
       "status": "Research",
@@ -106,21 +106,21 @@
         "Orthoptists",
         "Pediatric ophthalmology"
       ],
-      "participants": 19,
+      "participants": 0,
       "tags": [
         "Orthoptics",
         "Software"
       ],
-      "leadId": "doc-sofia-marchetti"
+      "leadId": null
     },
     {
       "id": "lp-fieldmate",
-      "name": "FieldMate — Low-Cost Perimetry for Outreach",
+      "name": "FieldMate \u2014 Low-Cost Perimetry for Outreach",
       "summary": "Solar-ready tablet perimetry for vision screening in low-resource settings, with offline sync and community-health-worker training mode.",
       "lead": {
-        "name": "Dr. Rafael Dominguez",
-        "credentials": "MD, MPH",
-        "profession": "public-health"
+        "name": "FocusLinks Labs Team",
+        "credentials": "Research Operations",
+        "profession": "vision-scientist"
       },
       "organization": "SightFirst Outreach Alliance",
       "status": "Beta Recruiting",
@@ -128,12 +128,12 @@
         "Outreach programs",
         "Public-health volunteers"
       ],
-      "participants": 48,
+      "participants": 0,
       "tags": [
         "Public Health",
         "Screening"
       ],
-      "leadId": "doc-rafael-dominguez"
+      "leadId": null
     }
   ]
 }

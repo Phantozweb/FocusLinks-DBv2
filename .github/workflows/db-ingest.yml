@@ -1,0 +1,100 @@
+name: DB ingest
+
+# The app's write bridge: the browser POSTs validated envelopes to the
+# repository_dispatch API (a PAT only pulls the trigger — this workflow does
+# the writing with its own GITHUB_TOKEN). One workflow routes every write
+# event type to its tool, each of which re-validates and commits:
+#
+#   registration     -> tools/ingest-registration.js  (credential + profile + analytics init)
+#   profile_update   -> tools/ingest-profile.js       (My Profile section edits)
+#   analytics_event  -> tools/ingest-analytics.js     (clamped daily counters)
+#   post_create      -> tools/ingest-post.js          (new clinical post)
+#   post_delete      -> tools/ingest-post.js          (author-only delete)
+#
+# Envelopes never carry raw emails or plaintext passwords; every tool runs
+# the anti-tempmail / format / uniqueness gates and validate.js must pass
+# before anything is committed.
+
+on:
+  repository_dispatch:
+    types: [registration, profile_update, analytics_event, post_create, post_delete]
+  workflow_dispatch:
+    inputs:
+      event_type:
+        description: 'registration | profile_update | analytics_event | post_create | post_delete'
+        required: true
+        default: registration
+      payload_json:
+        description: 'Envelope JSON (same shape the app dispatches)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: db-ingest
+  cancel-in-progress: false
+
+jobs:
+  ingest:
+    name: Validate & commit
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install tool deps
+        run: npm ci || npm install
+
+      - name: Resolve event envelope
+        id: envelope
+        env:
+          DISPATCH_ACTION: ${{ github.event.action }}
+          INPUT_EVENT_TYPE: ${{ github.event.inputs.event_type }}
+          DISPATCH_PAYLOAD: ${{ toJSON(github.event.client_payload) }}
+          INPUT_PAYLOAD: ${{ github.event.inputs.payload_json }}
+        run: |
+          EVENT_TYPE="${DISPATCH_ACTION:-$INPUT_EVENT_TYPE}"
+          case "$EVENT_TYPE" in
+            registration|profile_update|analytics_event|post_create|post_delete) ;;
+            *) echo "unknown event type: $EVENT_TYPE"; exit 1 ;;
+          esac
+          # repository_dispatch payload arrives as JSON (toJSON above); the
+          # workflow_dispatch input is a JSON string — both parse the same way.
+          printf 'EVENT_TYPE=%s\n' "$EVENT_TYPE" >> "$GITHUB_ENV"
+          printf 'PAYLOAD_JSON=%s\n' "$DISPATCH_PAYLOAD" >> "$GITHUB_ENV"
+          # workflow_dispatch: the input payload is the string itself
+          if [ -n "$INPUT_PAYLOAD" ] && [ "$INPUT_PAYLOAD" != "None" ] && [ -z "$DISPATCH_ACTION" ]; then
+            printf 'PAYLOAD_JSON=%s\n' "$INPUT_PAYLOAD" >> "$GITHUB_ENV"
+          fi
+
+      - name: Route to ingest tool
+        run: |
+          case "$EVENT_TYPE" in
+            registration)    node tools/ingest-registration.js ;;
+            profile_update)  node tools/ingest-profile.js ;;
+            analytics_event) node tools/ingest-analytics.js ;;
+            post_create)     node tools/ingest-post.js ;;
+            post_delete)     node tools/ingest-post.js ;;
+          esac
+
+      - name: Validate database integrity
+        run: node tools/validate.js
+
+      - name: Commit & push
+        run: |
+          git config user.name "focuslinks-db-bot"
+          git config user.email "focuslinks-db-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing to commit — event produced no changes."
+            exit 1
+          fi
+          git commit -m "ingest: ${EVENT_TYPE} ${INGEST_SUMMARY:-}"
+          git push

@@ -1,17 +1,13 @@
 {
   "schema": "focuslinks.library-audiobooks/1",
-  "updated": "2026-12-03T06:19:30.253Z",
+  "updated": "2026-12-03T17:49:48.000Z",
   "count": 6,
   "audiobooks": [
     {
       "id": "ab-slitlamp",
       "title": "The Art of the Slit Lamp: Twelve Bedside Pearls",
-      "description": "Twelve short chapters of examination craft — illumination angles, the van Herick rhythm, and how to never miss a subtle Krukenberg spindle.",
-      "narrator": {
-        "name": "Dr. Tariq Al-Mansoor",
-        "credentials": "MD",
-        "profession": "ophthalmologist"
-      },
+      "description": "Twelve short chapters of examination craft \u2014 illumination angles, the van Herick rhythm, and how to never miss a subtle Krukenberg spindle.",
+      "narrator": "FocusLinks Studio",
       "category": "Clinical Craft",
       "durationMin": 54,
       "chapters": [
@@ -22,7 +18,7 @@
         "The lens tapestry",
         "Closing the exam, opening the case"
       ],
-      "listens": 8412,
+      "listens": 0,
       "addedAgo": "Added Oct 2026",
       "gradient": "from-blue-600 via-indigo-600 to-violet-500",
       "icon": {
@@ -33,11 +29,7 @@
       "id": "ab-retina-rounds",
       "title": "Retina Rounds: A Hundred Cases in Your Ears",
       "description": "A commute-length grand rounds: one hundred posterior segment cases narrated with the exact differential and the one clue that cracked each.",
-      "narrator": {
-        "name": "Dr. Hannah Weiss",
-        "credentials": "MD",
-        "profession": "ophthalmologist"
-      },
+      "narrator": "FocusLinks Studio",
       "category": "Case Listening",
       "durationMin": 192,
       "chapters": [
@@ -47,7 +39,7 @@
         "Periphery & the final twenty",
         "The pattern-review chapter"
       ],
-      "listens": 6208,
+      "listens": 0,
       "addedAgo": "Added Sep 2026",
       "gradient": "from-rose-500 via-red-400 to-orange-400",
       "icon": {
@@ -57,12 +49,8 @@
     {
       "id": "ab-sleepers",
       "title": "Vision Science Sleepers: Papers That Changed Practice",
-      "description": "The studies behind your every clinical reflex — OHTS, CATT, LAMP and the trials that quietly rewrote the guidelines, told as stories.",
-      "narrator": {
-        "name": "Dr. Leila Haddad",
-        "credentials": "PhD, FARVO",
-        "profession": "vision-scientist"
-      },
+      "description": "The studies behind your every clinical reflex \u2014 OHTS, CATT, LAMP and the trials that quietly rewrote the guidelines, told as stories.",
+      "narrator": "FocusLinks Studio",
       "category": "Research Stories",
       "durationMin": 165,
       "chapters": [
@@ -72,7 +60,7 @@
         "PEDIG: patching vs atropine",
         "What we still get wrong"
       ],
-      "listens": 4106,
+      "listens": 0,
       "addedAgo": "Added Aug 2026",
       "gradient": "from-indigo-500 via-blue-500 to-cyan-400",
       "icon": {
@@ -83,11 +71,7 @@
       "id": "ab-refractionist",
       "title": "The Compassionate Refractionist",
       "description": "Patient-centred dispensing and prescribing: honest uncertainty, juddery duochrome moments and the words that keep patients returning.",
-      "narrator": {
-        "name": "Dr. Priya Sharma",
-        "credentials": "OD",
-        "profession": "optometrist"
-      },
+      "narrator": "FocusLinks Studio",
       "category": "Patient Communication",
       "durationMin": 68,
       "chapters": [
@@ -96,7 +80,7 @@
         "When \"neither is better\" is the truth",
         "The dispensing follow-up call"
       ],
-      "listens": 5341,
+      "listens": 0,
       "addedAgo": "Added Jul 2026",
       "gradient": "from-emerald-500 via-teal-500 to-cyan-500",
       "icon": {
@@ -107,11 +91,7 @@
       "id": "ab-surgassist",
       "title": "Surgical Assist Field Notes",
       "description": "Fifteen years of theatre nursing distilled: instrument economics, the sterile dance and speaking up when something looks wrong.",
-      "narrator": {
-        "name": "Grace Adeyemi",
-        "credentials": "RN, OND",
-        "profession": "ophthalmic-nurse"
-      },
+      "narrator": "FocusLinks Studio",
       "category": "Surgical Care",
       "durationMin": 48,
       "chapters": [
@@ -120,7 +100,7 @@
         "Seeing what the surgeon cannot",
         "After the last case"
       ],
-      "listens": 2190,
+      "listens": 0,
       "addedAgo": "Added Jun 2026",
       "gradient": "from-pink-500 via-rose-500 to-red-400",
       "icon": {
@@ -131,11 +111,7 @@
       "id": "ab-educator",
       "title": "From Clinician to Educator",
       "description": "A listening guide for the teaching transition: lecture craft, bedside teaching, curriculum politics and staying a clinician while you do it.",
-      "narrator": {
-        "name": "Dr. Alison Hartley",
-        "credentials": "PhD, MEd, FAAO",
-        "profession": "educator"
-      },
+      "narrator": "FocusLinks Studio",
       "category": "Education",
       "durationMin": 92,
       "chapters": [
@@ -144,7 +120,7 @@
         "Bedside teaching without an audience effect",
         "Portfolios, promotion & staying sane"
       ],
-      "listens": 1833,
+      "listens": 0,
       "addedAgo": "Added May 2026",
       "gradient": "from-emerald-500 via-green-500 to-lime-400",
       "icon": {

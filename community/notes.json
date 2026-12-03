@@ -1,6 +1,6 @@
 {
   "schema": "focuslinks.library-notes/1",
-  "updated": "2026-12-03T06:19:30.253Z",
+  "updated": "2026-12-03T17:49:48.000Z",
   "count": 8,
   "notes": [
     {
@@ -9,81 +9,81 @@
       "description": "One-glance reference for the fitting chair: sag formulas, vault targets, torus haptic rules and the fogging troubleshooting ladder.",
       "kind": "Cheat Sheet",
       "author": {
-        "name": "Dr. Marcus Chen",
-        "credentials": "OD, FAAO, FSLS",
-        "profession": "optometrist"
+        "name": "FocusLinks Library Editors",
+        "credentials": "Editorial Team",
+        "profession": "educator"
       },
       "pages": 12,
       "fileSize": "2.4 MB",
-      "downloads": 4210,
+      "downloads": 0,
       "updatedAt": "Oct 2026",
       "tags": [
         "Scleral",
         "Contact Lens",
         "Cornea"
       ],
-      "authorId": "doc-marcus-chen"
+      "authorId": null
     },
     {
       "id": "ln-glauc-chart",
       "title": "Glaucoma Drop Timetable & Mechanisms Wall Chart",
-      "description": "Printable A3 wall chart of every drop class with mechanism, dosing times, contraindications and preservation notes — colour-coded for the exam lane.",
+      "description": "Printable A3 wall chart of every drop class with mechanism, dosing times, contraindications and preservation notes \u2014 colour-coded for the exam lane.",
       "kind": "Wall Chart",
       "author": {
-        "name": "Dr. Amara Thorne",
-        "credentials": "OD, MS",
-        "profession": "optometrist"
+        "name": "FocusLinks Library Editors",
+        "credentials": "Editorial Team",
+        "profession": "educator"
       },
       "pages": 2,
       "fileSize": "5.1 MB",
-      "downloads": 3877,
+      "downloads": 0,
       "updatedAt": "Sep 2026",
       "tags": [
         "Glaucoma",
         "Pharmacology"
       ],
-      "authorId": "doc-amara-thorne"
+      "authorId": null
     },
     {
       "id": "ln-oct-pocket",
       "title": "OCT Interpretation Pocket Guide: 50 Scans That Teach",
-      "description": "Fifty annotated line scans — normal floors, subtle wedge defects, artifact mimics — each with a two-line takeaway and follow-up rule.",
+      "description": "Fifty annotated line scans \u2014 normal floors, subtle wedge defects, artifact mimics \u2014 each with a two-line takeaway and follow-up rule.",
       "kind": "Pocket Guide",
       "author": {
-        "name": "Derek Santos",
-        "credentials": "COT, ROUB",
-        "profession": "ophthalmic-technician"
+        "name": "FocusLinks Library Editors",
+        "credentials": "Editorial Team",
+        "profession": "educator"
       },
       "pages": 58,
       "fileSize": "18.9 MB",
-      "downloads": 2954,
+      "downloads": 0,
       "updatedAt": "Oct 2026",
       "tags": [
         "OCT",
         "Imaging",
         "Glaucoma"
       ],
-      "authorId": "doc-derek-santos"
+      "authorId": null
     },
     {
       "id": "ln-rounds-tmpl",
       "title": "Grand Rounds Case Presentation Framework",
-      "description": "The slide-by-slide scaffold used in FocusLinks grand rounds: history, differentiation, evidence hunt, teaching points — with worked example.",
+      "description": "The slide-by-slide scaffold used in FocusLinks grand rounds: history, differentiation, evidence hunt, teaching points \u2014 with worked example.",
       "kind": "Template",
       "author": {
-        "name": "Dr. Alison Hartley",
-        "credentials": "PhD, MEd, FAAO",
+        "name": "FocusLinks Library Editors",
+        "credentials": "Editorial Team",
         "profession": "educator"
       },
       "pages": 9,
       "fileSize": "1.2 MB",
-      "downloads": 2418,
+      "downloads": 0,
       "updatedAt": "Aug 2026",
       "tags": [
         "Education",
         "Presentations"
       ],
-      "authorId": "doc-alison-hartley"
+      "authorId": null
     },
     {
       "id": "ln-myopia-ref",
@@ -91,13 +91,13 @@
       "description": "Atropine concentrations side-by-side (LAMP, ATOM1/2, CHAMP), ortho-k targets and axial-length monitoring intervals on a single card.",
       "kind": "Cheat Sheet",
       "author": {
-        "name": "Dr. Elena Vance",
-        "credentials": "OD, FAAO, FSLS",
-        "profession": "optometrist"
+        "name": "FocusLinks Library Editors",
+        "credentials": "Editorial Team",
+        "profession": "educator"
       },
       "pages": 6,
       "fileSize": "1.8 MB",
-      "downloads": 3602,
+      "downloads": 0,
       "updatedAt": "Oct 2026",
       "tags": [
         "Myopia",
@@ -112,40 +112,40 @@
       "description": "Pre-admission through discharge: confirmation calls, biometry verification, dilating protocol, post-op drops script and escalation criteria.",
       "kind": "Protocol",
       "author": {
-        "name": "Grace Adeyemi",
-        "credentials": "RN, OND",
-        "profession": "ophthalmic-nurse"
+        "name": "FocusLinks Library Editors",
+        "credentials": "Editorial Team",
+        "profession": "educator"
       },
       "pages": 14,
       "fileSize": "2.9 MB",
-      "downloads": 1744,
+      "downloads": 0,
       "updatedAt": "Jul 2026",
       "tags": [
         "Nursing",
         "Cataract",
         "Surgical"
       ],
-      "authorId": "doc-grace-adeyemi"
+      "authorId": null
     },
     {
       "id": "ln-lowvision",
       "title": "Low Vision Device Trial Script & Comparison Grid",
-      "description": "How to run a structured device demonstration — hand magnifiers to electronic — with the comparison grid used in community rehab clinics.",
+      "description": "How to run a structured device demonstration \u2014 hand magnifiers to electronic \u2014 with the comparison grid used in community rehab clinics.",
       "kind": "Handout",
       "author": {
-        "name": "Dr. Rafael Dominguez",
-        "credentials": "MD, MPH",
-        "profession": "public-health"
+        "name": "FocusLinks Library Editors",
+        "credentials": "Editorial Team",
+        "profession": "educator"
       },
       "pages": 11,
       "fileSize": "3.3 MB",
-      "downloads": 987,
+      "downloads": 0,
       "updatedAt": "May 2026",
       "tags": [
         "Low Vision",
         "Rehabilitation"
       ],
-      "authorId": "doc-rafael-dominguez"
+      "authorId": null
     },
     {
       "id": "ln-dispense",
@@ -153,20 +153,20 @@
       "description": "Frame measurements, monocular PD fitting heights, the four most common non-adapt calls and the recheck script that saves the dispense.",
       "kind": "Cheat Sheet",
       "author": {
-        "name": "James Whitfield",
-        "credentials": "ABOM, NCLEC",
-        "profession": "optician"
+        "name": "FocusLinks Library Editors",
+        "credentials": "Editorial Team",
+        "profession": "educator"
       },
       "pages": 8,
       "fileSize": "1.6 MB",
-      "downloads": 2033,
+      "downloads": 0,
       "updatedAt": "Sep 2026",
       "tags": [
         "Dispensing",
         "Optical",
         "Lenses"
       ],
-      "authorId": "doc-james-whitfield"
+      "authorId": null
     }
   ]
 }

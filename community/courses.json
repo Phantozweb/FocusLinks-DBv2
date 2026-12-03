@@ -1,12 +1,12 @@
 {
   "schema": "focuslinks.courses/1",
-  "updated": "2026-12-03T06:19:30.253Z",
+  "updated": "2026-12-03T17:49:48.000Z",
   "count": 8,
   "courses": [
     {
       "id": "ac-scleral",
       "title": "Scleral Lens Fit Optimization: Profile to Landing Zone",
-      "blurb": "A case-driven masterclass on spherical and torus haptics, sagittal depth maths and landing-zone anatomy — finishing with twelve fully worked fits.",
+      "blurb": "A case-driven masterclass on spherical and torus haptics, sagittal depth maths and landing-zone anatomy \u2014 finishing with twelve fully worked fits.",
       "category": "Cornea & Contact Lens",
       "level": "Advanced",
       "icon": {
@@ -17,11 +17,11 @@
       "duration": "3h 40m",
       "ceCredits": 4.5,
       "instructor": {
-        "name": "Dr. Marcus Chen",
-        "credentials": "OD, FAAO, FSLS",
-        "profession": "optometrist"
+        "name": "FocusLinks Academy Faculty",
+        "credentials": "Clinical Education Team",
+        "profession": "educator"
       },
-      "enrolled": 1842,
+      "enrolled": 0,
       "rating": 4.9,
       "updated": "Oct 2026",
       "moduleTitles": [
@@ -29,13 +29,13 @@
         "Landing zones, blanching and torus haptics",
         "Twelve worked fits, from first trial to dispense"
       ],
-      "myProgress": 60,
-      "instructorId": "doc-marcus-chen"
+      "myProgress": 0,
+      "instructorId": null
     },
     {
       "id": "ac-glauc-img",
       "title": "Glaucoma Imaging Masterclass: OCT-A Meets Visual Fields",
-      "blurb": "Structure–function correlation in practice: pairing OCT-A angiocharts with HFA3 SITA trends to catch progression two visits earlier.",
+      "blurb": "Structure\u2013function correlation in practice: pairing OCT-A angiocharts with HFA3 SITA trends to catch progression two visits earlier.",
       "category": "Glaucoma & Imaging",
       "level": "Intermediate",
       "icon": {
@@ -46,11 +46,11 @@
       "duration": "5h 05m",
       "ceCredits": 6,
       "instructor": {
-        "name": "Dr. Amara Thorne",
-        "credentials": "OD, MS",
-        "profession": "optometrist"
+        "name": "FocusLinks Academy Faculty",
+        "credentials": "Clinical Education Team",
+        "profession": "educator"
       },
-      "enrolled": 1264,
+      "enrolled": 0,
       "rating": 4.8,
       "updated": "Sep 2026",
       "moduleTitles": [
@@ -58,13 +58,13 @@
         "Hemifield asymmetry and angiocharts",
         "Progression analysis beyond the event plot"
       ],
-      "myProgress": 25,
-      "instructorId": "doc-amara-thorne"
+      "myProgress": 0,
+      "instructorId": null
     },
     {
       "id": "ac-cataract",
       "title": "Cataract Co-Management Blueprint",
-      "blurb": "The full co-management loop — biometry review, IOL conversations, post-op protocols and red-flag triage — written for optometric surgical partners.",
+      "blurb": "The full co-management loop \u2014 biometry review, IOL conversations, post-op protocols and red-flag triage \u2014 written for optometric surgical partners.",
       "category": "Surgical Care",
       "level": "Intermediate",
       "icon": {
@@ -75,11 +75,11 @@
       "duration": "4h 15m",
       "ceCredits": 5,
       "instructor": {
-        "name": "Dr. Hannah Weiss",
-        "credentials": "MD",
-        "profession": "ophthalmologist"
+        "name": "FocusLinks Academy Faculty",
+        "credentials": "Clinical Education Team",
+        "profession": "educator"
       },
-      "enrolled": 2087,
+      "enrolled": 0,
       "rating": 4.9,
       "updated": "Oct 2026",
       "moduleTitles": [
@@ -88,7 +88,7 @@
         "Red flags: cystoid macular edema and beyond"
       ],
       "isNew": true,
-      "instructorId": "doc-hannah-weiss"
+      "instructorId": null
     },
     {
       "id": "ac-strab",
@@ -104,11 +104,11 @@
       "duration": "3h 20m",
       "ceCredits": 4,
       "instructor": {
-        "name": "Sofia Marchetti",
-        "credentials": "DOrth, CO",
-        "profession": "orthoptist"
+        "name": "FocusLinks Academy Faculty",
+        "credentials": "Clinical Education Team",
+        "profession": "educator"
       },
-      "enrolled": 734,
+      "enrolled": 0,
       "rating": 4.8,
       "updated": "Aug 2026",
       "moduleTitles": [
@@ -116,7 +116,7 @@
         "AC/A ratios and the near-distance puzzle",
         "Synoptophore numbers, decoded"
       ],
-      "instructorId": "doc-sofia-marchetti"
+      "instructorId": null
     },
     {
       "id": "ac-inj",
@@ -132,11 +132,11 @@
       "duration": "2h 30m",
       "ceCredits": 3,
       "instructor": {
-        "name": "Grace Adeyemi",
-        "credentials": "RN, OND",
-        "profession": "ophthalmic-nurse"
+        "name": "FocusLinks Academy Faculty",
+        "credentials": "Clinical Education Team",
+        "profession": "educator"
       },
-      "enrolled": 512,
+      "enrolled": 0,
       "rating": 4.9,
       "updated": "Oct 2026",
       "moduleTitles": [
@@ -145,7 +145,7 @@
         "Endophthalmitis drill: first 60 minutes"
       ],
       "isNew": true,
-      "instructorId": "doc-grace-adeyemi"
+      "instructorId": null
     },
     {
       "id": "ac-ret-img",
@@ -161,11 +161,11 @@
       "duration": "2h 55m",
       "ceCredits": 3.5,
       "instructor": {
-        "name": "Derek Santos",
-        "credentials": "COT, ROUB",
-        "profession": "ophthalmic-technician"
+        "name": "FocusLinks Academy Faculty",
+        "credentials": "Clinical Education Team",
+        "profession": "educator"
       },
-      "enrolled": 921,
+      "enrolled": 0,
       "rating": 4.7,
       "updated": "Jul 2026",
       "moduleTitles": [
@@ -173,12 +173,12 @@
         "Artifact gallery: 25 scans that fool",
         "Grading-quality fundus photography"
       ],
-      "instructorId": "doc-derek-santos"
+      "instructorId": null
     },
     {
       "id": "ac-research",
       "title": "Research Methods for Clinicians: Question to Publication",
-      "blurb": "From a chairside \"why do we do it this way?\" to a peer-reviewed paper — study design, IRB basics, statistics without fear and journal selection.",
+      "blurb": "From a chairside \"why do we do it this way?\" to a peer-reviewed paper \u2014 study design, IRB basics, statistics without fear and journal selection.",
       "category": "Research & Education",
       "level": "Advanced",
       "icon": {
@@ -189,11 +189,11 @@
       "duration": "6h 10m",
       "ceCredits": 7,
       "instructor": {
-        "name": "Dr. Leila Haddad",
-        "credentials": "PhD, FARVO",
-        "profession": "vision-scientist"
+        "name": "FocusLinks Academy Faculty",
+        "credentials": "Clinical Education Team",
+        "profession": "educator"
       },
-      "enrolled": 388,
+      "enrolled": 0,
       "rating": 4.8,
       "updated": "Sep 2026",
       "moduleTitles": [
@@ -201,7 +201,7 @@
         "Designs & stats: what reviewers will ask",
         "The submission game: journals, reviews, resubmits"
       ],
-      "instructorId": "doc-leila-haddad"
+      "instructorId": null
     },
     {
       "id": "ac-precept",
@@ -217,11 +217,11 @@
       "duration": "2h 20m",
       "ceCredits": 3,
       "instructor": {
-        "name": "Dr. Alison Hartley",
-        "credentials": "PhD, MEd, FAAO",
+        "name": "FocusLinks Academy Faculty",
+        "credentials": "Clinical Education Team",
         "profession": "educator"
       },
-      "enrolled": 466,
+      "enrolled": 0,
       "rating": 4.9,
       "updated": "Jun 2026",
       "moduleTitles": [
@@ -229,7 +229,7 @@
         "Feedback that lands: SBI for the clinic",
         "Entrustable supervision in ten patients"
       ],
-      "instructorId": "doc-alison-hartley"
+      "instructorId": null
     }
   ],
   "categories": [

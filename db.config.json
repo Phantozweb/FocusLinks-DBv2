@@ -13,7 +13,7 @@
     "primary": "raw.githubusercontent.com",
     "mirror": "bundled public/db via sync script"
   },
-  "version": "v1.0.0-202612031940-fix",
+  "version": "v1.0.0-202612031945-fix2",
   "profilesPath": "profiles/",
   "analyticsPath": "analytics/",
   "postsWrite": "ingest"

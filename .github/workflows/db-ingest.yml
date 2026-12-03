@@ -65,23 +65,24 @@ jobs:
             registration|profile_update|analytics_event|post_create|post_delete) ;;
             *) echo "unknown event type: $EVENT_TYPE"; exit 1 ;;
           esac
-          # repository_dispatch payload arrives as JSON (toJSON above); the
-          # workflow_dispatch input is a JSON string — both parse the same way.
-          printf 'EVENT_TYPE=%s\n' "$EVENT_TYPE" >> "$GITHUB_ENV"
-          printf 'PAYLOAD_JSON=%s\n' "$DISPATCH_PAYLOAD" >> "$GITHUB_ENV"
-          # workflow_dispatch: the input payload is the string itself
-          if [ -n "$INPUT_PAYLOAD" ] && [ "$INPUT_PAYLOAD" != "None" ] && [ -z "$DISPATCH_ACTION" ]; then
-            printf 'PAYLOAD_JSON=%s\n' "$INPUT_PAYLOAD" >> "$GITHUB_ENV"
+          # Hand the payload through a FILE, not $GITHUB_ENV — toJSON is
+          # pretty-printed (multi-line) and the env-file format is line-based.
+          # All ingest tools accept a file path as their first argument.
+          if [ -n "$DISPATCH_ACTION" ]; then
+            printf '%s' "$DISPATCH_PAYLOAD" > /tmp/ingest-payload.json
+          else
+            printf '%s' "$INPUT_PAYLOAD" > /tmp/ingest-payload.json
           fi
+          echo "EVENT_TYPE=$EVENT_TYPE" >> "$GITHUB_ENV"
 
       - name: Route to ingest tool
         run: |
           case "$EVENT_TYPE" in
-            registration)    node tools/ingest-registration.js ;;
-            profile_update)  node tools/ingest-profile.js ;;
-            analytics_event) node tools/ingest-analytics.js ;;
-            post_create)     node tools/ingest-post.js ;;
-            post_delete)     node tools/ingest-post.js ;;
+            registration)    node tools/ingest-registration.js /tmp/ingest-payload.json ;;
+            profile_update)  node tools/ingest-profile.js /tmp/ingest-payload.json ;;
+            analytics_event) node tools/ingest-analytics.js /tmp/ingest-payload.json ;;
+            post_create)     node tools/ingest-post.js /tmp/ingest-payload.json ;;
+            post_delete)     node tools/ingest-post.js /tmp/ingest-payload.json ;;
           esac
 
       - name: Validate database integrity

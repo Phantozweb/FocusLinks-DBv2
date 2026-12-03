@@ -1,6 +1,14 @@
 {
   "schema": "focuslinks.circle-messages/1",
-  "updated": "2026-12-03T17:49:48.000Z",
-  "count": 0,
-  "messages": []
+  "updated": "2026-12-03T19:01:12.849Z",
+  "count": 1,
+  "messages": [
+    {
+      "id": "msg-e2e11a11aaaa",
+      "threadId": "th-e2e11a11aaaa",
+      "authorId": "doc-86e51bb2",
+      "body": "E2E reply inside the thread.",
+      "createdAt": "2026-12-03T19:01:12.849Z"
+    }
+  ]
 }

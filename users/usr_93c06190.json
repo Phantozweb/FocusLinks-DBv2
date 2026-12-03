@@ -1,0 +1,17 @@
+{
+  "schema": "focuslinks.user/1",
+  "id": "doc-a2b3c4d5",
+  "emailSha": "8d73110a8073415355715a637972db2474fa7d6dee32dfde9832b99a4e857b71",
+  "membershipId": null,
+  "displayName": "Dr. Profile E2E",
+  "roleId": "optometrist",
+  "avatar": null,
+  "credential": {
+    "algo": "bcrypt",
+    "cost": 12,
+    "hash": "$2b$12$Qv.sf1gM6VAImL/F6YuMqOKSSbM4i9EyZoI87JqpHklyq3kCAqBbS",
+    "rotatedAt": "2026-12-03T18:28:14.560Z"
+  },
+  "seed": false,
+  "createdAt": "2026-12-03T18:28:14.592Z"
+}

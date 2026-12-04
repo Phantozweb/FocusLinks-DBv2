@@ -15,12 +15,11 @@
  * Gates: registered id; the usr record MUST have a recovery on file (a user
  * without one cannot reset); proof must EXACTLY equal the stored recovery.hash
  * (plain string compare — it is sha256(salt+code) of a high-entropy code; the
- * proof itself reveals nothing reusable except to someone who already captured
- * it, and the single-use rotation below mitigates replay); credential must be
- * a bcrypt cost-12 hash; the new recovery follows the registration sha256
- * format with a NEW salt — the client re-uses the same code, so the stored
- * hash becomes sha256(newSalt + sameCode). A plaintext password or recovery
- * code is REJECTED.
+ * proof itself reveals nothing reusable); credential must be a bcrypt cost-12
+ * hash. REPLAY PROTECTION: the new recovery MUST rotate the salt (the forgot
+ * flow mints a fresh code; the change-password flow re-derives the hash under
+ * a new salt for the same held code), so a captured proof is dead after the
+ * first use. A plaintext password or recovery code is REJECTED.
  *
  * On success both blocks are overwritten with rotatedAt=now, the usr record's
  * updatedAt is bumped, and the manifest is refreshed (version bump included).
@@ -97,6 +96,15 @@ if (!rec || typeof rec !== 'object' || Array.isArray(rec)
   || !SALT_RE.test(String(rec.salt ?? ''))
   || !SHA_RE.test(String(rec.hash ?? ''))) {
   fail('recovery must be { algo: "sha256", salt: <12 lowercase hex>, hash: <64 lowercase hex> }');
+}
+// Replay protection: EVERY password_reset must rotate the recovery salt —
+// sha256(salt+code) is a bearer credential, and writing the block back
+// unchanged would let one captured proof reset the password forever.
+if (String(rec.salt) === String(stored.salt)) {
+  fail('recovery salt must rotate on every password_reset — replay protection');
+}
+if (String(rec.hash) === String(stored.hash)) {
+  fail('recovery hash must change on every password_reset — replay protection');
 }
 
 /* --------------------------- rotate + write record ------------------------ */

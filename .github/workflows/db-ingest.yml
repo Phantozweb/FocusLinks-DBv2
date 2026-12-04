@@ -101,6 +101,9 @@ jobs:
 
       - name: Validate database integrity
         run: node tools/validate.js
+      - name: Refresh to branch head (queued runs checkout a stale sha)
+        run: git pull --rebase --autostash origin "$GITHUB_REF_NAME"
+
 
       - name: Commit & push
         run: |

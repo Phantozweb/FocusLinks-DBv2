@@ -1,7 +1,7 @@
 {
   "name": "FocusLinks-DBv2",
-  "version": "v1.0.0-202612040131",
-  "generatedAt": "2026-12-04T01:31:05.966Z",
+  "version": "v1.0.0-202612040130",
+  "generatedAt": "2026-12-04T01:30:10.579Z",
   "collections": {
     "circles/circles.json": {
       "sha256": "395ea653f97ab7eb47f9137bf359a948f719eaccc205bdcce35840ad8e4e8066",
@@ -74,7 +74,7 @@
       "records": 22
     },
     "db.config.json": {
-      "sha256": "b8e255af865bc82c0fe353cb6413e03c70fbe9bb45d56c8590e1d3439d205b0a",
+      "sha256": "260b6170ed55902fb99ac3dbbceb72331e7260b9e7b6fef251b4815251a3f490",
       "bytes": 549,
       "records": 0
     },
@@ -99,14 +99,14 @@
       "records": 0
     },
     "posts/index.json": {
-      "sha256": "07a17ca07cae0d524926351e5d774c478baad945be9a7e598d506c4035433074",
-      "bytes": 118,
-      "records": 1
+      "sha256": "bcfe509787f32b9031b48d8db26735ce99a2b2bd1d4c3bbe49f0c33b73772633",
+      "bytes": 34,
+      "records": null
     },
     "posts/items.json": {
-      "sha256": "deead559fe47d3af6dc3b1e4c891fa253609ddb76836b7b2653d5e39148750d3",
-      "bytes": 572,
-      "records": 1
+      "sha256": "48561fea9d72a4b3867f6345237e2a498378274d5c4c8cccc20c34a27d4862f5",
+      "bytes": 107,
+      "records": 0
     },
     "stories/stories.json": {
       "sha256": "210173c61f1dd7b134c65e2cc929345b7cbf4b9f53fb2bb4a78846638f0cac3d",

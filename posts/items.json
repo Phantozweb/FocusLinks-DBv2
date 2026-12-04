@@ -2,23 +2,5 @@
   "schema": "focuslinks.posts/1",
   "updated": "2026-12-03T17:49:48.000Z",
   "count": 0,
-  "posts": [
-    {
-      "id": "post-6a784083db66",
-      "authorId": "doc-c0eacb3a",
-      "kind": "pearl",
-      "pearlHeadline": "E2E pearl: vault check in 30 seconds",
-      "title": null,
-      "content": "Posted through the redesigned composer during the auth E2E run.",
-      "images": [],
-      "tags": [
-        "e2e",
-        "pearl"
-      ],
-      "clinicalData": null,
-      "createdAt": "2026-12-04T01:32:00.000Z",
-      "likes": 0,
-      "isLiked": false
-    }
-  ]
+  "posts": []
 }

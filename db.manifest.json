@@ -1,7 +1,7 @@
 {
   "name": "FocusLinks-DBv2",
-  "version": "v1.0.0-202612041348",
-  "generatedAt": "2026-12-04T13:48:45.766Z",
+  "version": "v1.0.0-202612041615",
+  "generatedAt": "2026-12-04T16:15:44.303Z",
   "collections": {
     "circles/circles.json": {
       "sha256": "395ea653f97ab7eb47f9137bf359a948f719eaccc205bdcce35840ad8e4e8066",
@@ -74,7 +74,7 @@
       "records": 22
     },
     "db.config.json": {
-      "sha256": "802ac6fac74bfa94b1e992c9b1e3f6f01d2f214e70769b4dfcd299ee93ae2006",
+      "sha256": "cf204bf7c615cf518c1c8101ca3be8a30520df93d8f3fff6b35730f5da40d7d1",
       "bytes": 549,
       "records": 0
     },
@@ -144,8 +144,8 @@
       "records": 0
     },
     "users/usr_5e53b9db.json": {
-      "sha256": "7b404ce83f176aff4b0d27b3cbf02e04dc649628fd62b15d7d6b4019d5301c27",
-      "bytes": 641,
+      "sha256": "d339e3df354ed1b90411d0e0c072c5cada8fceaef896d219b208710fbe7e8e91",
+      "bytes": 729,
       "records": 1
     },
     "profiles/prof_5e53b9db.json": {

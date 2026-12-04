@@ -10,13 +10,15 @@
     "algo": "bcrypt",
     "cost": 12,
     "hash": "$2b$12$nYzrFDxNvEE.7GMOfs3jve.Ly4bkmWgBzphqlBO3RVDajZsZ.PY.O",
-    "rotatedAt": "2026-12-04T13:48:32.596Z"
+    "rotatedAt": "2026-12-04T16:15:44.302Z"
   },
   "recovery": {
     "algo": "sha256",
-    "salt": "a081567860dc",
-    "hash": "6921fd64db41517f67a267fdb31722e1431dc53f263ffe7504d4ea1bfc45c2ea"
+    "salt": "6c4b0cec55da",
+    "hash": "7bddba4e11f2e75dcc10ee25188dc5ca8813bc8720db8321bf1f38e8163979ee",
+    "rotatedAt": "2026-12-04T16:15:44.302Z"
   },
   "seed": false,
-  "createdAt": "2026-12-04T13:48:45.766Z"
+  "createdAt": "2026-12-04T13:48:45.766Z",
+  "updatedAt": "2026-12-04T16:15:44.302Z"
 }

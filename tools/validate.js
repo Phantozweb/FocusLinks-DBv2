@@ -99,6 +99,43 @@ else {
   if (userErr === 0) console.log(`  ok  users collection consistent (${userFiles.length} records, bcrypt cost-12, sha256 email keying, no raw emails)`);
 }
 
+/* 3b. credential + recovery hygiene across users/ (every usr record; recovery
+       optional but strictly formatted; NOTHING plaintext may appear) */
+const saltRe = /^[0-9a-f]{12}$/;
+let credErr = 0;
+for (const f of userFiles) {
+  const u = parsed.get(f.rel);
+  const rel = f.rel;
+  if (!u || typeof u !== 'object') continue; // parse failures already reported above
+  if (!u.credential || u.credential.algo !== 'bcrypt' || !bcryptRe.test(String(u.credential.hash ?? '')) || u.credential.cost !== 12) {
+    console.log(`  ERR ${rel}: credential must be a bcrypt cost-12 hash ($2b$12$…, 60 chars)`);
+    errors.push(rel);
+    credErr++;
+  }
+  if (u.recovery !== undefined && u.recovery !== null) {
+    const r = u.recovery;
+    if (!r || typeof r !== 'object' || Array.isArray(r) || r.algo !== 'sha256'
+      || !saltRe.test(String(r.salt ?? '')) || !shaRe.test(String(r.hash ?? ''))) {
+      console.log(`  ERR ${rel}: recovery must be { algo:'sha256', salt:<12 hex>, hash:<64 hex> }`);
+      errors.push(rel);
+      credErr++;
+    } else if (r.hash === u.credential?.hash) {
+      console.log(`  ERR ${rel}: recovery.hash must not equal credential.hash`);
+      errors.push(rel);
+      credErr++;
+    }
+  }
+}
+for (const f of files.filter((x) => x.rel.startsWith('users/'))) {
+  const leakKey = fs.readFileSync(f.full, 'utf-8').match(/"(password|code)"\s*:/i);
+  if (leakKey) {
+    console.log(`  ERR ${f.rel}: forbidden plaintext field ${leakKey[0].trim().replace(/\s+/g, ' ')} in users/`);
+    errors.push(f.rel);
+    credErr++;
+  }
+}
+if (credErr === 0) console.log(`  ok  users credential + recovery hygiene (${userFiles.length} credentials bcrypt cost-12, recovery format + hash-separation checked, no plaintext password/code fields)`);
+
 /* 3d. circles consistency (circles + memberships + threads + messages) */
 const circlesDoc = parsed.get('circles/circles.json');
 const membershipsDoc = parsed.get('circles/memberships.json');

@@ -20,6 +20,10 @@
  *       "membershipId": "FL-1234-OD",    // optional
  *       "avatar": null,
  *       "credential": { "algo": "bcrypt", "cost": 12, "hash": "$2b$12$…", "rotatedAt": "…" },
+ *       "recovery"?:  { "algo": "sha256", "salt": "<12 hex>", "hash": "<64 hex>" },
+ *                     // optional; hash = sha256(salt + recovery code). The code
+ *                     // itself never transits — a `code` or other plaintext-looking
+ *                     // field is REJECTED. Absent → nothing is stored.
  *       "createdAt": "2026-12-03T…"
  *     }
  *   }
@@ -158,6 +162,28 @@ const rotatedAt = typeof cred.rotatedAt === 'string' && !Number.isNaN(Date.parse
   ? cred.rotatedAt
   : new Date().toISOString();
 
+/* ------------------- optional recovery (sha256 salt+code) ------------------ */
+
+// Optional `recovery` block: { algo: 'sha256', salt: <12 hex>, hash: <64 hex> }
+// where hash = sha256(salt + code) of a high-entropy recovery code. The code
+// itself NEVER transits or stores — only its salted digest, so the record can
+// prove a reset request later without holding anything reversible.
+let recovery = null;
+if (reg.recovery !== undefined && reg.recovery !== null) {
+  const rec = reg.recovery;
+  if (!rec || typeof rec !== 'object' || Array.isArray(rec)) fail('recovery must be an object { algo, salt, hash }');
+  if ('code' in rec) fail('plaintext recovery code received — send only sha256(salt + code) as recovery.hash');
+  for (const k of Object.keys(rec)) {
+    if (k !== 'algo' && k !== 'salt' && k !== 'hash') {
+      fail(`recovery.${k} is not a recognized field — plaintext-looking fields are rejected (send only { algo, salt, hash })`);
+    }
+  }
+  if (rec.algo !== 'sha256') fail('recovery.algo must be "sha256"');
+  if (!/^[0-9a-f]{12}$/.test(String(rec.salt ?? ''))) fail('recovery.salt must be 12 lowercase hex chars');
+  if (!/^[0-9a-f]{64}$/.test(String(rec.hash ?? ''))) fail('recovery.hash must be a lowercase sha256 hex digest');
+  recovery = { algo: 'sha256', salt: String(rec.salt), hash: String(rec.hash) };
+}
+
 const avatar = reg.avatar ?? null;
 if (avatar !== null && (!/^https:\/\/[^\s"'<>]+$/i.test(String(avatar)) || String(avatar).length > 500)) {
   fail('avatar must be an https URL or null');
@@ -183,6 +209,7 @@ const record = {
   roleId,
   avatar,
   credential: { algo: 'bcrypt', cost: COST, hash: String(cred.hash), rotatedAt },
+  ...(recovery ? { recovery } : {}),
   seed: false,
   createdAt: now,
 };
@@ -247,7 +274,7 @@ fs.writeFileSync(manifestPath, JSON.stringify(manifest, null, 2) + '\n');
 
 /* --------------------------------- report -------------------------------- */
 
-const summary = `id=${id} file=users/${file} domain=${emailDomain}`;
+const summary = `id=${id} file=users/${file} domain=${emailDomain} recovery: ${recovery ? 'on-file' : 'none'}`;
 console.log(`ingest ok — ${summary}`);
 if (process.env.GITHUB_ENV) {
   fs.appendFileSync(process.env.GITHUB_ENV, `INGEST_SUMMARY=${summary}\n`);

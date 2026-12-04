@@ -15,6 +15,7 @@ name: DB ingest
 #   circle_create     -> tools/ingest-circle.js        (propose a community circle)
 #   thread_post       -> tools/ingest-circle.js        (circle discussion thread)
 #   circle_message    -> tools/ingest-circle.js        (reply inside a thread)
+#   password_reset    -> tools/ingest-password.js      (credential + recovery rotation)
 #
 # Envelopes never carry raw emails or plaintext passwords; every tool runs
 # the anti-tempmail / format / uniqueness gates and validate.js must pass
@@ -23,11 +24,12 @@ name: DB ingest
 on:
   repository_dispatch:
     types: [registration, profile_update, analytics_event, post_create, post_delete,
-            circle_join, circle_leave, circle_create, thread_post, circle_message]
+            circle_join, circle_leave, circle_create, thread_post, circle_message,
+            password_reset]
   workflow_dispatch:
     inputs:
       event_type:
-        description: 'registration | profile_update | analytics_event | post_create | post_delete | circle_join | circle_leave | circle_create | thread_post | circle_message'
+        description: 'registration | profile_update | analytics_event | post_create | post_delete | circle_join | circle_leave | circle_create | thread_post | circle_message | password_reset'
         required: true
         default: registration
       payload_json:
@@ -68,7 +70,7 @@ jobs:
         run: |
           EVENT_TYPE="${DISPATCH_ACTION:-$INPUT_EVENT_TYPE}"
           case "$EVENT_TYPE" in
-            registration|profile_update|analytics_event|post_create|post_delete|circle_join|circle_leave|circle_create|thread_post|circle_message) ;;
+            registration|profile_update|analytics_event|post_create|post_delete|circle_join|circle_leave|circle_create|thread_post|circle_message|password_reset) ;;
             *) echo "unknown event type: $EVENT_TYPE"; exit 1 ;;
           esac
           # Hand the payload through a FILE, not $GITHUB_ENV — toJSON is
@@ -94,6 +96,7 @@ jobs:
             circle_create)    node tools/ingest-circle.js /tmp/ingest-payload.json ;;
             thread_post)      node tools/ingest-circle.js /tmp/ingest-payload.json ;;
             circle_message)   node tools/ingest-circle.js /tmp/ingest-payload.json ;;
+            password_reset)   node tools/ingest-password.js /tmp/ingest-payload.json ;;
           esac
 
       - name: Validate database integrity

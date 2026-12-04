@@ -1,0 +1,22 @@
+{
+  "schema": "focuslinks.user/1",
+  "id": "doc-77c225a8",
+  "emailSha": "7dba8d7f1dcbf192a735ecaa52faee4b0f6bb42ec642928cd49cac5382fdf052",
+  "membershipId": "FL-8778-OD",
+  "displayName": "Dr. QR E2E",
+  "roleId": "optometrist",
+  "avatar": null,
+  "credential": {
+    "algo": "bcrypt",
+    "cost": 12,
+    "hash": "$2b$12$nYzrFDxNvEE.7GMOfs3jve.Ly4bkmWgBzphqlBO3RVDajZsZ.PY.O",
+    "rotatedAt": "2026-12-04T13:48:32.596Z"
+  },
+  "recovery": {
+    "algo": "sha256",
+    "salt": "a081567860dc",
+    "hash": "6921fd64db41517f67a267fdb31722e1431dc53f263ffe7504d4ea1bfc45c2ea"
+  },
+  "seed": false,
+  "createdAt": "2026-12-04T13:48:45.766Z"
+}

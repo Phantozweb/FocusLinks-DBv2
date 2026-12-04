@@ -4,6 +4,20 @@
   "count": 0,
   "posts": [
     {
+      "id": "post-59e5a3a27cb7",
+      "authorId": "doc-c0eacb3a",
+      "kind": "pearl",
+      "pearlHeadline": "Vault check in 30 seconds",
+      "title": null,
+      "content": "Live test of the redesigned composer: two-pane preview, counters, and direct FocusLinks-DBv2 sync.",
+      "images": [],
+      "tags": [],
+      "clinicalData": null,
+      "createdAt": "2026-12-04T01:42:33.496Z",
+      "likes": 0,
+      "isLiked": false
+    },
+    {
       "id": "post-6a784083db66",
       "authorId": "doc-c0eacb3a",
       "kind": "pearl",

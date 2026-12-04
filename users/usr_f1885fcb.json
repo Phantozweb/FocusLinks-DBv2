@@ -1,0 +1,22 @@
+{
+  "schema": "focuslinks.user/1",
+  "id": "doc-2323eb13",
+  "emailSha": "65408f3036918acd77a6b7b47751a452816ff808c299c174a192700fc69ffbab",
+  "membershipId": "FL-2683-OD",
+  "displayName": "janarthan",
+  "roleId": "optometrist",
+  "avatar": null,
+  "credential": {
+    "algo": "bcrypt",
+    "cost": 12,
+    "hash": "$2b$12$Hi8yePDXqLgJ.F40FXUvgO7UVOenXCCuuaIh4X6ogFJzEBDMZCcjy",
+    "rotatedAt": "2026-12-04T17:13:45.712Z"
+  },
+  "recovery": {
+    "algo": "sha256",
+    "salt": "c26711e7a769",
+    "hash": "080ba12817c80c7c561f6ddd4bedb9b43bc7fa5f6d224ad2ea8c75593fd6309f"
+  },
+  "seed": false,
+  "createdAt": "2026-12-04T17:13:57.375Z"
+}

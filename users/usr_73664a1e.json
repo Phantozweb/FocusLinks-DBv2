@@ -9,16 +9,16 @@
   "credential": {
     "algo": "bcrypt",
     "cost": 12,
-    "hash": "$2b$12$.xm64Q7AuQEG3FrFIIZJ1u648lROFUmsnmpKoyKF.nEQBQNuhGydq",
-    "rotatedAt": "2026-12-04T01:34:56.891Z"
+    "hash": "$2b$12$D63DKosso.8hpHzm31WoqeMNCIl/Wh2tpw3uW2sItTfxLptCcOXHa",
+    "rotatedAt": "2026-12-04T01:30:10.579Z"
   },
   "recovery": {
     "algo": "sha256",
     "salt": "7d0e41b9c258",
     "hash": "7d64d1a4675c9890f6dd68a1eefe7d5d290e352d3d0724c7553264a45bb624c6",
-    "rotatedAt": "2026-12-04T01:34:56.891Z"
+    "rotatedAt": "2026-12-04T01:30:10.579Z"
   },
   "seed": false,
   "createdAt": "2026-12-04T01:29:44.385Z",
-  "updatedAt": "2026-12-04T01:34:56.891Z"
+  "updatedAt": "2026-12-04T01:30:10.579Z"
 }

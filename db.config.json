@@ -1,6 +1,6 @@
 {
   "name": "FocusLinks-DBv2",
-  "description": "File-based public database for FocusLinks v2 \u2014 the eye care professional network",
+  "description": "File-based public database for FocusLinks v2 — the eye care professional network",
   "storage": "git",
   "format": "json",
   "auth": {
@@ -13,7 +13,7 @@
     "primary": "raw.githubusercontent.com",
     "mirror": "bundled public/db via sync script"
   },
-  "version": "v1.0.0-202612031945-fix2",
+  "version": "v1.0.0-202612040129",
   "profilesPath": "profiles/",
   "analyticsPath": "analytics/",
   "postsWrite": "ingest"

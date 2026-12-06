@@ -1,6 +1,45 @@
 {
   "schema": "focuslinks.directory-members/1",
-  "updated": "2026-12-03T17:49:48.000Z",
-  "count": 24,
-  "members": []
+  "updated": "2026-12-06T05:05:36.100Z",
+  "count": 1,
+  "members": [
+    {
+      "id": "doc-2323eb13",
+      "name": "Janarthan Veeramani",
+      "credentials": "",
+      "headline": "Optometry Intern | Founder, FocusLinks",
+      "currentRole": "Optometry Intern",
+      "clinicName": "",
+      "location": "",
+      "cityState": "India",
+      "avatar": "",
+      "bannerImage": "",
+      "verified": true,
+      "profession": "optometrist",
+      "membershipId": "FL-2683-OD",
+      "licenseNumber": "",
+      "licenseState": "",
+      "npiNumber": "",
+      "deActive": false,
+      "connectionsCount": 0,
+      "followersCount": 0,
+      "profileViewsThisWeek": 0,
+      "searchAppearances": 0,
+      "openTo": {
+        "referrals": false,
+        "consulting": false,
+        "clinicalTrials": false,
+        "locumTenens": false
+      },
+      "about": "Optometry innovator, founder, and community builder focused on transforming eye care through AI, learning, and community.",
+      "clinicalSpecialties": [],
+      "experiences": [],
+      "education": [],
+      "certifications": [],
+      "publications": [],
+      "diagnosticTechnologies": [],
+      "recommendations": [],
+      "featuredPostsIds": []
+    }
+  ]
 }

@@ -2,20 +2,21 @@
   "schema": "focuslinks.ecosystem-stats/1",
   "stats": [
     {
-      "value": "12,400+",
-      "label": "Verified eye care professionals"
-    },
-    {
-      "value": "94",
-      "label": "Countries & territories"
+      "value": "22",
+      "label": "Specialty consult hubs live"
     },
     {
       "value": "12",
       "label": "Professional roles welcome"
     },
     {
-      "value": "480+",
-      "label": "Specialty Circles & hubs"
+      "value": "100%",
+      "label": "Credential-verified membership"
+    },
+    {
+      "value": "24/7",
+      "label": "Peer collaboration"
     }
-  ]
+  ],
+  "updated": "2026-12-06T05:20:00.000Z"
 }

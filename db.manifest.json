@@ -1,12 +1,12 @@
 {
   "name": "FocusLinks-DBv2",
-  "version": "v1.0.0-202612041713",
-  "generatedAt": "2026-12-04T17:13:57.375Z",
+  "version": "v1.0.0-202612060655",
+  "generatedAt": "2026-12-06T06:55:51.328Z",
   "collections": {
     "circles/circles.json": {
-      "sha256": "395ea653f97ab7eb47f9137bf359a948f719eaccc205bdcce35840ad8e4e8066",
-      "bytes": 13105,
-      "records": 6
+      "sha256": "f03d090997cf9a8867c46981871e2cc3878af2e69358ce420fd479c49adab729",
+      "bytes": 111,
+      "records": 0
     },
     "circles/messages.json": {
       "sha256": "5d27b377d41b3157e79b87944e655f6c3821a895d1a2a5d68075a864a33cd164",
@@ -74,14 +74,14 @@
       "records": 22
     },
     "db.config.json": {
-      "sha256": "5562053abb12107df877847b71ed677751c4a75e61557d4e17d446973fe38454",
+      "sha256": "6ba19be9afbcd09b2908d91e6f3c6c23d6a832de30c8650b33e6a6ff1cfb1d91",
       "bytes": 549,
       "records": 0
     },
     "directory/members.json": {
-      "sha256": "cb61406887dfde2b0933a645f3aaaa102f272f5e1e332c97dbad5373c65c8cb8",
-      "bytes": 122,
-      "records": 0
+      "sha256": "295c079dc0b80245569a0b7dc291debf97fb7035f50019ea93a2ec7cf2993f13",
+      "bytes": 1276,
+      "records": 1
     },
     "events/events.json": {
       "sha256": "476621283938856fc9ff7fc2985c247c2d64ca9a588b399521566191de997aa6",
@@ -124,9 +124,9 @@
       "records": 12
     },
     "taxonomy/ecosystem-stats.json": {
-      "sha256": "3fd8110bfda6b00bc0746b6dafafcd7a4601efa8f71103fae56bef3558740045",
-      "bytes": 383,
-      "records": null
+      "sha256": "db0b8ab30d185a4dc00d2a5a6fd9fd6ef38d08cf6a17a6f334dce0bc373bbc1a",
+      "bytes": 418,
+      "records": 0
     },
     "users/index.json": {
       "sha256": "fb787fed93bcbff8e3ba264711518a7f288150edfdb24fc8994a6762b09f4439",
@@ -159,13 +159,13 @@
       "records": 0
     },
     "users/usr_f1885fcb.json": {
-      "sha256": "bde3a3497332df4f9d6af9aa26ab874a5ce5a47b0e9bfe8a04d0334ba589ae3a",
-      "bytes": 640,
+      "sha256": "5e0c4d502ba1fa9360eb793e173f49baad36210176db89e44e93931ff1acab09",
+      "bytes": 650,
       "records": 1
     },
     "profiles/prof_f1885fcb.json": {
-      "sha256": "de16ed28f39ab418f06bffb758529533a62193e9deebeeaf3e8330549f487e12",
-      "bytes": 826,
+      "sha256": "d4619df364b15a604f6c93fa9a2e8144f6fce853acefd5c59c29ed23c4943cbb",
+      "bytes": 1016,
       "records": 1
     },
     "analytics/usr_f1885fcb.json": {

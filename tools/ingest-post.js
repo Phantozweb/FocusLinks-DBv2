@@ -52,8 +52,12 @@ if (payload.postDelete) {
   process.exit(0);
 }
 
-const post = payload.post;
-if (!post || typeof post !== 'object') fail('missing post object');
+/* --------------------------- helpers ------------------------------------- */
+/** The notifications collection is capped — a full bell must never wedge ingest. */
+function notifCapOk() {
+  const notif = loadJSON('notifications/notifications.json');
+  return (notif.notifications ?? []).length < 500;
+}
 const authorId = String(post.authorId ?? '');
 if (!/^doc-[0-9a-f]{8}$/.test(authorId)) fail('authorId must match doc-<8 hex>');
 if (!userExists(authorId)) fail(`authorId ${authorId} is not a registered user`);

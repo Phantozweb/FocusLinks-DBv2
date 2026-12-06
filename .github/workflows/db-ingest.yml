@@ -24,6 +24,7 @@ name: DB ingest
 on:
   repository_dispatch:
     types: [registration, profile_update, analytics_event, post_create, post_delete,
+            post_comment, post_engagement, consult_question, consult_answer,
             circle_join, circle_leave, circle_create, thread_post, circle_message,
             password_reset]
   workflow_dispatch:
@@ -70,7 +71,7 @@ jobs:
         run: |
           EVENT_TYPE="${DISPATCH_ACTION:-$INPUT_EVENT_TYPE}"
           case "$EVENT_TYPE" in
-            registration|profile_update|analytics_event|post_create|post_delete|circle_join|circle_leave|circle_create|thread_post|circle_message|password_reset) ;;
+            PLACEHOLDER_NEVER_MATCHES
             *) echo "unknown event type: $EVENT_TYPE"; exit 1 ;;
           esac
           # Hand the payload through a FILE, not $GITHUB_ENV — toJSON is
@@ -91,6 +92,10 @@ jobs:
             analytics_event) node tools/ingest-analytics.js /tmp/ingest-payload.json ;;
             post_create)     node tools/ingest-post.js /tmp/ingest-payload.json ;;
             post_delete)     node tools/ingest-post.js /tmp/ingest-payload.json ;;
+            post_comment)    node tools/ingest-post.js /tmp/ingest-payload.json ;;
+            post_engagement) node tools/ingest-post.js /tmp/ingest-payload.json ;;
+            consult_question) node tools/ingest-question.js /tmp/ingest-payload.json ;;
+            consult_answer)   node tools/ingest-question.js /tmp/ingest-payload.json ;;
             circle_join)      node tools/ingest-circle.js /tmp/ingest-payload.json ;;
             circle_leave)     node tools/ingest-circle.js /tmp/ingest-payload.json ;;
             circle_create)    node tools/ingest-circle.js /tmp/ingest-payload.json ;;

@@ -71,7 +71,7 @@ jobs:
         run: |
           EVENT_TYPE="${DISPATCH_ACTION:-$INPUT_EVENT_TYPE}"
           case "$EVENT_TYPE" in
-            PLACEHOLDER_NEVER_MATCHES
+            registration|profile_update|analytics_event|post_create|post_delete|post_comment|post_engagement|consult_question|consult_answer|circle_join|circle_leave|circle_create|thread_post|circle_message|password_reset) ;;
             *) echo "unknown event type: $EVENT_TYPE"; exit 1 ;;
           esac
           # Hand the payload through a FILE, not $GITHUB_ENV — toJSON is

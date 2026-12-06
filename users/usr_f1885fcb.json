@@ -20,5 +20,11 @@
   },
   "seed": false,
   "createdAt": "2026-12-04T17:13:57.375Z",
-  "updatedAt": "2026-12-06T10:50:38.855Z"
+  "updatedAt": "2026-12-06T11:33:19.211Z",
+  "writePubKey": {
+    "kty": "EC",
+    "crv": "P-256",
+    "x": "dymWmlMfKFe8Fq4iHBGg6kVtm8grsi5KdAxupfLHumY",
+    "y": "oAmYaW2llABsPDImKeJ0o5WlRLi7mWFx4M_NddvOo8I"
+  }
 }

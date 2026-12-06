@@ -73,6 +73,57 @@ if (post.pearlHeadline && (typeof post.pearlHeadline !== 'string' || post.pearlH
 if (post.title && (typeof post.title !== 'string' || post.title.length > 200)) fail('title must be ≤200 chars');
 if ('email' in post || 'password' in post) fail('post payload must not contain email/password fields');
 
+// Round-trip fidelity: the card's exact category plus poll/article payloads so
+// a synced post reloads as the same card it was composed as.
+const CARD_CATEGORIES = new Set(['slit-lamp', 'oct', 'topography', 'poll', 'pearl', 'grand-rounds', 'article', 'media']);
+if (post.cardCategory != null && (typeof post.cardCategory !== 'string' || !CARD_CATEGORIES.has(post.cardCategory))) {
+  fail(`unknown cardCategory "${post.cardCategory}"`);
+}
+let pollOut = null;
+if (post.poll != null) {
+  if (typeof post.poll !== 'object' || Array.isArray(post.poll)) fail('poll must be an object');
+  const opts = post.poll.options;
+  if (!Array.isArray(opts) || opts.length < 2 || opts.length > 4) fail('poll.options must be 2–4 entries');
+  for (const o of opts) {
+    if (!o || typeof o.id !== 'string' || o.id.length > 40 || typeof o.text !== 'string' || !o.text.trim() || o.text.length > 200) {
+      fail('each poll option needs an id (≤40) and text (≤200)');
+    }
+  }
+  pollOut = {
+    options: opts.map((o) => ({ id: String(o.id), text: String(o.text).trim() })),
+    multipleChoice: Boolean(post.poll.multipleChoice),
+    votes: Object.fromEntries(opts.map((o) => [String(o.id), 0])),
+  };
+}
+let articleOut = null;
+if (post.article != null) {
+  if (typeof post.article !== 'object' || Array.isArray(post.article)) fail('article must be an object');
+  const a = post.article;
+  const sections = a.sections == null ? null : a.sections;
+  if (sections != null) {
+    if (!Array.isArray(sections) || sections.length > 20) fail('article.sections must be ≤20 entries');
+    for (const s of sections) {
+      if (!s || typeof s.heading !== 'string' || s.heading.length > 200 || typeof s.body !== 'string' || s.body.length > 8000) {
+        fail('each article section needs heading (≤200) and body (≤8000)');
+      }
+    }
+  }
+  const citations = a.citations == null ? null : a.citations;
+  if (citations != null) {
+    if (!Array.isArray(citations) || citations.length > 40 || citations.some((c) => typeof c !== 'string' || c.length > 400)) {
+      fail('article.citations must be ≤40 strings of ≤400 chars');
+    }
+  }
+  articleOut = {
+    subtitle: typeof a.subtitle === 'string' ? a.subtitle.slice(0, 300) : null,
+    abstract: typeof a.abstract === 'string' ? a.abstract.slice(0, 2000) : null,
+    readTimeMinutes: Number.isFinite(a.readTimeMinutes) ? Math.max(1, Math.min(120, Math.round(a.readTimeMinutes))) : null,
+    sections: sections ? sections.map((s) => ({ heading: String(s.heading), body: String(s.body) })) : null,
+    citations: citations ? citations.map((c) => String(c)) : null,
+    peerReviewed: Boolean(a.peerReviewed),
+  };
+}
+
 if (items.posts.length >= MAX_POSTS) fail(`posts collection is full (${MAX_POSTS})`);
 if (items.posts.some((p) => p.id === post.id)) fail(`post id ${post.id} already exists`);
 
@@ -82,6 +133,7 @@ const record = {
   id,
   authorId,
   kind: post.kind,
+  cardCategory: typeof post.cardCategory === 'string' ? post.cardCategory : null,
   pearlHeadline: post.pearlHeadline ?? null,
   title: post.title ?? null,
   content,
@@ -90,6 +142,8 @@ const record = {
   clinicalData: post.clinicalData && typeof post.clinicalData === 'object' && !Array.isArray(post.clinicalData)
     ? post.clinicalData
     : null,
+  poll: pollOut,
+  article: articleOut,
   createdAt: typeof post.createdAt === 'string' && !Number.isNaN(Date.parse(post.createdAt)) ? post.createdAt : now,
   likes: 0,
   isLiked: false,

@@ -189,6 +189,26 @@ if (avatar !== null && (!/^https:\/\/[^\s"'<>]+$/i.test(String(avatar)) || Strin
   fail('avatar must be an https URL or null');
 }
 
+/* ------------------- optional device write key (trusted writes) ----------- */
+
+// The browser generates an ECDSA P-256 keypair at signup and registers the
+// PUBLIC half here. Identity-bearing events dispatched later must then carry a
+// signature this key verifies (tools/lib/dbkit.js requireWriteSig), so the
+// publicly-bundled trigger token can never forge content under this identity.
+// PUBLIC half only — a JWK carrying the private "d" parameter is rejected.
+let writePubKey = null;
+if (reg.writePubKey !== undefined && reg.writePubKey !== null) {
+  const k = reg.writePubKey;
+  if (!k || typeof k !== 'object' || Array.isArray(k)) fail('writePubKey must be a JWK object');
+  if (k.kty !== 'EC' || k.crv !== 'P-256') fail('writePubKey must be an EC P-256 JWK');
+  if (typeof k.x !== 'string' || !k.x || typeof k.y !== 'string' || !k.y) fail('writePubKey must carry x/y');
+  if ('d' in k) fail('writePubKey must be the PUBLIC half — a private "d" parameter is rejected');
+  for (const extra of Object.keys(k)) {
+    if (!['kty', 'crv', 'x', 'y', 'ext', 'key_ops'].includes(extra)) fail(`writePubKey.${extra} is not a recognized JWK member`);
+  }
+  writePubKey = { kty: k.kty, crv: k.crv, x: k.x, y: k.y };
+}
+
 const createdAt = typeof reg.createdAt === 'string' && !Number.isNaN(Date.parse(reg.createdAt))
   ? reg.createdAt
   : new Date().toISOString();
@@ -210,6 +230,7 @@ const record = {
   avatar,
   credential: { algo: 'bcrypt', cost: COST, hash: String(cred.hash), rotatedAt },
   ...(recovery ? { recovery } : {}),
+  ...(writePubKey ? { writePubKey } : {}),
   seed: false,
   createdAt: now,
 };

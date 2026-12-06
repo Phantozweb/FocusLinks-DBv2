@@ -16,6 +16,8 @@ name: DB ingest
 #   thread_post       -> tools/ingest-circle.js        (circle discussion thread)
 #   circle_message    -> tools/ingest-circle.js        (reply inside a thread)
 #   password_reset    -> tools/ingest-password.js      (credential + recovery rotation)
+#   writekey_enroll   -> tools/ingest-password.js      (device write-key activation, proof-gated)
+#   media_upload      -> tools/ingest-media.js         (chunked image-DB upload, signed)
 #
 # Envelopes never carry raw emails or plaintext passwords; every tool runs
 # the anti-tempmail / format / uniqueness gates and validate.js must pass
@@ -26,11 +28,11 @@ on:
     types: [registration, profile_update, analytics_event, post_create, post_delete,
             post_comment, post_engagement, consult_question, consult_answer,
             circle_join, circle_leave, circle_create, thread_post, circle_message,
-            password_reset]
+            password_reset, writekey_enroll, media_upload]
   workflow_dispatch:
     inputs:
       event_type:
-        description: 'registration | profile_update | analytics_event | post_create | post_delete | circle_join | circle_leave | circle_create | thread_post | circle_message | password_reset'
+        description: 'registration | profile_update | analytics_event | post_create | post_delete | circle_join | circle_leave | circle_create | thread_post | circle_message | password_reset | writekey_enroll | media_upload'
         required: true
         default: registration
       payload_json:
@@ -58,6 +60,11 @@ jobs:
         with:
           node-version: 20
 
+      # Runs before any tool: caps the exposed trigger token's blast radius
+      # (25 events / 10 min, 300 / day) — a flood fails fast without commits.
+      - name: Rate guard (burst protection)
+        run: node tools/guard-rate.js
+
       - name: Install tool deps
         run: npm ci || npm install
 
@@ -71,7 +78,7 @@ jobs:
         run: |
           EVENT_TYPE="${DISPATCH_ACTION:-$INPUT_EVENT_TYPE}"
           case "$EVENT_TYPE" in
-            registration|profile_update|analytics_event|post_create|post_delete|post_comment|post_engagement|consult_question|consult_answer|circle_join|circle_leave|circle_create|thread_post|circle_message|password_reset) ;;
+            registration|profile_update|analytics_event|post_create|post_delete|post_comment|post_engagement|consult_question|consult_answer|circle_join|circle_leave|circle_create|thread_post|circle_message|password_reset|writekey_enroll|media_upload) ;;
             *) echo "unknown event type: $EVENT_TYPE"; exit 1 ;;
           esac
           # Hand the payload through a FILE, not $GITHUB_ENV — toJSON is
@@ -102,6 +109,8 @@ jobs:
             thread_post)      node tools/ingest-circle.js /tmp/ingest-payload.json ;;
             circle_message)   node tools/ingest-circle.js /tmp/ingest-payload.json ;;
             password_reset)   node tools/ingest-password.js /tmp/ingest-payload.json ;;
+            writekey_enroll)  node tools/ingest-password.js /tmp/ingest-payload.json ;;
+            media_upload)     node tools/ingest-media.js /tmp/ingest-payload.json ;;
           esac
 
       - name: Validate database integrity

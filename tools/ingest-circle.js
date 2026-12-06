@@ -26,7 +26,7 @@
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import {
-  fail, loadJSON, saveJSON, userExists, refreshManifest, emitSummary,
+  fail, loadJSON, saveJSON, userExists, requireWriteSig, refreshManifest, emitSummary,
 } from './lib/dbkit.js';
 
 const MAX_CIRCLES = 200;
@@ -49,6 +49,11 @@ if (present.length === 0) fail(`missing event key (exactly one of: ${EVENT_KEYS.
 if (present.length > 1) fail(`exactly one event key allowed, got: ${present.join(', ')}`);
 const event = payload[present[0]];
 if (!event || typeof event !== 'object' || Array.isArray(event)) fail(`missing ${present[0]} object`);
+
+// Identity-bearing write: the actor must prove device-key possession when the
+// account is signature-protected (malformed/unknown ids fail in the branches).
+const sigActor = String(event.id ?? '').trim();
+if (/^doc-[0-9a-f]{8}$/.test(sigActor) && userExists(sigActor)) requireWriteSig(payload, sigActor, present[0]);
 
 const circlesDoc = loadJSON('circles/circles.json');
 const memberships = loadJSON('circles/memberships.json');

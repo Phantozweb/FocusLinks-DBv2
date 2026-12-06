@@ -16,7 +16,7 @@
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import {
-  fail, loadJSON, saveJSON, userExists, refreshManifest, emitSummary,
+  fail, loadJSON, saveJSON, userExists, requireWriteSig, refreshManifest, emitSummary,
 } from './lib/dbkit.js';
 
 const KINDS = new Set(['pearl', 'media', 'case', 'poll', 'article']);
@@ -38,6 +38,7 @@ if (payload.postDelete) {
   const { postId, authorId } = payload.postDelete;
   if (!/^post-[0-9a-f]{8,16}$/.test(String(postId ?? ''))) fail('postId must match post-<hex>');
   if (!userExists(authorId)) fail(`authorId ${authorId} is not a registered user`);
+  requireWriteSig(payload, authorId, 'post_delete');
   const existing = items.posts.find((p) => p.id === postId);
   if (!existing) fail(`post ${postId} does not exist`);
   if (existing.authorId !== authorId) fail('only the author may delete a post');
@@ -64,6 +65,7 @@ if (payload.postComment) {
   const { postId, authorId, comment } = payload.postComment;
   if (!/^post-[0-9a-f]{8,16}$/.test(String(postId ?? ''))) fail('postId must match post-<hex>');
   if (!userExists(authorId)) fail(`authorId ${authorId} is not a registered user`);
+  requireWriteSig(payload, authorId, 'post_comment');
   if (!comment || typeof comment !== 'object') fail('missing comment object');
   const content = String(comment.content ?? '').trim();
   if (content.length < 1 || content.length > 1000) fail('comment must be 1-1000 characters');
@@ -107,6 +109,7 @@ if (payload.postEngagement) {
   const { postId, authorId, action } = payload.postEngagement;
   if (!['like', 'unlike', 'repost', 'unrepost'].includes(action)) fail('unknown engagement action');
   if (!userExists(authorId)) fail(`authorId ${authorId} is not a registered user`);
+  requireWriteSig(payload, authorId, 'post_engagement');
   const existing = items.posts.find((p) => p.id === postId);
   if (!existing) fail(`post ${postId} does not exist`);
   if (action === 'like' || action === 'unlike') {
@@ -142,6 +145,7 @@ if (!post || typeof post !== 'object') fail('missing post object');
 const authorId = String(post.authorId ?? '');
 if (!/^doc-[0-9a-f]{8}$/.test(authorId)) fail('authorId must match doc-<8 hex>');
 if (!userExists(authorId)) fail(`authorId ${authorId} is not a registered user`);
+requireWriteSig(payload, authorId, 'post_create');
 if (!KINDS.has(post.kind)) fail(`unknown post kind "${post.kind}"`);
 const content = String(post.content ?? '').trim();
 if (content.length < 3 || content.length > 5000) fail('content must be 3–5000 characters');

@@ -27,7 +27,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {
-  fail, COST, loadJSON, saveJSON, refreshManifest, emitSummary,
+  fail, COST, loadJSON, saveJSON, refreshManifest, emitSummary, validWritePubKey,
 } from './lib/dbkit.js';
 
 const BCRYPT_RE = /^\$2[aby]\$12\$[./A-Za-z0-9]{53}$/;
@@ -44,7 +44,7 @@ let payload;
 try { payload = JSON.parse(raw); } catch { fail('payload is not valid JSON'); }
 if (payload?.v !== 1 || payload.source !== 'focuslinks-web') fail('unsupported envelope (expected v:1, focuslinks-web)');
 
-const EVENT_KEYS = ['passwordReset'];
+const EVENT_KEYS = ['passwordReset', 'writeKeyEnroll'];
 const present = EVENT_KEYS.filter((k) => payload[k] !== undefined);
 if (present.length === 0) fail(`missing event key (exactly one of: ${EVENT_KEYS.join(', ')})`);
 if (present.length > 1) fail(`exactly one event key allowed, got: ${present.join(', ')}`);
@@ -81,6 +81,29 @@ if (typeof event.proof !== 'string' || event.proof !== stored.hash) {
   fail('recovery proof does not match the code on file — reset denied');
 }
 
+/* ------------------- writekey_enroll (device activation) ------------------ */
+
+if (present[0] === 'writeKeyEnroll') {
+  // Device activation / re-key: registers the PUBLIC half of the acting
+  // device's ECDSA P-256 write key (tools/lib/dbkit.js requireWriteSig then
+  // enforces signatures on every identity-bearing write). Proof-gated by the
+  // SAME recovery digest as a reset, but the code is NOT consumed — no
+  // rotation — so enrollment is idempotent per key and a replayed enrollment
+  // is a harmless no-op. Password resets rotate the key automatically when
+  // the resetting device includes its new public half in the reset envelope.
+  const wpk = event.writePubKey;
+  if (!wpk || typeof wpk !== 'object' || Array.isArray(wpk) || !validWritePubKey(wpk)) {
+    fail('writePubKey must be an EC P-256 PUBLIC JWK (x/y, never a private "d")');
+  }
+  const changed = JSON.stringify(record.writePubKey ?? null) !== JSON.stringify(wpk);
+  record.writePubKey = { kty: wpk.kty, crv: wpk.crv, x: wpk.x, y: wpk.y };
+  record.updatedAt = new Date().toISOString();
+  saveJSON(rel, record);
+  const version = refreshManifest(rel, 1);
+  emitSummary(`writekey_enroll user=${id} ${changed ? 'device key registered' : 'device key unchanged (replay no-op)'} version=${version}`);
+  process.exit(0);
+}
+
 /* ------------------------------ new credential ---------------------------- */
 
 const cred = event.credential;
@@ -112,6 +135,16 @@ if (String(rec.hash) === String(stored.hash)) {
 const now = new Date().toISOString();
 record.credential = { algo: 'bcrypt', cost: COST, hash: String(cred.hash), rotatedAt: now };
 record.recovery = { algo: 'sha256', salt: String(rec.salt), hash: String(rec.hash), rotatedAt: now };
+// The resetting device is the one proving account ownership — enroll its
+// write key in the same commit, so the device that just reset the password is
+// immediately signature-activated (no separate enrollment step needed).
+if (event.writePubKey !== undefined && event.writePubKey !== null) {
+  const wpk = event.writePubKey;
+  if (!wpk || typeof wpk !== 'object' || Array.isArray(wpk) || !validWritePubKey(wpk)) {
+    fail('writePubKey must be an EC P-256 PUBLIC JWK (x/y, never a private "d")');
+  }
+  record.writePubKey = { kty: wpk.kty, crv: wpk.crv, x: wpk.x, y: wpk.y };
+}
 record.updatedAt = now;
 saveJSON(rel, record);
 

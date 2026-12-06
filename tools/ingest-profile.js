@@ -17,7 +17,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {
   ROOT, fail, idSha8, loadJSON, saveJSON, exists, knownRoleIds,
-  userExists, refreshManifest, emitSummary,
+  userExists, requireWriteSig, refreshManifest, emitSummary,
 } from './lib/dbkit.js';
 
 const raw = process.argv[2] ? fs.readFileSync(process.argv[2], 'utf-8') : process.env.PAYLOAD_JSON;
@@ -30,6 +30,8 @@ if (!upd || typeof upd !== 'object') fail('missing profileUpdate object');
 const id = String(upd.id ?? '').trim();
 if (!/^doc-[0-9a-f]{8}$/.test(id)) fail(`profile id "${id}" must match doc-<8 hex>`);
 if (!userExists(id)) fail(`profile id ${id} is not a registered user`);
+// Identity-bearing write: signature-protected accounts must sign their patches.
+requireWriteSig(payload, id, 'profile_update');
 const patch = upd.patch;
 if (!patch || typeof patch !== 'object' || Array.isArray(patch)) fail('missing patch object');
 

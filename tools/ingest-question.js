@@ -17,7 +17,7 @@
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import {
-  fail, loadJSON, saveJSON, userExists, refreshManifest, emitSummary,
+  fail, loadJSON, saveJSON, userExists, requireWriteSig, refreshManifest, emitSummary,
 } from './lib/dbkit.js';
 
 const URL_RE = /^https:\/\/[^\s"'<>]+$/i;
@@ -72,6 +72,7 @@ function validIso(v, fallback) {
 if (payload.consultQuestion) {
   const { authorId, question } = payload.consultQuestion;
   if (!userExists(authorId)) fail(`authorId ${authorId} is not a registered user`);
+  requireWriteSig(payload, authorId, 'consult_question');
   if (!question || typeof question !== 'object') fail('missing question object');
   const title = String(question.title ?? '').trim();
   const content = String(question.content ?? '').trim();
@@ -122,6 +123,7 @@ if (payload.consultQuestion) {
 if (payload.consultAnswer) {
   const { questionId, authorId, answer } = payload.consultAnswer;
   if (!userExists(authorId)) fail(`authorId ${authorId} is not a registered user`);
+  requireWriteSig(payload, authorId, 'consult_answer');
   if (!answer || typeof answer !== 'object') fail('missing answer object');
   const content = String(answer.content ?? '').trim();
   if (content.length < 1 || content.length > 3000) fail('answer must be 1-3000 characters');
